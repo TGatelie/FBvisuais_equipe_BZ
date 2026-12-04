@@ -117,7 +117,7 @@ nav a:hover,nav a:focus-visible{background:var(--am);color:#000;outline:none}
 .tl li.it button span{font:400 18px Chunk,"Arial Black",sans-serif;color:var(--am);margin-right:10px}
 .tl li.it button:hover,.tl li.it button:focus-visible{color:var(--am);outline:none}
 .tl li.ex{opacity:.7}
-body.solo>*:not(#solo):not(script){display:none!important}
+body.solo>*:not(#solo):not(script):not(#lbx){display:none!important}
 #solo{padding:18px max(3vw,16px);min-height:100vh;display:flex;flex-direction:column}
 #solo .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;font-weight:500;margin-bottom:10px}
 #solo .bar a{text-decoration:none}
@@ -261,6 +261,16 @@ footer{padding:24px max(5vw,16px);color:var(--soft);font-size:13px;background:va
 @media(max-width:860px){.icons{grid-template-columns:repeat(3,minmax(0,1fr))}.ficha,.feat{grid-template-columns:minmax(0,1fr)}.strip{grid-template-columns:repeat(6,minmax(0,1fr))}.steps{grid-template-columns:repeat(4,minmax(0,1fr))}.four{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){.strip{grid-template-columns:repeat(4,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}.lbg{grid-template-columns:repeat(3,minmax(0,1fr))}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.strip button img,.icons a,.icons a .ic{transition:none}}
+
+main img:not(.logo),.wrap img:not(.logo){cursor:zoom-in}button img{cursor:pointer!important}
+#lbx{position:fixed;inset:0;z-index:999;background:rgba(8,18,34,.94);display:none;align-items:center;justify-content:center;flex-direction:column;gap:10px;padding:48px 72px 20px}
+#lbx.on{display:flex}
+#lbx img{max-width:100%;max-height:calc(100vh - 110px);object-fit:contain;display:block;cursor:default;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+#lbx p{margin:0;font-size:13px;color:#dfe7f5;text-align:center;max-width:900px}
+#lbx p a{color:var(--am);margin-left:10px}
+#lbx button{position:absolute;background:none;border:0;color:#fff;font:600 30px/1 Montserrat,sans-serif;cursor:pointer;padding:12px;opacity:.85}
+#lbx button:hover,#lbx button:focus-visible{opacity:1;color:var(--am)}
+#lbx .x{top:8px;right:14px}#lbx .pv{left:12px;top:50%;transform:translateY(-50%)}#lbx .nx{right:12px;top:50%;transform:translateY(-50%)}
 </style>
 </head>
 <body>
@@ -673,6 +683,23 @@ async function paintEnt(){
 })();
 window.addEventListener('hashchange',route);show(0);route();
 }
+</script>
+<div id="lbx" role="dialog" aria-modal="true" aria-label="Foto ampliada"><button type="button" class="x" aria-label="Fechar">×</button><button type="button" class="pv" aria-label="Anterior">‹</button><img alt=""><p></p><button type="button" class="nx" aria-label="Próxima">›</button></div>
+<script>
+(()=>{const L=document.getElementById('lbx'),im=L.querySelector('img'),cp=L.querySelector('p');let G=[],k=0,back=null;
+const full=s=>s.replace(/_t\.(jpg|png)$/i,'.$1');
+const item=el=>{const a=el.closest('a[href]');const img=el.tagName=='IMG'?el:el.querySelector('img');const src=a&&/\.(jpe?g|png|webp)$/i.test(a.getAttribute('href'))?a.getAttribute('href'):full(img.getAttribute('src'));
+ const cap=(a&&a.title)||(img&&img.alt)||(el.closest('figure')?.querySelector('figcaption')?.textContent)||(a&&a.textContent.trim())||'';return {src,cap}};
+const ok=img=>img&&!img.closest('button,#lbx,.top,video')&&!img.classList.contains('logo');
+const paint=()=>{const g=G[k];im.src=g.src;cp.innerHTML='';cp.textContent=[g.cap,G.length>1?`${k+1} de ${G.length}`:''].filter(Boolean).join('  ·  ')+'  ';const o=document.createElement('a');o.href=g.src;o.target='_blank';o.rel='noopener';o.textContent='Abrir em nova aba ↗';cp.appendChild(o);L.querySelector('.pv').style.display=L.querySelector('.nx').style.display=G.length>1?'':'none'};
+const open=(img)=>{const box=img.closest('.thumbs,.lbg,.pg,.sims,.four,.idv,#studies,.tbox')||img.parentElement.closest('div')||document.body;
+ const all=[...box.querySelectorAll('img')].filter(ok);G=all.map(item);k=Math.max(0,all.indexOf(img));back=document.activeElement;paint();L.classList.add('on');document.body.style.overflow='hidden';L.querySelector('.x').focus()};
+const close=()=>{L.classList.remove('on');im.removeAttribute('src');document.body.style.overflow='';if(back&&back.focus)back.focus()};
+const go=d=>{if(G.length>1){k=(k+d+G.length)%G.length;paint()}};
+document.addEventListener('click',e=>{if(L.contains(e.target)){if(e.target.closest('.x')||e.target===L)close();else if(e.target.closest('.pv'))go(-1);else if(e.target.closest('.nx'))go(1);return}
+ if(e.button||e.ctrlKey||e.metaKey||e.shiftKey)return;const img=e.target.closest('img')||e.target.closest('a[href]')?.querySelector('img');if(!ok(img))return;e.preventDefault();e.stopPropagation();open(img)},true);
+document.addEventListener('keydown',e=>{if(!L.classList.contains('on'))return;if(e.key=='Escape')close();else if(e.key=='ArrowLeft')go(-1);else if(e.key=='ArrowRight')go(1);else return;e.preventDefault();e.stopImmediatePropagation()},true);
+})();
 </script>
 </body>
 </html>
