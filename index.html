@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Festival do Brasil · Interlúdios</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE caderno de trabalho da direção: minimalista, imagens grandes, pouco texto
+   COLOUR fundo azul-marinho do KV; ícones do KV no azul vivo; amarelo de acento
+   TYPE Montserrat 400 a 600 (leitura); Enligas só nas frases
+   LAYOUT faixas até 1240px; grades de imagem que viram 2 colunas no celular */
+@font-face{font-family:Chunk;src:url(fonts/Chunk-Regular.otf) format("opentype");font-display:swap}
+@font-face{font-family:Enligas;src:url(fonts/Enligas.otf) format("opentype");font-display:swap}
+:root{color-scheme:dark;--bg:#172f54;--bg2:#10233f;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.14);--ink:#f4f6fa;--soft:#b4c0d6;--az:#2a63ff;--am:#ffed00;--vd:#00ff18;--vm:#ff3b30;--ci:#00fff6;--lj:#fdb913;--rx:#9a5cff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:var(--am)}
+h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance;font-weight:600}
+h2{font-size:clamp(26px,3.4vw,40px);letter-spacing:-.01em;margin-bottom:22px;display:flex;align-items:center;gap:14px}
+h3{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);font-weight:600;margin:36px 0 12px}
+p{margin:0 0 12px;max-width:64ch}
+.band{padding:clamp(40px,5vw,80px) max(5vw,16px)}
+.band.alt{background:var(--bg2)}
+.wrap{max-width:1240px;margin:0 auto}
+.small{font-size:13px;color:var(--soft)}
+.ic{display:inline-block;flex:none;width:var(--s,32px);height:var(--s,32px);background:var(--c,var(--az));-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+.i-est{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='1551.74 604.38 296.68 282.48' width='297' height='282'%3E %3Cpath d='M1734.63 712.66L1846.43 712.51L1756.07 778.34L1790.76 884.62L1700.22 819.03L1609.87 884.86L1644.27 778.49L1553.74 712.90L1665.54 712.75L1699.94 606.38L1734.63 712.66' fill='%23ffffff'/%3E %3C/svg%3E ")}.i-sol{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='1243.60 621.51 289.50 289.50' width='289' height='289'%3E %3Cpath d='M1388.35 623.51L1403.35 671.53L1432.46 630.49L1431.89 680.80L1472.26 650.77L1456.17 698.44L1503.84 682.35L1473.80 722.71L1524.11 722.14L1483.08 751.25L1531.10 766.26L1483.08 781.26L1524.11 810.37L1473.80 809.80L1503.84 850.16L1456.17 834.07L1472.26 881.74L1431.89 851.71L1432.46 902.02L1403.35 860.98L1388.35 909.00L1373.35 860.98L1344.24 902.02L1344.81 851.71L1304.44 881.74L1320.53 834.07L1272.86 850.16L1302.90 809.80L1252.59 810.37L1293.63 781.26L1245.60 766.26L1293.63 751.25L1252.59 722.14L1302.90 722.71L1272.86 682.35L1320.53 698.44L1304.44 650.77L1344.81 680.80L1344.24 630.49L1373.35 671.53L1388.35 623.51' fill='%23ffffff'/%3E %3C/svg%3E ")}.i-cat{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='677.97 642.68 232.27 232.27' width='232' height='232'%3E %3Cpath d='M883.27 644.68C834.02 644.68 794.10 684.61 794.10 733.85L794.10 644.68L679.97 644.68L679.97 669.65C679.97 718.90 719.89 758.82 769.13 758.82L679.97 758.82L679.97 872.95L704.93 872.95C754.18 872.95 794.10 833.03 794.10 783.78L794.10 872.95L908.23 872.95L908.23 847.98C908.23 798.74 868.31 758.82 819.07 758.82L908.23 758.82L908.23 644.68L883.27 644.68' fill='%23ffffff'/%3E %3C/svg%3E ")}.i-xad{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='976.66 636.90 243.84 243.84' width='244' height='244'%3E %3Cpath d='M1218.50 698.86L1218.50 758.82L1159.01 758.82L1128.56 727.90L1098.58 698.86L1098.58 638.90L1158.54 638.90L1218.50 698.86M1098.58 698.86L1098.58 758.82L1039.09 758.82L1008.64 727.90L978.66 698.86L978.66 638.90L1038.62 638.90L1098.58 698.86M1218.50 818.78L1218.50 878.74L1159.01 878.74L1128.56 847.82L1098.58 818.78L1098.58 758.82L1158.54 758.82L1218.50 818.78M1098.58 818.78L1098.58 878.74L1039.09 878.74L1008.64 847.82L978.66 818.78L978.66 758.82L1038.62 758.82L1098.58 818.78' fill='%23ffffff'/%3E %3C/svg%3E ")}.i-los{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='279.14 629.19 362.42 235.75' width='362' height='236'%3E %3Cpath d='M453.49 716.22C416.97 710.62 391.91 715.16 391.26 715.28C403.04 688.44 429.61 669.71 460.50 669.71C502.33 669.71 536.24 704.04 536.24 746.38C536.24 750.36 535.94 754.28 535.36 758.09C535.37 758.04 535.38 757.98 535.38 757.92C535.38 757.92 505.29 727.25 453.49 716.22M460.50 823.05C418.67 823.05 384.76 788.73 384.76 746.38C384.76 739.70 385.61 733.23 387.19 727.05C387.19 727.04 387.19 727.04 387.20 727.03C387.19 727.04 387.19 727.04 387.19 727.05C387.20 727.05 420.64 720.55 457.69 729.58C457.69 729.58 499.26 738.18 532.56 770.04C522.71 800.81 494.17 823.05 460.50 823.05M391.07 715.70C390.50 717.14 388.61 721.99 387.56 725.67C388.51 722.24 389.69 718.92 391.07 715.70M459.93 631.19L281.14 746.72L460.31 862.94L639.56 746.44L459.93 631.19' fill='%23ffffff'/%3E %3C/svg%3E ")}.i-bri{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='68.56 663.44 184.76 193.62' width='185' height='194'%3E %3Cpath d='M146.48 685.51C150.89 734.32 155.30 783.13 159.71 831.95C160.06 835.76 166.06 835.80 165.71 831.95C161.30 783.13 156.89 734.32 152.48 685.51C152.14 681.69 146.13 681.65 146.48 685.51' fill='%23ffffff'/%3E %3Cpath d='M90.54 771.74C138.74 770.95 186.86 767.62 234.70 761.77C238.49 761.31 238.53 755.30 234.70 755.77C186.86 761.62 138.74 764.95 90.54 765.74C86.68 765.80 86.67 771.80 90.54 771.74' fill='%23ffffff'/%3E %3Cpath d='M123.97 803.41C151.20 778.26 174.17 748.76 191.88 716.20C193.72 712.80 188.55 709.77 186.70 713.17C169.21 745.32 146.62 774.33 119.73 799.17C116.89 801.79 121.14 806.03 123.97 803.41' fill='%23ffffff'/%3E %3Cpath d='M195.22 797.54C167.36 777.47 143.54 752.24 125.05 723.32C122.97 720.08 117.78 723.08 119.87 726.35C138.94 756.17 163.47 782.03 192.19 802.72C195.33 804.98 198.33 799.77 195.22 797.54' fill='%23ffffff'/%3E %3Cpath d='M76.57 770.63L76.57 770.00C76.59 769.59 76.50 769.20 76.32 768.85C76.19 768.47 75.99 768.15 75.69 767.88C75.42 767.59 75.10 767.38 74.73 767.26C74.37 767.07 73.99 766.99 73.57 767.00C73.31 767.04 73.04 767.07 72.78 767.11C72.27 767.25 71.83 767.51 71.45 767.88C71.30 768.08 71.14 768.29 70.98 768.49C70.71 768.96 70.58 769.46 70.57 770.00L70.57 770.63C70.56 771.04 70.64 771.43 70.83 771.79C70.95 772.16 71.16 772.48 71.45 772.75C71.72 773.04 72.05 773.25 72.42 773.37C72.78 773.56 73.16 773.65 73.57 773.63C73.84 773.59 74.11 773.56 74.37 773.52C74.88 773.38 75.32 773.12 75.69 772.75C75.85 772.55 76.01 772.35 76.16 772.14C76.44 771.68 76.57 771.17 76.57 770.63' fill='%23ffffff'/%3E %3Cpath d='M145.36 668.46L145.36 669.09C145.34 669.50 145.43 669.89 145.61 670.25C145.73 670.62 145.94 670.94 146.23 671.21C146.51 671.50 146.83 671.71 147.20 671.83C147.56 672.02 147.94 672.10 148.36 672.09C148.62 672.05 148.89 672.02 149.15 671.98C149.66 671.84 150.10 671.58 150.48 671.21C150.63 671.01 150.79 670.81 150.95 670.60C151.22 670.14 151.35 669.63 151.36 669.09L151.36 668.46C151.37 668.05 151.28 667.66 151.10 667.30C150.98 666.93 150.77 666.61 150.48 666.34C150.21 666.05 149.88 665.84 149.51 665.72C149.15 665.53 148.77 665.44 148.36 665.46C148.09 665.50 147.82 665.53 147.56 665.57C147.05 665.71 146.61 665.97 146.23 666.34C146.08 666.54 145.92 666.74 145.77 666.95C145.49 667.41 145.36 667.92 145.36 668.46' fill='%23ffffff'/%3E %3Cpath d='M251.30 750.93L251.30 750.30C251.32 749.89 251.23 749.51 251.04 749.15C250.92 748.78 250.71 748.45 250.42 748.18C250.15 747.89 249.83 747.68 249.46 747.56C249.10 747.37 248.71 747.29 248.30 747.30C248.03 747.34 247.77 747.38 247.50 747.41C246.99 747.55 246.55 747.81 246.18 748.18C246.02 748.38 245.86 748.59 245.71 748.79C245.44 749.26 245.30 749.76 245.30 750.30L245.30 750.93C245.28 751.35 245.37 751.73 245.56 752.09C245.68 752.46 245.88 752.78 246.18 753.05C246.45 753.35 246.77 753.55 247.14 753.67C247.50 753.86 247.89 753.95 248.30 753.93C248.57 753.90 248.83 753.86 249.10 753.83C249.60 753.68 250.05 753.43 250.42 753.05C250.58 752.85 250.73 752.65 250.89 752.45C251.16 751.98 251.30 751.47 251.30 750.93' fill='%23ffffff'/%3E %3Cpath d='M162.19 855.06C166.05 855.06 166.06 849.06 162.19 849.06C158.33 849.06 158.32 855.06 162.19 855.06' fill='%23ffffff'/%3E %3C/svg%3E ")}
+nav{position:sticky;top:0;z-index:5;background:rgba(16,35,63,.94);backdrop-filter:blur(6px);display:flex;gap:2px;overflow-x:auto;padding:6px max(5vw,16px);border-bottom:1px solid var(--line)}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;font-weight:500;padding:9px 12px;border-radius:999px}
+nav a:hover,nav a:focus-visible{background:var(--am);color:#000;outline:none}
+.cover{padding:28px max(5vw,16px) clamp(48px,7vw,96px);min-height:min(78vh,720px);display:flex}
+.cover .wrap{width:100%;display:flex;flex-direction:column}
+.cover .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;font-size:13px;font-weight:500;color:var(--soft)}
+.cover .logo{width:clamp(110px,12vw,150px);height:auto}
+.icons{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;margin-top:auto;margin-bottom:clamp(24px,3vw,40px)}
+.icons a{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:14px 12px;color:var(--ink);text-decoration:none;font-size:13px;font-weight:500;line-height:1.25;border-top:1px solid var(--line);transition:background .2s}
+.icons a .ic{--s:clamp(34px,3.6vw,52px);transition:transform .2s}
+.icons a:hover,.icons a:focus-visible{background:var(--card);outline:none}
+.icons a:hover .ic,.icons a:focus-visible .ic{transform:scale(1.12)}
+.lead{font-size:clamp(20px,2.4vw,32px);font-weight:500;line-height:1.3;max-width:none;margin:0}
+.kv img{width:100%;max-width:1240px;margin:0 auto}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:8px}
+.facts div{background:var(--card);padding:14px 16px}
+.facts b{display:block;font:400 24px Chunk,"Arial Black",sans-serif;color:var(--am);white-space:nowrap}
+.facts span{font-size:13px;color:var(--soft)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.tag{font-size:13px;font-weight:500;padding:4px 11px;border-radius:999px;border:1px solid var(--line);color:var(--ink);background:transparent;text-decoration:none}
+.tag.y{background:var(--am);border-color:var(--am);color:#000}
+.tag.g{border-color:var(--vd);color:var(--vd)}.tag.r{border-color:var(--vm);color:#ff8a82}.tag.c{border-color:var(--ci);color:var(--ci)}
+.dl{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.dl div{background:var(--card);padding:16px;display:flex;flex-direction:column;gap:12px;font-size:15px;font-weight:500;line-height:1.3}
+.steps{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;background:var(--card);padding:10px 12px;font-size:14px;font-weight:500}
+.steps li::before{content:counter(s,decimal-leading-zero);display:block;font:400 24px Chunk,"Arial Black",sans-serif;color:var(--az);line-height:1.2}
+.steps li.now{background:var(--am);color:#000}.steps li.now::before{color:#000}
+.dir{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}
+.ppl2{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
+.pp{background:var(--card);padding:16px;display:flex;flex-direction:column;gap:8px}
+.pp .hd{display:flex;align-items:center;gap:10px}
+.pp b{font-size:18px;font-weight:600}
+.pp .sw{display:flex;flex-wrap:wrap;gap:6px}
+.pp .sw span{font-size:13px;font-weight:500;padding:3px 9px;border-radius:4px;background:rgba(42,99,255,.22);color:#d9e3ff}
+.rule{font-size:clamp(18px,2vw,24px);font-weight:500;margin-bottom:14px}
+.use{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.use>span{display:inline-flex;align-items:center;gap:10px;background:var(--card);padding:12px 16px;font-weight:500}
+.use .ic{--s:24px}
+.qf{list-style:none;margin:0;padding:0;display:grid;gap:3px}
+.qf li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:baseline;background:var(--card);padding:6px 10px;font-size:13px}
+.qf span{color:var(--soft)}.qf b{font-weight:600;text-align:right;white-space:nowrap}
+.qf0{margin:0;font-size:13px;color:#ff8a82;border:1px dashed var(--vm);padding:6px 10px}
+.qfg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.qfg>div{border:1px solid var(--line);padding:14px}
+.qfg h4{margin:0 0 10px;font-size:15px;font-weight:600;display:flex;gap:8px;align-items:baseline}
+.qfg h4 span{font:400 18px Chunk,"Arial Black",sans-serif;color:var(--az)}
+.qfg h4 em{margin-left:auto;white-space:nowrap;font-style:normal;font-size:12px;color:var(--am);font-weight:500}
+@media(max-width:860px){.qfg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.dlv{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:18px}
+.dlv div{background:var(--card);padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.dlv b{font:400 34px Chunk,"Arial Black",sans-serif;color:var(--am);line-height:1}
+.dlv h4{margin:0;font-size:17px;font-weight:600}
+.dlv p{margin:0;font-size:14px;color:var(--soft);flex:1}
+.dlv .sl{list-style:none;margin:0;padding:0;font-size:13px;color:var(--soft);flex:1;display:flex;flex-direction:column;gap:5px}
+.dlv .sl em{display:block;font-style:normal;font-weight:600;color:var(--ink)}
+.dlv .w{grid-column:span 3}
+.dlv .w .sl{display:block;columns:2;column-gap:24px}
+.dlv .w .sl li{break-inside:avoid;margin-bottom:8px}
+.dlv div:has(.who) p:not(.who){flex:none}
+.dlv .who{order:9;flex:none;margin:auto 0 0;font-size:13px;font-weight:600;color:var(--ink);border-top:1px solid var(--line);padding-top:8px}
+.dlv .who span{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);font-weight:600;margin-bottom:2px}
+.dlv .tag{align-self:flex-start;font-size:12px}
+@media(max-width:860px){.dlv{grid-template-columns:repeat(2,minmax(0,1fr))}.dlv .w{grid-column:span 2}}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}
+.slots div{border:1px dashed var(--line);padding:16px;display:flex;flex-direction:column;gap:6px}
+.slots .ic{--s:26px;margin-bottom:4px}
+.slots b{font-weight:600}
+.slots span:not(.ic){font-size:13px;color:var(--soft)}
+.slots em{font-style:normal;font-size:13px;font-weight:500;color:var(--am)}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
+.tl li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;padding:10px 0 10px 18px;position:relative}
+.tl li::before{content:"";position:absolute;left:-4px;top:17px;width:7px;height:7px;border-radius:50%;background:var(--soft)}
+.tl time{font-weight:600;font-size:15px;color:var(--soft)}
+.tl .ev{font-size:15px}
+.tl .ev b{font-weight:600}
+.tl .ev small{display:block;font-size:13px;color:var(--soft)}
+.tl .ev .pl{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--az);margin-right:8px}
+.tl li.it::before{background:var(--am);width:11px;height:11px;left:-6px;top:15px}
+.tl li.it time{color:var(--am)}
+.tl li.it button{all:unset;cursor:pointer;font-size:15px;font-weight:600}
+.tl li.it button span{font:400 18px Chunk,"Arial Black",sans-serif;color:var(--am);margin-right:10px}
+.tl li.it button:hover,.tl li.it button:focus-visible{color:var(--am);outline:none}
+.tl li.ex{opacity:.7}
+body.solo>*:not(#solo):not(script){display:none!important}
+#solo{padding:18px max(3vw,16px);min-height:100vh;display:flex;flex-direction:column}
+#solo .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;font-weight:500;margin-bottom:10px}
+#solo .bar a{text-decoration:none}
+.frame .hd1{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:14px}
+.frame .big{font:400 clamp(48px,5.5vw,76px)/.85 Chunk,"Arial Black",sans-serif;color:var(--am)}
+.frame .ti{display:flex;flex-direction:column;gap:4px}
+.frame h1{position:static;font-size:clamp(22px,2.2vw,32px);font-weight:600;margin:0}
+.frame .ti .sub{font-size:13px;color:var(--soft);margin:0}
+.frame .hd1 .tags{margin:0 0 0 auto}
+.frame .grid3{flex:1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,2vw,28px);align-items:start}
+.frame .lbl{margin:0 0 6px;font-size:11px}
+.frame .blk2{margin-bottom:14px}
+.frame .main{width:100%;max-height:40vh;object-fit:cover}
+.frame .vid{object-fit:contain;background:var(--bg2);height:40vh}
+.rv{margin-top:12px;border-top:1px solid var(--line)}.rv summary{cursor:pointer;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--am);padding:8px 0}.rv .in{max-height:30vh;overflow:auto;font-size:13px;line-height:1.45;color:var(--soft);padding-right:8px}.rv b{display:block;color:var(--ink);font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;margin:10px 0 3px}.rv p{margin:0 0 6px}.rv p.fq{color:var(--ink);font-family:Enligas,serif;font-size:15px}
+.frame .sims{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}.frame .sims a{display:block;color:var(--soft);font-size:11px;text-decoration:none}.frame .sims img{width:100%;aspect-ratio:16/5;object-fit:contain;background:var(--bg2);display:block}.frame .sims span{display:block;margin-top:3px}
+.frame .thumbs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+.frame .thumbs img{aspect-ratio:1;object-fit:cover;width:100%}
+.frame .sin{font-size:14px;line-height:1.5;margin:0}
+.frame .cr li{padding:7px 10px;font-size:13px}
+.frame .ls{font-size:13px;margin:0}
+.frame .ls li{padding:4px 0}
+.frame .chipl{display:flex;flex-wrap:wrap;gap:6px}
+.frame .chipl a{font-size:13px;font-weight:500;padding:6px 10px;background:var(--card);text-decoration:none;color:var(--ink);border-left:2px solid var(--az)}
+.frame .chipl a:hover{background:var(--am);color:#000}
+.frame .luz{font-size:13px;margin:8px 0 12px}
+.frame .ar{font-size:13px;margin:0 0 6px;font-weight:600}
+.frame .tf{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:1000px){.frame .grid3{grid-template-columns:minmax(0,1fr)}.frame .hd1 .tags{margin-left:0}}
+.ent{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
+.ent .eh{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--soft);margin:0 0 8px}
+.ent .row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}
+.ent .row>span:first-child{color:var(--soft)}
+.ent .v{display:flex;gap:8px;align-items:center;flex-wrap:wrap;min-width:0}
+.ent a{font-weight:600}
+.ent button{font:inherit;font-size:12px;font-weight:500;background:var(--card);color:var(--ink);border:1px solid var(--line);padding:4px 9px;cursor:pointer}
+.ent button:hover{border-color:var(--am)}
+.ent input,.ent textarea{font:inherit;font-size:13px;background:#0c1830;color:var(--ink);border:1px solid var(--line);padding:5px 8px;flex:1;min-width:0}
+.ent textarea{width:100%;min-height:52px;resize:vertical}
+.ent button.ok.on{background:#0f5a22;border-color:var(--vd);color:#fff}
+.ent button.aj.on{background:#6b1712;border-color:var(--vm);color:#fff}
+.ent .st2{font-size:12px;color:var(--soft)}
+.ent .note{font-size:13px;background:var(--card);border-left:3px solid var(--vm);padding:6px 10px;margin-top:6px;white-space:pre-wrap}
+.ent .msg{font-size:12px;color:var(--soft)}
+.pp .rl{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);font-weight:600}
+.sws{display:flex;flex-wrap:wrap;gap:10px}
+.swb{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:500}
+.swb i{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:6px;font-style:normal;font-weight:600;font-size:13px;letter-spacing:-.02em}
+.leg{display:flex;flex-wrap:wrap;gap:8px 22px}
+.leg>span{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500}
+.pp .st{font-size:14px;color:var(--am);font-weight:500}
+.pp .nt{font-size:13px;color:var(--soft)}
+.blk{display:flex;align-items:center;gap:10px}
+.strip{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:4px;margin-bottom:18px}
+.strip button{position:relative;aspect-ratio:4/3;border:0;padding:0;overflow:hidden;cursor:pointer;background:var(--c,var(--card));color:#fff}
+.strip button img{width:100%;height:100%;object-fit:cover;opacity:.8;transition:opacity .2s}
+.strip button[aria-pressed=true]{outline:3px solid var(--am);outline-offset:-3px}
+.strip button[aria-pressed=true] img,.strip button:hover img{opacity:1}
+.strip b{position:absolute;left:6px;top:4px;font:400 clamp(16px,2vw,26px) Chunk,"Arial Black",sans-serif;text-shadow:2px 2px 0 #000}
+.strip i{position:absolute;left:6px;bottom:5px;font-style:normal;font-size:clamp(10px,1vw,13px);font-weight:600;background:rgba(0,0,0,.6);padding:1px 5px}
+.strip .ic{position:absolute;right:8px;bottom:8px;--s:20px}
+button:focus-visible{outline:3px solid var(--am);outline-offset:2px}
+.ficha{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(18px,3vw,40px);align-items:start}
+.ficha .big{font:400 clamp(56px,8vw,96px)/.9 Chunk,"Arial Black",sans-serif;color:var(--am)}
+.ficha .hr{font:600 clamp(20px,2.4vw,30px) Montserrat,sans-serif;color:var(--ink);margin-left:16px;vertical-align:.9em}
+.ficha .tt{font-size:clamp(24px,3vw,34px);font-weight:600;margin:10px 0 6px}
+.ficha .sub{color:var(--soft);margin-bottom:14px}
+.gal{display:grid;gap:6px}
+.gal img{width:100%;background:#000}
+.gal .row{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:6px}
+.gal .row img{aspect-ratio:1;object-fit:cover}
+.empty{display:grid;place-items:center;gap:10px;aspect-ratio:16/9;border:1px dashed var(--line);color:var(--soft);font-weight:500}
+.luz{font-size:14px;color:var(--soft);margin:8px 0 10px;border-left:3px solid var(--am);padding-left:10px}.luz b{color:var(--ink);font-weight:600;margin-right:6px}.sky{margin:8px 0 2px}.sky svg{display:block;width:100%;height:auto}.sky figcaption{font-size:13px;color:var(--soft);margin-top:4px}
+.cap2{font-size:13px;color:var(--soft)}
+.ls{list-style:none;margin:0 0 14px;padding:0;font-size:15px}
+.ls li{padding:6px 0;border-bottom:1px solid var(--line)}
+.ls li::before{content:"✓ ";color:var(--vd);font-weight:600}
+.ls.f li::before{content:"○ ";color:var(--am)}
+.sin{font-size:16px;line-height:1.55;margin:0 0 16px}
+.cr{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:4px}
+.cr li{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:10px;align-items:baseline;background:var(--card);padding:9px 12px;font-size:14px}
+.cr b{color:var(--am);font-weight:600}
+.cr em{font-style:normal;color:var(--soft);font-size:13px}
+.ls.tr li::before{content:"♪ ";color:var(--az)}
+.lbl{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--soft);margin:0 0 4px}
+.quote{font-family:Enligas,Georgia,serif;font-size:clamp(24px,2.8vw,32px);line-height:1;color:var(--am);margin:6px 0 16px}
+.obs{border-left:3px solid var(--am);background:var(--card);padding:10px 14px;margin:0 0 16px;font-weight:500}
+.refs{display:flex;flex-direction:column;gap:6px;margin:0 0 16px}
+.refs a{display:block;padding:11px 14px;background:var(--card);color:var(--ink);font-weight:500;text-decoration:none;border-left:3px solid var(--az)}
+.refs a:hover,.refs a:focus-visible{background:var(--am);color:#000;outline:none}
+.nav2{display:flex;gap:8px;margin-top:10px}
+.nav2 button{width:48px;height:48px;border:1px solid var(--line);background:transparent;color:#fff;font-size:24px;cursor:pointer}
+.ppl{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+.ppl div{background:var(--card);padding:16px;min-height:120px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.ppl b{font-size:19px;font-weight:600;line-height:1.15}
+.ppl span{font-size:13px;font-weight:500;color:var(--am)}
+.ppl span.no{color:var(--soft)}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(16px,3vw,36px);margin-bottom:28px;align-items:start}
+.lbg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+.lbg img{aspect-ratio:1;object-fit:cover;width:100%}
+.lbg img.w{grid-column:span 2;grid-row:span 2}
+.lbg.few{grid-template-columns:repeat(2,minmax(0,1fr))}.lbg.one{grid-template-columns:minmax(0,1fr)}.lbg.one img{aspect-ratio:auto}
+.feat .nm{font-size:clamp(22px,2.4vw,30px);font-weight:600;margin:0 0 10px}
+.feat .ph2{aspect-ratio:16/9;font-size:15px}.feat .ph2 .ic{--s:56px}
+.feat .lk{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:6px}.feat .lk a{font-weight:500;font-size:15px}
+.art .pic,.art .nmb{all:unset;cursor:pointer;display:block}
+.art .pic{width:100%}
+.art .nmb{font-size:17px;font-weight:600}
+.art .nmb:hover,.art .nmb:focus-visible{color:var(--am)}
+.art .pic:focus-visible,.art .nmb:focus-visible{outline:3px solid var(--am);outline-offset:2px}
+.art.on{outline:3px solid var(--am);outline-offset:-3px}
+#parts{grid-template-columns:repeat(6,minmax(0,1fr))}@media(max-width:860px){#parts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:4px}.pg a{display:block;position:relative}.pg img{width:100%;aspect-ratio:1;object-fit:cover;display:block;transition:opacity .15s}.pg a:hover img,.pg a:focus-visible img{opacity:.75}.pg a:focus-visible{outline:3px solid var(--am);outline-offset:1px}
+.arts{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.art{background:var(--card);display:flex;flex-direction:column}
+.art img,.art .ph2{width:100%;aspect-ratio:3/2;object-fit:cover}
+.ph2{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:10px;padding:16px;border:1px dashed var(--line);color:var(--soft);font-size:13px;font-weight:500}
+.ph2 .ic{--s:38px}
+.art .tx{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.art .tx b{font-size:17px;font-weight:600}
+.art .tx span{font-size:14px;color:var(--soft)}
+.art .tx .tag{align-self:flex-start}
+.art .lk{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:auto;padding-top:4px}
+.art .lk a{font-size:14px;font-weight:500}
+.idv{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px}
+.idv figure{margin:0}
+.idv figcaption{font-size:13px;color:var(--soft);margin-top:4px}
+.four{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin-top:8px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}
+.chips span{background:var(--card);font-size:14px;font-weight:500;padding:8px 12px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.tile{background:var(--card)}
+.tile img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.tile .cap{padding:10px 12px;font-size:14px;font-weight:500}
+.tile .cap span{display:block;font-size:13px;color:var(--soft);font-weight:400}
+.qs{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px}
+.qs li{background:var(--card);border-top:3px solid var(--az);padding:12px 14px;font-size:15px}
+footer{padding:24px max(5vw,16px);color:var(--soft);font-size:13px;background:var(--bg2)}
+@media(max-width:860px){.icons{grid-template-columns:repeat(3,minmax(0,1fr))}.ficha,.feat{grid-template-columns:minmax(0,1fr)}.strip{grid-template-columns:repeat(6,minmax(0,1fr))}.steps{grid-template-columns:repeat(4,minmax(0,1fr))}.four{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.strip{grid-template-columns:repeat(4,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}.lbg{grid-template-columns:repeat(3,minmax(0,1fr))}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.strip button img,.icons a,.icons a .ic{transition:none}}
+</style>
+</head>
+<body>
+<header class="cover">
+ <div class="wrap">
+  <div class="top"><img class="logo" src="img/logo.png" alt="Festival do Brasil"><span>05 JAN 2027 · Brasília</span></div>
+  <h1 style="position:absolute;left:-9999px">Festival do Brasil · Interlúdios</h1>
+  <div class="icons">
+   <a href="#escopo"><span class="ic i-est"></span>Escopo e equipe</a>
+   <a href="#roteiro"><span class="ic i-los"></span>Roteiro do dia</a>
+   <a href="#telas"><span class="ic i-bri"></span>Telas e kit</a>
+   <a href="#interludios"><span class="ic i-cat"></span>Interlúdios</a>
+   <a href="#personagens"><span class="ic i-sol"></span>Brasil profundo</a>
+   <a href="#artistas"><span class="ic i-los"></span>Artistas e fotógrafos</a>
+   <a href="#pesquisa"><span class="ic i-bri"></span>Pesquisa de imagens</a>
+   <a href="#idv"><span class="ic i-xad"></span>Identidade visual</a>
+   <a href="#estudos"><span class="ic i-est"></span>Estudos soltos</a>
+   <a href="#decidir"><span class="ic i-sol"></span>Falta decidir</a>
+  </div>
+  <p class="lead">Caderno de direção dos 11 interlúdios do Festival do Brasil.<br>O que já temos, o que falta e quem faz parte do time.</p>
+ </div>
+</header>
+<nav aria-label="Seções"><a href="#escopo">Escopo e equipe</a><a href="#roteiro">Roteiro do dia</a><a href="#telas">Telas e kit</a><a href="#interludios">Interlúdios</a><a href="#personagens">Brasil profundo</a><a href="#artistas">Artistas e fotógrafos</a><a href="#pesquisa">Pesquisa de imagens</a><a href="#idv">Identidade visual</a><a href="#estudos">Estudos soltos</a><a href="#decidir">Falta decidir</a></nav>
+<main id="solo" class="band" hidden></main>
+<div class="band" style="padding-block:20px">
+ <div class="wrap facts">
+  <div><b>11</b><span>interlúdios</span></div><div><b>1 A 5 MIN</b><span>cada, na troca de palco</span></div><div><b>~18 MIN</b><span>de conteúdo no total</span></div><div><b>14H–2H40</b><span>05 JAN 2027</span></div><div><b>5 + 4</b><span>telas + estrelas</span></div><div><b>30/12</b><span>tudo pronto</span></div>
+ </div>
+</div>
+
+<section class="band alt" id="escopo">
+ <div class="wrap">
+  <h2><span class="ic i-est"></span>Escopo e equipe</h2>
+  <p class="rule">O que a equipe de visuais entrega, tudo no pixel map (telas 01 a 05, estrelas e torres) até 30/12.</p>
+  <div class="dlv">
+   <div class="w"><b>9</b><h4>Shows</h4><ul class="sl"><li><em>2 × 90 min</em>BaianaSystem e BB</li><li><em>5 × 60 min</em>Coletivo 1 · Ganjaman<br>Arranjo Urbano · Emicida<br>Arranjo Rock · Deadfish, Fresno e Black Pantera<br>Arranjo Pop · Jão e Liniker<br>Coletivo 2 · Pretinho da Serrinha</li><li><em>2 × 30 min</em>Igor Kannário e Roger Waters</li></ul><span class="tag r">Tela nos shows: a confirmar</span></div>
+   <div class="w"><b>11</b><h4>Interlúdios</h4><ul class="sl"><li><em>1 × 5 min</em>08 · Trajetória Lula</li><li><em>1 × 3 min</em>07 · Virada da Vitória</li><li><em>1 × 2 min</em>09 · Krenak e povos originários</li><li><em>8 × 1 min</em>01 · Povo e Portrait<br>02 · Gente (50 s)<br>03 · Abdias Nascimento<br>04 · Fernanda Torres<br>05 · Conceição Evaristo<br>06 · Mulheres Samba<br>10 · Gil<br>11 · Frases animadas</li><li><em>~18 min</em>No total</li></ul></div>
+   <div><b>3</b><h4>Vinhetas do logo</h4><p>Logo do Festival, 30 s cada.</p><p class="who"><span>Quem faz</span>Bê e Rodrigo</p></div>
+   <div><b>6</b><h4>Loops genéricos</h4><p>Feitos com elementos da IDV.</p><p class="who"><span>Quem faz</span>3 Letícia · 3 Chico</p><span class="tag r">Duração: a confirmar</span></div>
+   <div><b>2</b><h4>Athos Bulcão</h4><p>Um com as bandeiras dos estados da IDV e outro com os ícones da IDV.</p><p class="who"><span>Quem faz</span>Grazzi e Tati</p></div>
+   <div><b>9</b><h4>Programação</h4><p>Programação do Festival em cada intervalo e troca de palco (9 trocas).</p><p class="who"><span>Quem faz</span>Bê e Rodrigo</p><span class="tag r">Versões: a confirmar</span></div>
+   <div><b>9</b><h4>Chamada das bandas</h4><p>Nome do grupo com a IDV, uma por show.</p><p class="who"><span>Quem faz</span>Bê e Rodrigo</p><span class="tag r">Convidados: a confirmar</span></div>
+   <div><b>6+</b><h4>Avisos</h4><p>Água, banheiros, fraldários, alimentação, em breve e próxima atração.</p><p class="who"><span>Quem faz</span>Bê e Rodrigo</p><span class="tag r">Lista final: a confirmar</span></div>
+  </div>
+  <h3>Quem faz cada interlúdio</h3>
+  <div class="qfg" id="qfg"></div>
+  <h3>Etapas</h3>
+  <ol class="steps"><li class="now">Organizar o que temos</li><li>Roteiro e pesquisa</li><li>Frame-chave aprovado</li><li>Produção e som</li><li>Previz e aprovação</li><li>Entrega 30/12</li><li>Ajustes e ensaios 02 a 04/01</li></ol>
+  <h3>Equipe em números</h3>
+  <div class="facts" id="num"></div>
+  <h3>Equipe em Brasília</h3>
+  <div class="ppl2" id="eqb"></div>
+  <h3>Equipe remota</h3>
+  <div class="ppl2" id="eqr"></div>
+ </div>
+</section>
+
+<section class="band alt" id="roteiro">
+ <div class="wrap">
+  <h2><span class="ic i-los"></span>Roteiro do dia</h2>
+  <ol class="tl" id="tl"></ol>
+ </div>
+</section>
+
+<section class="band" id="telas">
+ <div class="wrap">
+  <h2><span class="ic i-bri"></span>Telas e kit de criação</h2>
+  <p class="rule">Todos os interlúdios usam telas 01 a 05, estrelas e torres de delay, sempre com trilha.</p>
+  <p class="small">Palco virado para o oeste, de costas para o Congresso. Das 14h ao pôr do sol (18h48), o sol bate de frente nas telas.</p>
+  <h3>Pixel map atualizado</h3>
+  <img src="img/pm_canvas.jpg" alt="Pixel map reduzido com as 5 telas e as 4 estrelas">
+  <img src="img/pm_torres.jpg" alt="Pixel map das torres de delay" style="margin-top:6px">
+  <p class="small" style="margin-top:8px">Kit de 03/12, versão reduzida.</p>
+  <h3>Links</h3>
+  <div class="slots">
+   <div><b>Kit pixel map</b><span>KIT PIXEL MAP › FF2027_KIT_PIXEL_MAP.zip</span><em>Link a inserir</em></div>
+   <div><b>Pasta raiz IDV</b><span>APOIO › IDV FF 2027</span><em>Link a inserir</em></div>
+   <div><b>Pasta raiz de criação</b><span>Pasta a definir</span><em>Link a inserir</em></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="interludios" tabindex="-1" style="padding-top:28px">
+ <div class="wrap">
+  <h2><span class="ic i-cat"></span>Interlúdios</h2>
+  <div class="strip" id="strip"></div>
+  <div class="frame" id="ficha" aria-live="polite"></div>
+  <div class="nav2"><button type="button" id="prev" aria-label="Anterior">‹</button><button type="button" id="next" aria-label="Próximo">›</button></div>
+ </div>
+</section>
+
+<section class="band" id="personagens">
+ <div class="wrap">
+  <h2><span class="ic i-sol"></span>O Brasil profundo</h2>
+  <p class="small">Dica do Bebeto: os personagens que, no olhar do presidente, representam o Brasil de verdade, como dizia Machado de Assis e ecoou Ariano Suassuna.</p>
+  <div class="ppl" id="ppl"></div>
+ </div>
+</section>
+
+<section class="band alt" id="artistas">
+ <div class="wrap">
+  <h2><span class="ic i-los"></span>Artistas e fotógrafos convidados</h2>
+  <div class="feat" id="feat" aria-live="polite" tabindex="-1"></div>
+  <h3>Convidados</h3>
+  <div class="arts" id="arts"></div>
+ </div>
+</section>
+
+<section class="band" id="pesquisa">
+ <div class="wrap">
+  <h2><span class="ic i-bri"></span>Pesquisa de imagens</h2>
+  <div class="feat" id="pfeat" aria-live="polite" tabindex="-1"></div>
+  <h3>Fontes</h3>
+  <div class="arts" id="parts"></div>
+ </div>
+</section>
+
+<section class="band alt" id="idv">
+ <div class="wrap">
+  <h2><span class="ic i-xad"></span>Identidade visual</h2>
+  <div class="idv">
+   <figure><img src="img/kv02.jpg" alt=""><figcaption>Aplicação principal</figcaption></figure>
+   <figure><img src="img/kv05.jpg" alt=""><figcaption>Key visual amarelo</figcaption></figure>
+   <figure><img src="img/kv06.jpg" alt=""><figcaption>Padrão de bandeiras</figcaption></figure>
+   <figure><img src="img/kv09.jpg" alt=""><figcaption>Cores</figcaption></figure>
+   <figure><img src="img/kv07.jpg" alt=""><figcaption>Burn e Chunk</figcaption></figure>
+   <figure><img src="img/kv08.jpg" alt=""><figcaption>Enligas e Relaxe</figcaption></figure>
+   <figure><img src="img/kv10.jpg" alt=""><figcaption>Elementos</figcaption></figure>
+   <figure><img src="img/kv14.jpg" alt=""><figcaption>Cartaz</figcaption></figure>
+   <figure><img src="img/kv15.jpg" alt=""><figcaption>Cartazes animais</figcaption></figure>
+  </div>
+  <h3>Série 4L</h3>
+  <div class="four"><img src="img/kv26.jpg" alt=""><img src="img/kv27.jpg" alt=""><img src="img/kv28.jpg" alt=""><img src="img/kv29.jpg" alt=""><img src="img/kv30.jpg" alt=""></div>
+ </div>
+</section>
+
+
+<section class="band" id="estudos">
+ <div class="wrap">
+  <h2><span class="ic i-est"></span>Estudos soltos</h2>
+  <p class="small">Sem interlúdio definido. Feitos no palco anterior.</p>
+  <div class="tiles" id="studies"></div>
+ </div>
+</section>
+
+<section class="band alt" id="decidir">
+ <div class="wrap">
+  <h2><span class="ic i-sol"></span>Falta decidir</h2>
+  <ol class="qs" id="qs"></ol>
+ </div>
+</section>
+<footer>Fontes: roteiro dos interlúdios, estrutura de roteiro, interlúdio 4L, KV, apresentação de artistas e pasta POSSE 2027 · 03/12/2026</footer>
+
+<script>
+{
+const pad=n=>String(n).padStart(2,'0');
+const $=id=>document.getElementById(id);
+const ICS=['est','sol','cat','xad','los','bri'];
+const ic=(k,s)=>`<span class="ic i-${ICS[k%ICS.length]}"${s?` style="--s:${s}px"`:''}></span>`;
+
+
+const R={dir:["Direção","sol"],vis:["Criação visual","est"],ope:["Operação e técnica","xad"],som:["Som","cat"],rot:["Roteiro","los"],pro:["Produção","bri"]};
+const SW={td:["TouchDesigner","TD","#0d0d0d","#fff"],ae:["After Effects","Ae","#00005b","#9999ff"],pr:["Premiere","Pr","#00005b","#ea77ff"],d3:["3D","3D","#e8e8e8","#111"],bl:["Blender","3D","#e8e8e8","#111"],ai:["IA","IA","#0b3d2e","#5af2b4"]};
+const ED=[
+ {n:"Batman Zavareze",r:"dir",rl:"Direção"},
+ {n:"Tatiane",r:"dir",rl:"Assistente de direção",sw:["ae","ai"],sk:["Criação de conteúdo"]},
+ {n:"Mila",r:"dir",rl:"Assistente de direção",sk:["Roteiro geral do festival"]}
+];
+const EB=[
+ {n:"Caio",r:"vis",sw:["td","bl"],sk:["Operação"]},
+ {n:"Sarah Ahab",r:"vis",sw:["td"],sk:["Operação ao vivo"],nt:"Aracaju · 26/12 a 06/01"},
+ {n:"Letícia Pantoja",r:"vis",sw:["ae"],st:"Estilo: colagens"},
+ {n:"Grazzi",r:"vis",sw:["ae","d3"],nt:"Estadia no DF por conta própria"},
+ {n:"Chico Abreu",r:"vis",sw:["ai","ae"],sk:["Operação"],nt:"RJ"},
+ {n:"João",r:"vis",sw:["pr"],nt:"27/12 a 06/01"},
+ {n:"Nado",r:"som",sk:["Sound design"]},
+ {n:"Bodão",r:"ope",sk:["Técnico","VJ"],nt:"SP · ainda não retornou"}
+];
+const ER=[
+ {n:"Bê",r:"vis",sw:["ae"],nt:"RJ"},
+ {n:"Rodrigo Mantega",r:"vis",sw:["ae"],nt:"RJ"},
+ {n:"Duda",r:"vis",sw:["ae"],sk:["Composições especiais"],nt:"Até 30/12"},
+ {n:"Bebeto",r:"rot"},
+ {n:"Pedro",r:"rot",nt:"Local a confirmar"},
+ {n:"Camila",r:"pro",sk:["Regularização das obras","Apoio"]}
+];
+const ric=r=>`<span class="ic i-${R[r][1]}" style="--s:22px" title="${R[r][0]}"></span>`;
+const badge=k=>{const w=SW[k];return `<span class="swb"><i style="background:${w[2]};color:${w[3]}">${w[1]}</i>${w[0]!=w[1]?w[0]:''}</span>`};
+const card=p=>`<div class="pp"><div class="hd">${ric(p.r)}<b>${p.n}</b></div><div class="rl">${p.rl||R[p.r][0]}</div>${p.sw?`<div class="sws">${p.sw.map(badge).join('')}</div>`:''}${p.sk?`<div class="sw">${p.sk.map(x=>`<span>${x}</span>`).join('')}</div>`:''}${p.st?`<div class="st">${p.st}</div>`:''}${p.nt?`<div class="nt">${p.nt}</div>`:''}</div>`;
+$('eqb').innerHTML=ED.concat(EB).map(card).join('');
+$('eqr').innerHTML=ER.map(card).join('');
+{const all=ED.concat(EB,ER),c=k=>all.filter(p=>(p.sw||[]).some(x=>k.includes(x))).length;
+$('num').innerHTML=[[ED.length+EB.length,"em Brasília"],[ER.length,"remotos"],[c(["ae"]),"After Effects"],[c(["d3","bl"]),"3D"],[c(["td"]),"TouchDesigner"],[c(["pr"]),"Premiere"]].map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('');}
+
+const TS=[["Thiago Santos · Equipe g20","https://drive.google.com/drive/folders/1XuAUpEFkxtFcHCw_ofn2tALSPStI8dss?usp=sharing"],["Thiago Santos · Recortadas","https://drive.google.com/drive/folders/1qmrJoa1f6TZtQkRWP1ODmXMXauOqKhcx?usp=sharing"],["Thiago Santos · Diversas","https://drive.google.com/drive/folders/1Ton43i9AxSa9al-M2q3FwZibwxoJ1Oni?usp=sharing"]];
+const BEA="https://drive.google.com/drive/folders/1YFazaoSQHKJskHmLVrLIb_GwgsERRiCr?usp=sharing";
+
+const I=[
+ {n:1,eq:[["Composição e animação com as fotos do projeto Olha pra Mim", "Tati"], ["Trilha e SFX", "Nado"]],art:["Thiago Santos"],alt:64.8,h:"14h00",dur:"1 min",cx:"Intermediária",cr:[["11/12","Trilha","Nado"],["15/12","Vídeo demo com marcações","João"],["21/12","Composição e animação para aprovação","Tati → Batman"]],sin:"Povo e Portrait abre o Festival do Brasil logo depois da última posse. Rostos de brasileiros e brasileiras, fotografados por Thiago Santos no projeto Olha pra Mim, vão tomando as telas, as estrelas e as torres, um a um, como na referência do Batman, até virar multidão. Em um minuto, animado no pulso da percussão e das vozes do povo, o palco se enche de gente olhando de volta para um milhão de pessoas na Esplanada: o Brasil se vendo no Brasil.",t:"Povo e Portrait",s:"Roteiro: Pedro e Tati · abertura do festival, logo depois da posse",img:"v_olha_pra_mim",tag:"Fotos de Thiago Santos, Olha pra Mim (autorizadas)",ref:[["Referência Batman (Instagram)","https://www.instagram.com/p/CPgYKh5lx9O/?img_index=4"],...TS],tr:["60 s em três tempos: chegada (0 a 15 s), crescimento (15 a 45 s) e explosão (45 a 60 s)","Percussão brasileira e vozes de multidão. Palmas e coro, sem fala","BPM fixo e acentos marcados, para o João marcar no demo: cada acento troca um bloco de rostos","Final que já entrega o clima do Igor Kannário (pagodão baiano)"],tem:["Fotos autorizadas do Thiago Santos (3 pastas)","Referência do Batman","Lugar na abertura"],falta:["Trilha (Nado, 11/12)","Vídeo demo com marcações (João, 15/12)","Composição e animação (Tati, 21/12)"]},
+ {n:2,eq:[["Captação", "Batman e Kfouri"], ["Edição", "João"], ["Trilha e SFX", "Nado"]],alt:57.9,h:"14h30",dur:"50 s",t:"Gente",s:"Lido por Caetano · plano B: outro grande nome da música",img:"v_gente",vid:"v_gente",sim:[["g_frontal_1430","Simulação no palco · 14h30"],["g_pixelmap","Composição no pixel map"]],ref:[["Referência (Instagram)","https://www.instagram.com/reels/DeVvJVylEmo/"]],tem:["Texto: Gente, de Caetano","Plano B","Referência"],falta:["Gravar a leitura","Trilha"]},
+ {n:3,eq:[["Layout e animação", "Bê"], ["Trilha e SFX", "Nado"]],art:["Marcos Santos"],alt:42.9,h:"15h35",dur:"1 min",t:"Abdias Nascimento",s:"Ao som de tambores, macumba",img:"v_oke",tag:"Estudo Panorama Okê",more:["v_autores_negros"],res:["p_abdias","a_usp"],tem:["Estudo Panorama Okê","Direção de som","Fotos de Abdias","Colagem USP (Marcos Santos)"],falta:["Roteiro","Obras de Abdias","Trilha"]},
+ {n:4,eq:[["Edição", "João"], ["Trilha e SFX", "Nado"]],alt:28.0,h:"16h40",dur:"1 min",t:"Fernanda Torres",s:"“Nós vamos sorrir” · plano B: juventude, ditadura e enfrentamento",img:"v_paiva",vid:"v_paiva",sim:[["v_ainda_estou_aqui","Estudo Ainda Estou Aqui"]],obs:"Sugestão: paralaxe com a foto da família Paiva, usando o áudio do vídeo.",tem:["Vídeo da cena","Estudo Ainda Estou Aqui","Plano B"],falta:["Autorizar a cena","Montagem e trilha"]},
+ {n:5,eq:[["Captação", "Batman e Kfouri"], ["Composição e edição", "Letícia"], ["Trilha e SFX", "Nado"]],alt:13.2,h:"17h45",dur:"1 min",t:"Conceição Evaristo",s:"Leitura de Um defeito de cor",img:null,tem:["Obra definida"],falta:["Trecho","Leitura gravada","Referências","Trilha"]},
+ {n:6,eq:[["Edição e animação das obras de Bea", "Grazzi"], ["Captação", "Batman e Kfouri"], ["Edição", "João"], ["Trilha e SFX", "Nado"]],art:["Bea Machado"],alt:-1.3,h:"18h50",dur:"1 min",t:"Mulheres Samba",s:"Fotos de Bea Machado (Sambistas)",img:"v_samba",more:["v_ivone_lara","v_mosaico_vermelho"],tag:"Estudos prováveis",ref:[["Bea Machado · Sambistas (ainda não autorizada)",BEA]],tem:["Pasta Sambistas da Bea","Estudos Samba e D. Ivone Lara"],falta:["Autorização da Bea","Confirmar estudos","Trilha"]},
+ {n:7,eq:[["Roteiro", "Pedro"], ["Edição", "Editor do Pedro"], ["Motion e animações", "Chico"], ["Trilha e SFX", "Nado"]],art:["Ricardo Stuckert"],alt:-16.4,h:"20h00",dur:"3 min",t:"Virada da Vitória",s:"Roteiro: Pedro e Tati · antes do discurso",img:null,pol:1,res:["p_constituinte","p_margaridas","a_ricardo2"],tem:["Pesquisa do Memorial da Democracia","Ricardo Stuckert"],falta:["Roteiro","Referências","Trilha"]},
+ {n:8,eq:[["Roteiro e pesquisa (já temos)", "Tati e Pedro"], ["Upscale de imagens e vídeos", "Tati"], ["Animação", "Duda e Letícia"], ["Montagem", "João"], ["Trilha e SFX", "Nado"]],art:["Ricardo Stuckert"],alt:-24.5,h:"20h40",dur:"5 min",hn:"Calculado: 20h05 + 35 min de discurso.",t:"Trajetória Lula",s:"Roteiro: Pedro e Tati · Lula, Luta, Liberdade e Legado · 5 min, depois do discurso",img:"kv26",more:["kv27","kv29"],tag:"Série 4L do KV",pol:1,res:["p_stuckert","p_greve_volks","p_diretas","a_ricardo1"],fr:"“O L é de vocês, foram vocês que o ergueram.”",tem:["Conceito, imagens e trilha descritos","Pesquisa ampla de arquivo","Série 4L"],falta:["Roteiro de montagem","Mobilizações de 2026","Trilha"]},
+ {n:9,art:["Luiz Bering","Araquém Alcântara","Yrerewa Krenak"],alt:-49.6,h:"23h25",dur:"2 min",hn:"Calculado: logo antes do BB (23h30). O roteiro deixa um intervalo entre o fim do RW e o BB.",t:"Krenak e povos originários",s:"Fotos de Araquém Alcântara · homenagem a Raoni",img:"v_krenak",res:["p_tuira","lb03","lb06"],tem:["Estudo Floresta tropical","Povos originários de Thiago Santos","Yrerewa Krenak","Fotos de Luiz Bering"],falta:["Fotos de Araquém","Homenagem a Raoni","Trilha"]},
+ {n:10,eq:[["Composição (se usarmos o vídeo do Chico) e animação", "Chico"], ["Captação", "Batman e Kfouri"], ["Edição", "João"], ["Trilha e SFX", "Nado"]],alt:-50.3,h:"01h00",dur:"1 min",t:"Gil",s:"Cultura",img:null,ref:[["Referência (Instagram)","https://www.instagram.com/reels/DZhjKWvlOYK/"]],tem:["Tema","Referência"],falta:["Roteiro","Imagens","Trilha"]},
+ {n:11,eq:[["Composição e animação", "Rodrigo"]],alt:-38.1,h:"02h40",dur:"1 min",t:"Frases animadas",s:"Bora Brasil … até Darcy Ribeiro · dispersão do público",img:"kv05",tag:"Tipografia do KV",res:["p_darcy"],fr:"“A coisa mais importante para os brasileiros é inventar o Brasil que nós queremos.”",tem:["Frase final","Tipografia do KV"],falta:["Lista de frases","Animação"]}
+];
+const C=['#00a912','#ffed00','#ff0000','#0024ff','#5600af','#fdb913','#ff0000','#000','#00a912','#ffed00','#0024ff'];
+
+const SKY=a=>a>30?["#3d7bd6","#7fb0e6","#cfe2f1"]:a>15?["#3f78c8","#86b2de","#e3e6e6"]:a>0?["#4a6aa8","#a7a9c8","#f0cdb4"]:a>-6?["#28365f","#7b6f9a","#d99aa0"]:a>-12?["#121a38","#26305a","#4a4f7e"]:["#04060f","#080d1f","#1c1a2e"];
+const skyTxt=a=>a>30?`Dia claro. Sol alto (${Math.round(a)}°), nas costas do público.`:a>15?`Tarde. Sol a ${Math.round(a)}°, nas costas do público e batendo de frente nas telas.`:a>0?`Fim de tarde. Sol baixo (${Math.round(a)}°), batendo de frente nas telas.`:a>-6?`Pôr do sol (18h48). Céu do leste rosado e escurecendo atrás do palco.`:a>-12?`Crepúsculo. Céu azul-escuro.`:`Noite.`;
+const skySVG=(i,k)=>{const a=i.alt,c=SKY(a),w=a>30?.5:a>15?.55:a>0?.45:a>-6?.12:0,day=a>0;
+ const scr=["#ff3b30","#ffed00","#00ff18","#2a63ff","#ff2bd6"],X=[150,262,374,486,598],W=[104,104,104,104,104],Y=[150,158,150,158,150];
+ const star=(cx,cy,r)=>{let d='';for(let j=0;j<10;j++){const ang=-Math.PI/2+j*Math.PI/5,rr=j%2?r*.42:r;d+=(j?'L':'M')+(cx+rr*Math.cos(ang)).toFixed(1)+' '+(cy+rr*Math.sin(ang)).toFixed(1)}return `<path d="${d}Z" fill="${day?'#d9dde3':'#fff'}" opacity="${day?.7:.95}"/>`};
+ const sil=a>15?"#4a5560":day?"#3c3f52":a>-6?"#1c2236":"#05070d";
+ return `<svg viewBox="0 0 800 260" role="img" aria-label="Simulação do céu às ${i.h} na Esplanada"><defs><linearGradient id="g${k}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c[0]}"/><stop offset=".6" stop-color="${c[1]}"/><stop offset="1" stop-color="${c[2]}"/></linearGradient></defs>
+ <rect width="800" height="260" fill="url(#g${k})"/>
+ <g fill="${sil}"><rect x="520" y="62" width="16" height="140"/><rect x="542" y="62" width="16" height="140"/><path d="M430 128 Q470 150 510 128 Z"/><path d="M590 140 Q615 112 640 140 Z"/><rect x="420" y="128" width="240" height="10"/></g>
+ <rect x="120" y="134" width="620" height="96" fill="${a>15?'#59636e':day?'#4b4a58':'#0b0e16'}"/>
+ ${X.map((x,j)=>`<rect x="${x}" y="${Y[j]}" width="${W[j]}" height="58" fill="${scr[j]}"/><rect x="${x}" y="${Y[j]}" width="${W[j]}" height="58" fill="${a>0&&a<=15?'#ffe2c4':'#e9eef3'}" opacity="${w}"/>`).join('')}
+ ${[220,350,480,610].map(x=>star(x,112,18)).join('')}
+ <rect y="226" width="800" height="34" fill="${day?'#2b3326':'#030406'}"/></svg>`};
+const th=i=>i.img||(i.res&&i.res[0]);
+const st=$('strip'),fi=$('ficha');
+st.innerHTML=I.map((i,k)=>`<button type="button" data-k="${k}" aria-pressed="false" aria-label="${pad(i.n)} ${i.t}" style="--c:${C[k]}">${th(i)?`<img src="img/${th(i)}.jpg" alt="">`:''}<b>${pad(i.n)}</b><i>${i.h}</i></button>`).join('');
+let cur=0;
+const show=k=>{cur=(k+I.length)%I.length;const i=I[cur];
+ st.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j==cur));
+ fi.innerHTML=frameHTML(cur)+`<p style="margin:10px 0 0;font-size:13px"><a class="open" href="#i${pad(i.n)}">Abrir em tela cheia →</a></p>`;if(typeof paintEnt=='function')paintEnt();};
+st.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.k)});
+$('prev').onclick=()=>show(cur-1);
+$('next').onclick=()=>show(cur+1);
+$('interludios').addEventListener('keydown',e=>{if(e.key=='ArrowLeft')show(cur-1);if(e.key=='ArrowRight')show(cur+1)});
+
+const T=[
+ ["10h","ex","","Posse","Senado, desfile, posse no Congresso e Planalto · até 13h"],
+ ["14h00","i",1],
+ ["14h00","s","Palco 1","Igor Kannário convida Ju Moraes e Michele Andrade","30 min"],
+ ["14h30","i",2],
+ ["14h35","s","Palco 2","Coletivo 1 (Ganjaman)","Criolo, Fafá de Belém, Ney Matogrosso, Seu Jorge e outros · 60 min"],
+ ["15h35","i",3],
+ ["15h40","s","Palco 1","Arranjo Urbano (Emicida)","Djonga, BK, Negra Li, Xamã e outros · 60 min"],
+ ["16h40","i",4],
+ ["16h45","s","Palco 2","Arranjo Rock: Deadfish, Fresno e Black Pantera convidam","Pitty, Lulu Santos, Samuel Rosa e outros · 60 min"],
+ ["17h45","i",5],
+ ["17h50","s","Palco 1","Arranjo Pop (Jão e Liniker)","Ivete Sangalo, Ludmilla, Pabllo Vittar e outros · 60 min"],
+ ["18h50","i",6],
+ ["18h55","s","Palco 2","Coletivo 2 (Pretinho da Serrinha)","Alcione, Caetano, Chico Buarque, Gilberto Gil, Zeca Pagodinho e outros · 60 min"],
+ ["20h00","i",7],
+ ["20h05","s","Palco 1","Discurso do presidente Lula","35 min"],
+ ["20h40","i",8],
+ ["20h50","s","Palco 2","Roger Waters","30 min"],
+ ["23h25","i",9],
+ ["23h30","s","Palco 1","BB","90 min"],
+ ["01h00","i",10],
+ ["01h05","s","Palco 2","BaianaSystem e Nação Zumbi convidam Anitta, Margareth Menezes e João Gomes","Part. Manu Chao e Tom Morello · 90 min"],
+ ["02h40","i",11]
+];
+$('tl').innerHTML=T.map(t=>{if(t[1]=='i'){const i=I[t[2]-1];return `<li class="it"><time>${t[0]}</time><div class="ev"><button type="button" data-n="${t[2]-1}"><span>${pad(i.n)}</span>${i.t}</button><small>Interlúdio · ${i.dur||'1 min'} · <a href="#i${pad(i.n)}">página</a></small></div></li>`}
+ return `<li class="${t[1]=='ex'?'ex':''}"><time>${t[0]}</time><div class="ev">${t[2]?`<span class="pl">${t[2]}</span>`:''}<b>${t[3]}</b><small>${t[4]}</small></div></li>`}).join('')+'<li class="ex"><time></time><div class="ev"><b>Fim do festival</b></div></li>';
+$('tl').addEventListener('click',e=>{const b=e.target.closest('button[data-n]');if(b){show(+b.dataset.n);$('interludios').scrollIntoView({behavior:'smooth'})}});
+
+const A=[
+ {n:"Luiz Bering",l:"",d:"Pasta APOIO › PESQUISA IMAGENS. Também aparece no estudo “Fotos de Luiz Bering no palco”",s:"Autorizado",k:"g",s2:"Liberado pelo Bebeto",lb:"Fotógrafo liberado",g:Array.from({length:18},(_,k)=>"lb"+pad(k+1))},
+ {n:"Thiago Santos",l:"Recife, PE",d:"Projeto Olha pra Mim · pensado para o 01",s:"Autorizado",k:"g",u:"https://www.instagram.com/projetoolhapramim",dr:[["Equipe g20",TS[0][1]],["Recortadas",TS[1][1]],["Diversas",TS[2][1]]]},
+ {n:"Ricardo Stuckert",l:"Brasília, DF",d:"Encontros, afetos e emoções do povo brasileiro",g:["a_ricardo1","a_ricardo2","a_ricardo3","a_ricardo4"],s:"A pedir",u:"https://www.flickr.com/photos/lulaoficial/albums/"},
+ {n:"Marcos Santos",l:"USP Imagens",d:"Colagem de personalidades negras",g:["a_usp"],s:"A pedir"},
+ {n:"Bea Machado",l:"",d:"Sambistas · pensada para o 06",s:"Ainda não autorizada",k:"r",dr:[["Pasta Sambistas",BEA]]},
+ {n:"Alex Oliveira",l:"Jequié, BA",d:"Fotoperformance Popular · retratos e fundos cromáticos",s:"A pedir",u:"https://www.instagram.com/fotoperformancepopular"},
+ {n:"Roberto Stuckert Filho",l:"",d:"Vozes do Povo · manifestações e cartazes",s:"A pedir",u:"https://www.instagram.com/stuckert"},
+ {n:"Samuel Macedo",l:"Ceará",d:"Cor, festas e cultura popular do Nordeste",s:"Contato via Valentino",k:"c",u:"https://www.instagram.com/samuelmacedo_fotografo"},
+ {n:"Marilu Cruz",l:"Pará",d:"Redes de Afeto e Resistência, Marajó",s:"Sem contato",k:"r",u:"https://fotodoc.com.br/en/portfolio-en/redes-de-afeto-e-resistencia/"},
+ {n:"Yrerewa Krenak",l:"",d:"",s:"A pedir",u:"https://www.instagram.com/yrerewakrenak"},
+ {n:"Marcela Bonfim",l:"Rondônia",d:"(Re)conhecendo a Amazônia Negra",s:"Sem contato",k:"r",u:"https://www.instagram.com/bonfim_marcela"},
+ {n:"Yan Carpenter",l:"",d:"Cotidiano · pasta do G20 ainda não compartilhada",s:"Pasta pendente",k:"c"},
+ {n:"Araquém Alcântara",l:"",d:"Citado no roteiro do interlúdio 09",s:"Sem material",k:"r"}
+];
+const links=a=>`${(a.dr||[]).map(d=>`<a href="${d[1]}" target="_blank" rel="noopener">${d[0]} ↗</a>`).join('')}${a.u?`<a href="${a.u}" target="_blank" rel="noopener">Ver trabalho ↗</a>`:''}`;
+$('arts').innerHTML=A.map((a,k)=>`<div class="art" data-k="${k}"><button type="button" class="pic" data-k="${k}" aria-label="Abrir ${a.n}">${a.g?`<img src="img/${a.g[0]}.jpg" alt="Obra de ${a.n}" loading="lazy">`:`<div class="ph2">${ic(k,38)}Obra a inserir</div>`}</button><div class="tx"><button type="button" class="nmb" data-k="${k}">${a.n}</button><span>${[a.l,a.d].filter(Boolean).join(' · ')}</span><span class="tag ${a.k||''}">${a.s}</span><div class="lk">${links(a)}</div></div></div>`).join('');
+const showArt=(k,go)=>{const a=A[k],n=a.g?a.g.length:0;
+ const gal=n?`<div class="lbg${n==1?' one':n<5?' few':''}">${a.g.map((g,j)=>`<img src="img/${g}.jpg" alt="Obra de ${a.n}"${n>=5&&(j==0||j==9)?' class="w"':''} loading="lazy">`).join('')}</div>`:`<div class="ph2">${ic(k,56)}Obra a inserir${a.dr||a.u?'. Por enquanto, veja nos links ao lado.':''}</div>`;
+ $('feat').innerHTML=`<div><h3 style="margin-top:0">${a.lb||'Artista convidado'}</h3><p class="nm">${a.n}</p><div class="tags"><span class="tag ${a.k||''}">${a.s}</span>${a.s2?`<span class="tag">${a.s2}</span>`:''}</div><p class="small">${[a.l,a.d].filter(Boolean).join(' · ')}</p><div class="lk">${links(a)}</div></div>${gal}`;
+ document.querySelectorAll('#arts .art').forEach(c=>c.classList.toggle('on',+c.dataset.k==k));
+ if(go)$('feat').scrollIntoView({behavior:'smooth',block:'start'});};
+$('arts').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(b)showArt(+b.dataset.k,1)});
+showArt(0);
+
+const RV={"1":[["Conceitos",["As muitas caras (rostos) do Brasil. Basicamente, planos fechados, eventualmente, um ou outro americano e, mais eventualmente ainda, planos de corpo inteiro. Todos tipos Portraits, posando, olhando e para a câmera. Nossa riquíssima diversidade étnica!"]],["Imagens",["Coletar uma série de retratos de artistas diversos: Mestre Julio/Retratos Pintados (Bat libera rapidamente com Mestre Julio), Luiz Bhering/Bebeto (Já Liberado), Retratos Desenhados por Bat (Liberado), Maribe/, Thiago Santos/, Ricardo Stuckert, Acervo do Governo do Ceará, etc."]],["Frases",["O Brasil não é quintal de ninguém. (Lula)"]]],"2":[["Conceitos",["A ideia é mostrarmos a força da alegria que nossa gente tem. Lembrando Oswald de Andrade, no Manifesto do Pau-Brasil: A alegria é a prova dos nove. Este é um interlúdio audiovisual que é um elogio à alegria, que apesar de todos os pesares, é reconhecidamente característico de nossa gente.  Sendo assim, a alegria é nossa arma mais poderosa, da qual não podemos abrir mão nunca."]],["Imagens",["Imagens de Caetano, ou Maria Bethânia, ou Gil, ou Chico Buarque, lendo o trecho, gente é pra brilhar e não, pra morrer de fome, da música Gente. Na verdade, acho que o próprio Caetano deve ler. Ele a lê e, eventualmente, faz algum comentário. Ou, ficamos apenas na reação dele quando acabar de ler.","Imagens de festas e danças dos nossos ritmos mais populares: Maracatu Rural, Jongo, Frevo, Forró, Bumba meu boi, Capoeira, Ciranda, Carimbó, Chula, Fandango.","OBS.: A Giros Filmes, tem todas essas imagens e pode nos disponibilizar, imediatamente. Já fiz uma consulta inicial com o Belisário Franca."]],["Frases",["O samba é o pai da alegria. (Martinho da Vila)","A alegria é a prova dos nove. (Oswald de Andrade)"]]],"3":[["Conceitos",["A presença afro histórica em nosso país, nos orgulha. Ela muito, muito mesmo, nos ofertou. Temos que agradecer e continuar a reparação ora em curso. Amamos, Benedita, Abdias, Ana Elisa, todas as ditas mães pretas e milhares de outras belíssimas pessoas afro-descendentes que nos formaram e continuarão cada vez mais, nos formando."]],["Imagens",["Fotos, imagens em movimento e sons de tambores, danças e vestimentas das religiões de matrizes africanas. Aliás, estas imagens de personagens afros devem estar presentes em quase todos os interlúdios audiovisuais, não os blocando ou estando apenas aqui. Acho que temos que ter essa presença negra – a feminina, a neuro-diversa e a indígena também – ao longo de todo o Festival."]],["Filmes",["Kbella, de Yasmim Tainá (Tento liberar na 2 feira próxima) e Do outro lado do Atlântico, de Milena Manfredini (Idem). Conheço-as. Posso contatá-las. E, Encontro com Milton Santos – A Globalização vista pelo lado de cá, de Silvio Tendler.","Conheço bem sua filha, Ana Rosa Tendler, e acredito que ela toparia com o maior prazer contribuir com os filmes do pai. Digo filmes, pq seus clássicos Jango e JK, têm tudo sobre Ditadura e Democracia, no Brasil."]],["Fotos",["Abdias do Nascimento (CPDOC/FGV):","LINK: Acervo JB/cpdoc@jb.com.br","OBS.: Conversei ontem com o Luiz Bhering e ele topou contribuir gratuitamente com suas fotos, para a Festa da Posse. São belas fotos para o Interlúdio Audiovisual 1, Caras do Brasil, e para à questão indígena."]],["Frases",["Dos novos Palmares nós somos, viemos lutar. (Milton Nascimento)"]]],"4":[["Conceitos",["A juventude carioca da UFF, deflagrou a mobilização estudantil em todo o país. Os jovens que não tinham vivido e enfrentado o que os jovens das gerações anteriores viveram em 20 anos de ditadura militar, acordaram e saíram em defesa daquele sistema em que tinham nascido e vivido, até então: a DEMOCRACIA.","OBS.: Lula vai fazer uma visita de agradecimento aos estudantes da UFF, na próxima 6 feira 27.11.26. Acho que vale filmarmos. Vai ser emocionante!"]],["Imagens",["Imagens da cena de Ainda estou aqui, quando um fotógrafo pede à personagem Eunice Paiva, interpretada pela  Nanda Torres, que ela e os filhos, façam uma cara de triste. Resposta: Nós vamos sorrir, Sorriam! Essa cena pode abrir ou fechar esse interlúdio audiovisual.","Imagens das gigantescas manifestações pró-Lula em outubro último. Usaremos também imagens de arquivo clássicas das manifestações pelo fim da Ditadura Militar - Sindicais, Estudantis, e de toda a população. Acho importante não esquecermos de Cenas da Direta Já, Rio e SP.","Fotos CPDOC/FGV","Matérias de Capas (Primeira Página) de vários jornais no LINK que segue da DOC-FGV:","LINK: https://www.jb.com.br/brasil/politica/2024/01/1048420-comicio-simbolo-das-diretas-ja-completa-40-anos-veja-fotos-do-acervo-do-jb.html","+","Duas ou três fotos com Ulisses, Tancredo, Brizola, Lula, Sobral Pinto e Mário Covas. Colocaria também uma foto do Chico Buarque nesse comício. Uma homenagem. Ele merece.","OBS.: Algo que poderia ser interessante aqui é usarmos, para mostrar as  imagens  das manifestações estudantis desse ano, cenas verticais gravadas por conhecidos nossos, nas passeatas da histórica virada, em todo o país. Se reunirmos o material gravado pela nossa própria equipe, já teremos o suficiente."]],["Frases",["A vida presta. (Nanda Torres)"]]],"5":[["Conceitos",["A literatura brasileira é riquíssima e nos desenha e da forma, à todos nós. Todo bom livro nos salva: nos projeta para o passado e muitas vezes nos faz prever o que vem poraí e sequer ainda tem nome. Sim, claro, nos situa no presente pulsante de cada dia."]],["Imagens",["Imagens de nomes como Machado de Assis, Oswald de Andrade, Mario de Andrade, Graciliano Ramos, Guimarães Rosa, Jorge Amado, Clarice Lispector, Carlos Drummond, João Cabral, Itamar Vieira Junior e Ana Maria Gonçalvez, que acabou de se tornar a primeira mulher negra a virar imortal da ABL, são artista decisivos para a preservação e valorização da cultura brasileira.","Obs.: Novamente a Giros Filmes tem amplo material sobre João Cabral e, por checar, de outros desses nomes citados. Poderíamos também pegar fotos do João, com sua filha Inez. E, também utilizar imagens de meu longa e do curta com o poeta, que pertencem à Giros Filmes/Belisário Franca.","João Moreira Salles tem um filme sobre Jorge Amado. Posso contatá-lo para pedir sua autorização."]],["Frases",["Cada qual sabe amar a seu modo; o modo, pouco importa; o essencial é que saiba amar. (Machado de Assis)","O homem é feito de carne, mas a sua alma é feita de sonhos. (Graciliano Ramos)","Tenho apenas duas mãos e o sentimento do mundo. (Carlos Drummond)","Brasileiros, chegou a hora de realizar o Brasil. (Mário de Andrade)","Liberdade é pouco. O que desejo ainda não tem nome. (Clarice Lispector)","Mestre não é quem sempre ensina, mas quem de repente aprende.(Guimarães Rosa)","Apesar de não ter culpa por ser africana e preta, eu seria constantemente punida por isso. (Ana Maria Gonçalvez)","O meu texto é um lugar onde as mulheres se sentem em casa. (Conceição Evaristo)","&quot;Beleza não é luxo. É uma necessidade! (Adélia Prado)"]]],"6":[["Conceitos",["A entrada das mulheres nas baterias das Escolas de Samba e o significativo aumento de cantoras e grupos de percussão femininos, são uma das maiores conquistas de nossa bela e querida mulherada. Afora algumas grandes intérpretes, como Clara Nunes e Dona Ivone Lara, o samba era uma arte, essencialmente, masculina. É hora de agradecê-las e celebrar essa enorme conquista. O mais que centenário ritmo cara do Brasil, está aí firme e forte, por um motivo muito simples: o samba jamais deixou de se renovar."]],["Fotos e filmes",["O falecido fotógrafo, Henrique Sodré, tem uma série chamada Um Olhar sobre o Samba, com fotos incríveis sobre nossos sambistas. De mulheres têm Dona Ivone Lara, Clementina de Jesus, Cristina Buarque, Lecy Brandão e Beth Carvalho. João Sodré, seu filho já nos cedeu fotos para a Semana de Arte do Rio de Janeiro, e, certamente, nos autorizará novamente o uso gratuito da obra do pai.","A cineasta Susana Lira tem dois ótimos filmes chamados Damas do Samba e Clara Estrela.","OBS.: Já falei com a Susana que liberou esses 2 filmes e o Torre das Donzelas, que tem imagens da Dilma.","O cineasta Luiz Guimarães de Castro, tem um longa, Eu sou o samba, mas pode me chamar de Zé Ketti e um curta Arqueologia do Samba.","OBS: Falei com ele que já nos liberou esses dois docs","E, eu tenho um filme chamado As batidas do samba, que tem muita coisa do Monarco, do pessoal do grupo Fundo de Quintal, Moacyr Luz, Mestre Marçal, Marçalzinho e etc..."]],["Frases",["Voltar, quase sempre, é partir para um outro lugar. (Paulinho da Viola)","Sou uma cidadã brasileira, guerreira e que respeita todos os seres humanos. (Lecy Brandão)","Viver é construir as rimas da luta de cada dia, para afinar o canto e compor a vida. (D. Ivone Lara)","Eu sou a mesma Clementina, moro na mesma casa em que sempre morei e sou felicíssima, está bem? (Clementina de Jesus)","Como posso ter mágoas, com este poder todo que Deus me deu de cantar… (Elza Soares)","O samba é o pai do prazer/ O samba é o filho da dor / O grande poder transformador. (Caetano Veloso)"]]],"7":[["Imagens",["OBS.: Esse interlúdio vai ser feito pelo Pedro e a Tati!"]],["Frases",["OBS.: Conforme"]]],"8":[["Frases",["OBS.: Esse interlúdio vai ser feito pelo Pedro e a Tati!"]]],"9":[["Conceitos",["A questão indígena sempre foi fundamental para o entendimento de nossa história. Agora, nessa última eleição histórica, LULA/TETRA, foi impressionante a mobilização e a alegria dos povos indígenas com a vitória da nossa democracia."]],["Fotos e filmes",["As fotos de indígenas já liberadas e que já enviei de Luiz Bhering.","Os filmes do coletivo Vídeo nas Aldeias, de Vincent Carelli. Coletivo criado há 40 anos e que já formou centenas de cineastas indígenas, como: Martírio e Corumbiara.","OBS.: Já estive com Vincent Carelli e posso consultá-lo."]],["Frases",["Sem demarcação não há possibilidade de uma sobrevivência enquanto sociedade. (Vincent Calleri)","A floresta fala, e é preciso aprender a ouvir. (Ailton Krenak)","Nós, os povos indígenas, somos os guardiões da floresta. Se a floresta for destruída, o mundo inteiro sofrerá as consequências. (Cacique Raoni)","A Terra é viva, ela não pode ter dono. (David Kopenawa)","A gente vai para a luta, porque a terra chama. (Ministra Sonia Guajajara)"]]],"10":[["",["OBS.: Acho que a relevância da Cultura, ao longo de todos os interlúdios já está bem explorada. Sinto falta de um Interlúdio sobre CIÊNCIA/EDUCAÇÃO, temas que foram tão atacado desmontados por aquele atual e merecido presidiário, e que se revigorou com a gestão do Lula. O QUE ACHAM¿"]]],"11":[["Frases",["A coisa mais importante para os brasileiros é inventar o Brasil que nós queremos.","OBS.: Esse interlúdio vai ser feito pelo Pedro e a Tati!"]]]};
+const rvHTML=i=>{const b=RV[i.n];if(!b||!b.length)return"";return `<details class="rv"><summary>Roteiro v1 · 19/11</summary><div class="in">${b.map(([l,ps])=>`${l?`<b>${l}</b>`:""}${ps.map(t=>`<p${l=="Frases"?' class="fq"':""}>${t}</p>`).join("")}`).join("")}</div></details>`};
+const PQ=[{"n":"Luiz Bering","d":"Fotógrafo · fotos liberadas pelo Bebeto","s":"Autorizado","k":"g","g":[["lb01",""],["lb02",""],["lb03",""],["lb04",""],["lb05",""],["lb06",""],["lb07",""],["lb08",""],["lb09",""],["lb10",""],["lb11",""],["lb12",""],["lb13",""],["lb14",""],["lb15",""],["lb16",""],["lb17",""],["lb18",""]]},{"n":"Ricardo Stuckert","d":"Fotógrafo","s":"Uso a autorizar","k":"c","g":[["rs01","Lula e jovens"],["rs02",""],["rs03","Antifa"],["rs04",""],["rs05",""],["rs06",""],["rs07",""],["rs08",""],["rs09",""],["rs10",""],["rs11",""],["rs12","Lula e Maria da Penha"]]},{"n":"Bruno Stuckert","d":"Fotógrafo","s":"Uso a autorizar","k":"c","g":[["bs01",""],["bs02",""],["bs03",""],["bs04",""],["bs05",""],["bs06",""],["bs07",""],["bs08",""],["bs09",""],["bs10",""],["bs11",""],["bs12",""],["bs13",""],["bs14",""],["bs15",""],["bs16",""],["bs17",""],["bs18",""],["bs19",""],["bs20",""],["bs21",""],["bs22",""],["bs23",""],["bs24",""],["bs25",""],["bs26",""],["bs27",""]]},{"n":"Memorial da Democracia","d":"Acervo online · da Constituinte ao Fome Zero","s":"Uso a autorizar","k":"c","g":[["md01","1º Congresso Nacional dos Trabalhadores Rurais Sem Terra"],["md02",""],["md03",""],["md04",""],["md05",""],["md06","A caiapó Tuíra aponta facão para o presidente da Eletronorte, Muniz Lopes, no momento em que ele defendia a construção da hidrelétrica de Cararaô"],["md07","Artistas"],["md08","Cartaz do CDC, primeira lei a regular as relações entre consumidores e empresas"],["md09","Cartaz de Henfil, primeira eleição de Lula"],["md10","Chiclete com Banana · Angeli"],["md11","Constituinte"],["md12","Darcy Ribeiro"],["md13","Eleição indireta de Tancredo, o povo comemora"],["md14","Em 1989, 250 mil canavieiros já haviam entrado em greve em Pernambuco por piso salarial"],["md15","Embrafilme"],["md16","Fome Zero"],["md17","Fome Zero"],["md18","Frente da Marcha das Margaridas, ato que reuniu 20 mil mulheres agricultoras em Brasília em 2000 e que acontece todos os anos"],["md19","Jovens comemoram na galeria do Congresso a aprovação da emenda que instituiu o voto facultativo aos 16 anos"],["md20","Lula, 2003"],["md21","Lula, segundo mandato"],["md22","Lula na greve da Volks"],["md23","Lula e ministros, primeiro governo"],["md24","Lula, primeira eleição"],["md25","Manifestantes sem terras interditam a rodovia DF-03 na entrada de Brasília no dia da greve geral, provocando congestionamento"],["md26","Maria da Penha"],["md27","Massacre do Carandiru"],["md28","Movimento negro, 1988"],["md29","MST · Sebastião Salgado"],["md30","Ópera do Malandro"],["md31","Participante de manifestação da Andes"],["md32","Passe Livre"],["md33","Primeira edição do Rock In Rio"],["md34","Primeira Conferência de Igualdade Racial, 2005"],["md35","Primeira Parada LGBT"],["md36","Propostas de emendas populares à Constituição são entregues no Congresso Nacional"],["md37","Trabalhadores em greve e representantes de centrais sindicais e partidos políticos em manifestação na Esplanada dos Ministérios, em Brasília"]]},{"n":"Fundação Perseu Abramo","d":"Acervo · Diretas Já","s":"Uso a autorizar","k":"c","g":[["ge18","Diretas · Fundação Perseu Abramo"],["ge19","Diretas · Fundação Perseu Abramo"],["ge20","Diretas · Fundação Perseu Abramo"],["ge21","Diretas · Fundação Perseu Abramo"]]},{"n":"Senado Federal","d":"Flickr do Senado · Abdias do Nascimento","s":"Uso a autorizar","k":"c","g":[["ge09","Abdias do Nascimento · Senado"],["ge10","Abdias do Nascimento · Senado"]]},{"n":"Agência Brasil","d":"Foto de Tomaz Silva","s":"Uso a autorizar","k":"c","g":[["ge01","Ato de 8 de março, Rio de Janeiro · Tomaz Silva/Agência Brasil"]]},{"n":"Itaú Cultural","d":"Enciclopédia Itaú Cultural","s":"Uso a autorizar","k":"c","g":[["ge04","Placar das Diretas · Itaú Cultural"]]},{"n":"Marcos Santos · USP","d":"Jornal da USP","s":"Uso a autorizar","k":"c","g":[["ge07","USP · Marcos Santos"]]},{"n":"Site Maria da Penha","d":"Site oficial","s":"Uso a autorizar","k":"c","g":[["ge29","Maria da Penha"]]},{"n":"Imprensa internacional","d":"Prints de El País, Euronews e The Guardian","s":"Referência","k":"c","g":[["ge15","El País (print)"],["ge16","Euronews (print)"],["ge30","The Guardian (print)"]]},{"n":"Fonte a identificar","d":"Baixadas sem a fonte no nome do arquivo","s":"Identificar fonte","k":"r","g":[["ge02","Diretas Já"],["ge03","Fundação do PT"],["ge05","Sindicato dos Metalúrgicos, Lula"],["ge06","Sindicato do ABC, Lula"],["ge08",""],["ge11","Assembleia durante a intervenção na Unicamp"],["ge12","Canção do Exílio de Gonçalves Dias, continuada por Guilherme de Almeida"],["ge13","Comício pelas “Diretas Já” em Belém"],["ge14","Construir a democracia · jornal A Voz da Unidade"],["ge17","Fale alto, sou negro"],["ge22","Greve dos bancários"],["ge23","Greve dos bancários, SP"],["ge24",""],["ge25","Lula na greve da Volks"],["ge27",""],["ge28","Manifestação durante a reunião da SBPC"]]}];
+$('parts').innerHTML=PQ.map((a,k)=>`<div class="art" data-k="${k}"><button type="button" class="pic" data-k="${k}" aria-label="Abrir ${a.n}"><img src="img/p/${a.g[0][0]}_t.jpg" alt="" loading="lazy"></button><div class="tx"><button type="button" class="nmb" data-k="${k}">${a.n}</button><span>${a.g.length} ${a.g.length>1?'fotos':'foto'} · ${a.d}</span><span class="tag ${a.k}">${a.s}</span></div></div>`).join('');
+const showPq=(k,go)=>{const a=PQ[k];
+ $('pfeat').innerHTML=`<div><h3 style="margin-top:0">Fonte</h3><p class="nm">${a.n}</p><div class="tags"><span class="tag ${a.k}">${a.s}</span><span class="tag">${a.g.length} ${a.g.length>1?'fotos':'foto'}</span></div><p class="small">${a.d}. Clique numa foto para abrir maior.</p></div><div class="pg">${a.g.map(([f,c])=>`<a href="img/p/${f}.jpg" target="_blank" rel="noopener"title="${(c?c+' · ':'')+'Fonte: '+a.n}"><img src="img/p/${f}_t.jpg" alt="${c.replace(/"/g,'&quot;')}" loading="lazy"></a>`).join('')}</div>`;
+ document.querySelectorAll('#parts .art').forEach(c=>c.classList.toggle('on',+c.dataset.k==k));
+ if(go)$('pfeat').scrollIntoView({behavior:'smooth',block:'start'});};
+$('parts').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(b)showPq(+b.dataset.k,1)});
+showPq(0);
+
+const S=[["v_bebeto","Fotos de Luiz Bering no palco",""],["v_reencontro","Reencontro entre memórias e afeto",""],["v_alegria","Alegria","Samuel Macedo e Marilu Cruz"]];
+$('studies').innerHTML=S.map(s=>`<div class="tile"><img src="img/${s[0]}.jpg" alt=""><div class="cap">${s[1]}${s[2]?`<span>${s[2]}</span>`:''}</div></div>`).join('');
+
+const PP=[["Paulo Freire",""],["Abdias do Nascimento","Interlúdio 03"],["Jovelina Pérola Negra","Pode dialogar com o 06"],["Pixinguinha",""],["Machado de Assis",""],["Milton Santos",""],["Tarsila do Amaral",""],["Conceição Evaristo","Interlúdio 05"],["Raoni","Interlúdio 09"]];
+$('ppl').innerHTML=PP.map((p,k)=>`<div>${ic(k,26)}<b>${p[0]}</b><span class="${p[1]?'':'no'}">${p[1]||'Sem encaixe'}</span></div>`).join('');
+
+const Q=["Entrega real ou reduzida","Arquivo novo do palco","Quem grava Gente e Um defeito de cor","Autorizações: Bea Machado, demais artistas e cena de Fernanda Torres","Ligar os estudos soltos aos interlúdios","Software do João e retorno do Bodão","Horário do 09: intervalo no roteiro entre o RW e o BB"];
+$('qs').innerHTML=Q.map(q=>`<li>${q}</li>`).join('');
+
+const solo=$('solo');
+$('qfg').innerHTML=I.map(i=>`<div><h4><span>${pad(i.n)}</span>${i.t}<em>${i.dur||''}</em></h4>${i.eq?`<ul class="qf">${i.eq.map(([r,w])=>`<li><span>${r}</span><b>${w}</b></li>`).join('')}</ul>`:'<p class="qf0">Equipe a definir</p>'}</div>`).join('');
+const frameHTML=k=>{const i=I[k],P=I[(k+I.length-1)%I.length],N=I[(k+1)%I.length],L=x=>`<p class="lbl">${x}</p>`;
+ const arts=(i.art||[]).map(n=>A.find(a=>a.n==n)).filter(Boolean);
+ const pics=arts.flatMap(a=>(a.g||[]).slice(0,6)).concat(i.res||[]).slice(0,6);
+ const refs=(i.ref||[]);
+ return `<div class="hd1"><span class="big">${pad(i.n)}</span><div class="ti"><h1>${i.t}</h1><p class="sub"><b style="color:var(--ink);font-weight:600">Luz às ${i.h}</b> · ${skyTxt(i.alt)}</p></div>
+ <div class="tags"><span class="tag ${i.pol?'r':'c'}">${i.pol?'Poético e político':'Poético'}</span>${i.dur?`<span class="tag">${i.dur}</span>`:''}${i.cx?`<span class="tag y">Complexidade ${i.cx.toLowerCase()}</span>`:''}</div></div>
+ <div class="grid3">
+ <div>${i.vid?`<video class="main vid" src="img/${i.vid}.mp4" poster="img/${i.img}.jpg" controls loop playsinline preload="metadata"></video>`:i.img?`<img class="main" src="img/${i.img}.jpg" alt="">`:`<div class="empty">${ic(k,40)}Sem estudo visual</div>`}
+  ${i.sim?`<div class="sims">${i.sim.map(([f,l])=>`<a href="img/${f}.jpg" target="_blank" rel="noopener"><img src="img/${f}.jpg" alt=""><span>${l}</span></a>`).join('')}</div>`:''}
+  ${arts.length?`<p class="ar">${arts.map(a=>`${a.n} <span class="tag ${a.k||''}" style="font-size:11px;padding:2px 8px">${a.s}</span>`).join(' &nbsp; ')}</p>`:''}
+  ${pics.length?`<div class="thumbs">${pics.map(m=>`<img src="img/${m}.jpg" alt="">`).join('')}</div>`:arts.length?'<p class="small">Obras a inserir</p>':''}
+  <div class="ent" data-id="i${pad(i.n)}"></div>
+ </div>
+ <div>${i.sin?`<div class="blk2">${L('Sinopse (proposta)')}<p class="sin">${i.sin}</p></div>`:''}
+  ${i.fr?`<p class="quote" style="font-size:22px">${i.fr}</p>`:''}
+  ${i.obs?`<p class="obs" style="font-size:14px">${i.obs}</p>`:''}
+  ${i.cr?`<div class="blk2">${L('Cronograma')}<ol class="cr">${i.cr.map(c=>`<li><b>${c[0]}</b><span>${c[1]}</span><em>${c[2]}</em></li>`).join('')}</ol></div>`:''}
+  ${refs.length?`<div class="blk2">${L('Referências e pastas')}<div class="chipl">${refs.map(r=>`<a href="${r[1]}" target="_blank" rel="noopener">${r[0]} ↗</a>`).join('')}</div></div>`:''}
+  ${rvHTML(i)}
+ </div>
+ <div>${i.tr?`<div class="blk2">${L('Orientação para a trilha (proposta)')}<ul class="ls tr">${i.tr.map(x=>`<li>${x}</li>`).join('')}</ul></div>`:''}
+  <div class="blk2">${L('Quem faz')}${i.eq?`<ul class="qf">${i.eq.map(([r,w])=>`<li><span>${r}</span><b>${w}</b></li>`).join('')}</ul>`:'<p class="qf0">Equipe a definir</p>'}</div>
+  <div class="tf"><div>${L('Temos')}<ul class="ls">${i.tem.map(x=>`<li>${x}</li>`).join('')}</ul></div><div>${L('Falta')}<ul class="ls f">${i.falta.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>
+  <p class="small" style="margin-top:14px">Todas as telas, estrelas e torres de delay, sempre com trilha. <a href="#telas">Kit</a></p>
+ </div></div>`;};
+const renderSolo=k=>{const P=I[(k+I.length-1)%I.length],N=I[(k+1)%I.length];solo.innerHTML=`<div class="bar"><a href="#interludios">← Todos os interlúdios</a><span><a href="#i${pad(P.n)}">← ${pad(P.n)}</a> &nbsp; <a href="#i${pad(N.n)}">${pad(N.n)} →</a></span></div><div class="frame">${frameHTML(k)}</div>`;if(typeof paintEnt=='function')paintEnt();};
+const route=()=>{const m=location.hash.match(/^#i(\d\d)$/);
+ if(m&&+m[1]>=1&&+m[1]<=I.length){const k=+m[1]-1;renderSolo(k);solo.hidden=false;document.body.classList.add('solo');show(k);window.scrollTo(0,0)}
+ else if(document.body.classList.contains('solo')){solo.hidden=true;document.body.classList.remove('solo');const t=location.hash&&document.querySelector(location.hash);if(t)t.scrollIntoView()}};
+
+/* Entregas: links e aprovação salvos para todos (db) */
+let DB=null,USR=null,CANW=null,ENT={},ENT_OK=false,ENT_ERR='',EDIT=null,AJ=null;const WQ={};
+const FIELDS=[["audio","Áudio (trilha)"],["demo","Demo com marcações"],["preview","Preview para aprovação"],["dxv","DXV3 final"]];
+const okUrl=u=>typeof u=='string'&&/^https:\/\/\S+$/.test(u.trim());
+const el=(t,props={},kids=[])=>{const e=document.createElement(t);for(const k in props){if(k=='text')e.textContent=props[k];else if(k=='cls')e.className=props[k];else e.setAttribute(k,props[k])}kids.forEach(c=>c&&e.appendChild(c));return e};
+const save=(id,patch)=>{if(!DB)return;const run=async()=>{const cur=ENT[id]||{};try{await DB.collection('entregas').doc(id).set({...cur,...patch})}catch(e){if(e&&e.code=='invalid_argument'){CANW=false;paintEnt()}else alert2('Não foi possível salvar agora. Tente de novo.')}};WQ[id]=(WQ[id]||Promise.resolve()).then(run)};
+const alert2=m=>{ENT_ERR=m;paintEnt();setTimeout(()=>{ENT_ERR='';paintEnt()},4000)};
+const fmtD=iso=>{try{const d=new Date(iso);return d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})+' '+d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})}catch(e){return''}};
+async function paintEnt(){
+ const boxes=document.querySelectorAll('.ent');
+ let names={};const ids=[...new Set(Object.values(ENT).map(d=>d&&d.statusBy).filter(Boolean))];
+ if(USR&&ids.length){try{const ps=await USR.profiles(ids);ids.forEach(x=>names[x]=(ps[x]&&ps[x].name)||'Alguém')}catch(e){}}
+ boxes.forEach(box=>{const id=box.dataset.id,d=ENT[id]||{};box.textContent='';
+  box.appendChild(el('p',{cls:'eh',text:'Entregas'}));
+  if(!DB){box.appendChild(el('p',{cls:'msg',text:ENT_ERR||'Os links e aprovações aparecem na página publicada, com login.'}));return}
+  if(!ENT_OK){box.appendChild(el('p',{cls:'msg',text:ENT_ERR||'Carregando…'}));return}
+  const w=CANW!==false;
+  FIELDS.forEach(([f,lab])=>{const v=el('div',{cls:'v'});const row=el('div',{cls:'row'},[el('span',{text:lab}),v]);
+   if(EDIT==id+':'+f&&w){const inp=el('input',{type:'url',placeholder:'https://…'});inp.value=d[f]||'';const ok=el('button',{type:'button',text:'Salvar'});const cx=el('button',{type:'button',text:'Cancelar'});
+    ok.onclick=()=>{const u=inp.value.trim();if(u&&!okUrl(u)){inp.style.borderColor='var(--vm)';return}EDIT=null;save(id,{[f]:u});};cx.onclick=()=>{EDIT=null;paintEnt()};
+    inp.onkeydown=e=>{if(e.key=='Enter')ok.click();if(e.key=='Escape')cx.click()};v.append(inp,ok,cx);setTimeout(()=>inp.focus(),0)}
+   else if(okUrl(d[f])){const a=el('a',{target:'_blank',rel:'noopener',text:'Abrir ↗'});a.href=d[f].trim();v.appendChild(a);if(w){const b=el('button',{type:'button',text:'Trocar'});b.onclick=()=>{EDIT=id+':'+f;paintEnt()};v.appendChild(b)}}
+   else{if(w){const b=el('button',{type:'button',text:'+ Link'});b.onclick=()=>{EDIT=id+':'+f;paintEnt()};v.appendChild(b)}else v.appendChild(el('span',{cls:'st2',text:'—'}))}
+   box.appendChild(row);
+   if(f=='preview'){const v2=el('div',{cls:'v'});const r2=el('div',{cls:'row'},[el('span',{text:'Aprovação (Batman)'}),v2]);
+    const ok=el('button',{type:'button',cls:'ok'+(d.status=='aprovado'?' on':''),text:'Aprovado'});const aj=el('button',{type:'button',cls:'aj'+(d.status=='ajustes'?' on':''),text:'Pedir ajustes'});
+    if(!w){ok.disabled=true;aj.disabled=true}
+    const stamp=async st=>{const me=USR?await USR.id().catch(()=>null):null;return{status:st,statusBy:me||'',statusAt:new Date().toISOString()}};
+    ok.onclick=async()=>{AJ=null;save(id,d.status=='aprovado'?{status:'',statusBy:'',statusAt:''}:{...(await stamp('aprovado'))})};
+    aj.onclick=()=>{AJ=AJ==id?null:id;paintEnt()};
+    v2.append(ok,aj);
+    if(d.status&&d.statusAt)v2.appendChild(el('span',{cls:'st2',text:(d.status=='aprovado'?'Aprovado':'Ajustes pedidos')+(d.statusBy?' por '+(names[d.statusBy]||'Alguém'):'')+' · '+fmtD(d.statusAt)}));
+    box.appendChild(r2);
+    if(AJ==id&&w){const ta=el('textarea',{placeholder:'O que precisa ajustar?'});ta.value=d.nota||'';const sv=el('button',{type:'button',text:'Enviar ajustes'});
+     sv.onclick=async()=>{const t=ta.value.trim();AJ=null;save(id,{...(await stamp('ajustes')),nota:t})};box.append(ta,sv);setTimeout(()=>ta.focus(),0)}
+    else if(d.status=='ajustes'&&d.nota)box.appendChild(el('div',{cls:'note',text:d.nota}));}
+  });
+  if(ENT_ERR)box.appendChild(el('p',{cls:'msg',text:ENT_ERR}));
+ });
+}
+(async()=>{paintEnt();
+ try{DB=await claude.use('db')}catch(e){DB=null}
+ try{USR=await claude.use('user')}catch(e){USR=null}
+ if(USR){try{CANW=await USR.can('data.write')}catch(e){CANW=null}}
+ if(!DB){paintEnt();return}
+ const t=setTimeout(()=>{if(!ENT_OK){ENT_ERR='Não foi possível carregar as entregas ainda.';paintEnt()}},10000);
+ DB.collection('entregas').onSnapshot(snap=>{const o={};snap.docs.forEach(x=>{if(x.exists)o[x.id]=x.data()});ENT=o;if(!snap.metadata.fromCache){ENT_OK=true;clearTimeout(t);if(ENT_ERR.startsWith('Não foi possível carregar'))ENT_ERR=''}else ENT_OK=true;paintEnt()},e=>{clearTimeout(t);ENT_ERR='As entregas não estão disponíveis agora.';paintEnt()});
+})();
+window.addEventListener('hashchange',route);show(0);route();
+}
+</script>
+</body>
+</html>
