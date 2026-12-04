@@ -36,7 +36,7 @@ nav a:hover,nav a:focus-visible{background:var(--am);color:#000;outline:none}
 .cover .wrap{width:100%;display:flex;flex-direction:column}
 .cover .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;font-size:13px;font-weight:500;color:var(--soft)}
 .cover .logo{width:clamp(110px,12vw,150px);height:auto}
-.icons{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:8px;margin-top:auto;margin-bottom:clamp(24px,3vw,40px)}
+.icons{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:8px;margin-top:auto;margin-bottom:clamp(24px,3vw,40px)}
 .icons a{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:14px 12px;color:var(--ink);text-decoration:none;font-size:13px;font-weight:500;line-height:1.25;border-top:1px solid var(--line);transition:background .2s}
 .icons a .ic{--s:clamp(34px,3.6vw,52px);transition:transform .2s}
 .icons a:hover,.icons a:focus-visible{background:var(--card);outline:none}
@@ -113,9 +113,9 @@ nav a:hover,nav a:focus-visible{background:var(--am);color:#000;outline:none}
 .tl .ev .pl{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--az);margin-right:8px}
 .tl li.it::before{background:var(--am);width:11px;height:11px;left:-6px;top:15px}
 .tl li.it time{color:var(--am)}
-.tl li.it button{all:unset;cursor:pointer;font-size:15px;font-weight:600}
+.tl li.it button{all:unset;cursor:pointer;font-size:15px;font-weight:600;color:var(--am)}
 .tl li.it button span{font:400 18px Chunk,"Arial Black",sans-serif;color:var(--am);margin-right:10px}
-.tl li.it button:hover,.tl li.it button:focus-visible{color:var(--am);outline:none}
+.tl li.it button:hover,.tl li.it button:focus-visible{color:var(--am);text-decoration:underline;outline:none}
 .tl li.ex{opacity:.7}
 body.solo>*:not(#solo):not(script):not(#lbx){display:none!important}
 #solo{padding:18px max(3vw,16px);min-height:100vh;display:flex;flex-direction:column}
@@ -130,6 +130,9 @@ body.solo>*:not(#solo):not(script):not(#lbx){display:none!important}
 .frame .grid3{flex:1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,2vw,28px);align-items:start}
 .frame .lbl{margin:0 0 6px;font-size:11px}
 .frame .blk2{margin-bottom:14px}
+.bv{list-style:none;margin:0;padding:0;font-size:13px;line-height:1.4}
+.bv li{padding:2px 0 2px 10px;border-left:2px solid var(--line);margin-bottom:2px}
+.bv.fq2 li{font-style:italic;color:var(--ink2,inherit)}
 .frame .main{width:100%;max-height:40vh;object-fit:cover}
 .frame .vid{object-fit:contain;background:var(--bg2);height:40vh}
 .rv{margin-top:12px;border-top:1px solid var(--line)}.rv summary{cursor:pointer;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--am);padding:8px 0}.rv .in{max-height:30vh;overflow:auto;font-size:13px;line-height:1.45;color:var(--soft);padding-right:8px}.rv b{display:block;color:var(--ink);font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;margin:10px 0 3px}.rv p{margin:0 0 6px}.rv p.fq{color:var(--ink);font-family:Enligas,serif;font-size:15px}
@@ -281,22 +284,23 @@ main img:not(.logo),.wrap img:not(.logo){cursor:zoom-in}button img{cursor:pointe
   <div class="top"><img class="logo" src="img/logo.png" alt="Festival do Brasil"><span>05 JAN 2027 · Brasília</span></div>
   <h1 style="position:absolute;left:-9999px">Festival do Brasil · Interlúdios</h1>
   <div class="icons">
-   <a href="#escopo"><span class="ic i-est"></span>Escopo e equipe</a>
+   <a href="#escopo"><span class="ic i-est"></span>Escopo</a>
    <a href="#roteiro"><span class="ic i-los"></span>Roteiro do dia</a>
-   <a href="#telas"><span class="ic i-bri"></span>Telas e kit</a>
    <a href="#interludios"><span class="ic i-cat"></span>Interlúdios</a>
-   <a href="#personagens"><span class="ic i-sol"></span>Brasil profundo</a>
    <a href="#artistas"><span class="ic i-los"></span>Artistas e fotógrafos</a>
    <a href="#pesquisa"><span class="ic i-bri"></span>Pesquisa de imagens</a>
    <a href="#campanha"><span class="ic i-sol"></span>Material da campanha</a>
+   <a href="#personagens"><span class="ic i-sol"></span>Brasil profundo</a>
+   <a href="#equipe"><span class="ic i-cat"></span>Equipe</a>
+   <a href="#telas"><span class="ic i-bri"></span>Telas e kit</a>
    <a href="#idv"><span class="ic i-xad"></span>Identidade visual</a>
    <a href="#estudos"><span class="ic i-est"></span>Estudos soltos</a>
    <a href="#decidir"><span class="ic i-sol"></span>Falta decidir</a>
   </div>
-  <p class="lead">Caderno de direção dos interlúdios do Festival do Brasil.<br>O que já temos, o que falta e quem faz parte do time.</p>
+  <p class="lead">Caderno de criação visual Festival do Brasil</p>
  </div>
 </header>
-<nav aria-label="Seções"><a href="#escopo">Escopo e equipe</a><a href="#roteiro">Roteiro do dia</a><a href="#telas">Telas e kit</a><a href="#interludios">Interlúdios</a><a href="#personagens">Brasil profundo</a><a href="#artistas">Artistas e fotógrafos</a><a href="#pesquisa">Pesquisa de imagens</a><a href="#campanha">Material da campanha</a><a href="#idv">Identidade visual</a><a href="#estudos">Estudos soltos</a><a href="#decidir">Falta decidir</a></nav>
+<nav aria-label="Seções"><a href="#escopo">Escopo</a><a href="#roteiro">Roteiro do dia</a><a href="#interludios">Interlúdios</a><a href="#artistas">Artistas e fotógrafos</a><a href="#pesquisa">Pesquisa de imagens</a><a href="#campanha">Material da campanha</a><a href="#personagens">Brasil profundo</a><a href="#equipe">Equipe</a><a href="#telas">Telas e kit</a><a href="#idv">Identidade visual</a><a href="#estudos">Estudos soltos</a><a href="#decidir">Falta decidir</a></nav>
 <main id="solo" class="band" hidden></main>
 <div class="band" style="padding-block:20px">
  <div class="wrap facts">
@@ -306,7 +310,7 @@ main img:not(.logo),.wrap img:not(.logo){cursor:zoom-in}button img{cursor:pointe
 
 <section class="band alt" id="escopo">
  <div class="wrap">
-  <h2><span class="ic i-est"></span>Escopo e equipe</h2>
+  <h2><span class="ic i-est"></span>Escopo</h2>
   <p class="rule">O que a equipe de visuais entrega, tudo no pixel map (telas 01 a 05, estrelas e torres) até 30/12.</p>
   <div class="dlv">
    <div class="w"><b>9</b><h4>Shows</h4><ul class="sl"><li><em>2 × 90 min</em>BaianaSystem e BB</li><li><em>5 × 60 min</em>Coletivo 1 · Ganjaman<br>Arranjo Urbano · Emicida<br>Arranjo Rock · Deadfish, Fresno e Black Pantera<br>Arranjo Pop · Jão e Liniker<br>Coletivo 2 · Pretinho da Serrinha</li><li><em>2 × 30 min</em>Igor Kannário e Roger Waters</li></ul><span class="tag r">Tela nos shows: a confirmar</span></div>
@@ -318,27 +322,78 @@ main img:not(.logo),.wrap img:not(.logo){cursor:zoom-in}button img{cursor:pointe
    <div><b>9</b><h4>Chamada das bandas</h4><p>Nome do grupo com a IDV, uma por show.</p><p class="who"><span>Quem faz</span>Bê e Rodrigo</p><span class="tag r">Convidados: a confirmar</span></div>
    <div><b>6+</b><h4>Avisos</h4><p>Água, banheiros, fraldários, alimentação, em breve e próxima atração.</p><p class="who"><span>Quem faz</span>Bê e Rodrigo</p><span class="tag r">Lista final: a confirmar</span></div>
   </div>
-  <h3>Quem faz cada interlúdio</h3>
-  <div class="qfg" id="qfg"></div>
   <h3>Etapas</h3>
   <ol class="steps"><li class="now">Organizar o que temos</li><li>Roteiro e pesquisa</li><li>Frame-chave aprovado</li><li>Produção e som</li><li>Previz e aprovação</li><li>Entrega 30/12</li><li>Ajustes e ensaios 02 a 04/01</li></ol>
-  <h3>Equipe em números</h3>
-  <div class="facts" id="num"></div>
-  <h3>Equipe em Brasília</h3>
-  <div class="ppl2" id="eqb"></div>
-  <h3>Equipe remota</h3>
-  <div class="ppl2" id="eqr"></div>
  </div>
 </section>
 
-<section class="band alt" id="roteiro">
+<section class="band" id="roteiro">
  <div class="wrap">
   <h2><span class="ic i-los"></span>Roteiro do dia</h2>
   <ol class="tl" id="tl"></ol>
  </div>
 </section>
 
-<section class="band" id="telas">
+<section class="band alt" id="interludios" tabindex="-1" style="padding-top:28px">
+ <div class="wrap">
+  <h2><span class="ic i-cat"></span>Interlúdios</h2>
+  <div class="strip" id="strip"></div>
+  <div class="frame" id="ficha" aria-live="polite"></div>
+  <div class="nav2"><button type="button" id="prev" aria-label="Anterior">‹</button><button type="button" id="next" aria-label="Próximo">›</button></div>
+ </div>
+</section>
+
+<section class="band" id="artistas">
+ <div class="wrap">
+  <h2><span class="ic i-los"></span>Artistas e fotógrafos convidados</h2>
+  <div class="feat" id="feat" aria-live="polite" tabindex="-1"></div>
+  <h3>Convidados</h3>
+  <div class="arts" id="arts"></div>
+ </div>
+</section>
+
+<section class="band alt" id="pesquisa">
+ <div class="wrap">
+  <h2><span class="ic i-bri"></span>Pesquisa de imagens</h2>
+  <div class="feat" id="pfeat" aria-live="polite" tabindex="-1"></div>
+  <h3>Fontes</h3>
+  <div class="arts" id="parts"></div>
+ </div>
+</section>
+
+<section class="band" id="campanha">
+ <div class="wrap">
+  <h2><span class="ic i-sol"></span>Material da campanha</h2>
+  <p class="small">Imagens e vídeos de campanha que podemos aproveitar, separados pela pasta de origem.</p>
+  <div class="feat" id="cfeat" aria-live="polite" tabindex="-1"></div>
+  <h3>Pastas</h3>
+  <div class="arts" id="cparts"></div>
+ </div>
+</section>
+
+<section class="band alt" id="personagens">
+ <div class="wrap">
+  <h2><span class="ic i-sol"></span>O Brasil profundo</h2>
+  <p class="small">Dica do Bebeto: os personagens que, no olhar do presidente, representam o Brasil de verdade, como dizia Machado de Assis e ecoou Ariano Suassuna.</p>
+  <div class="ppl" id="ppl"></div>
+ </div>
+</section>
+
+<section class="band" id="equipe">
+ <div class="wrap">
+  <h2><span class="ic i-est"></span>Equipe e quem faz o quê</h2>
+  <h3>Equipe em números</h3>
+  <div class="facts" id="num"></div>
+  <h3>Equipe em Brasília</h3>
+  <div class="ppl2" id="eqb"></div>
+  <h3>Equipe remota</h3>
+  <div class="ppl2" id="eqr"></div>
+  <h3>Quem faz cada interlúdio</h3>
+  <div class="qfg" id="qfg"></div>
+ </div>
+</section>
+
+<section class="band alt" id="telas">
  <div class="wrap">
   <h2><span class="ic i-bri"></span>Telas e kit de criação</h2>
   <p class="rule">Todos os interlúdios usam telas 01 a 05, estrelas e torres de delay, sempre com trilha.</p>
@@ -353,51 +408,6 @@ main img:not(.logo),.wrap img:not(.logo){cursor:zoom-in}button img{cursor:pointe
    <div><b>Pasta raiz IDV</b><span>APOIO › IDV FF 2027</span><em>Link a inserir</em></div>
    <div><b>Pasta raiz de criação</b><span>Pasta a definir</span><em>Link a inserir</em></div>
   </div>
- </div>
-</section>
-
-<section class="band alt" id="interludios" tabindex="-1" style="padding-top:28px">
- <div class="wrap">
-  <h2><span class="ic i-cat"></span>Interlúdios</h2>
-  <div class="strip" id="strip"></div>
-  <div class="frame" id="ficha" aria-live="polite"></div>
-  <div class="nav2"><button type="button" id="prev" aria-label="Anterior">‹</button><button type="button" id="next" aria-label="Próximo">›</button></div>
- </div>
-</section>
-
-<section class="band" id="personagens">
- <div class="wrap">
-  <h2><span class="ic i-sol"></span>O Brasil profundo</h2>
-  <p class="small">Dica do Bebeto: os personagens que, no olhar do presidente, representam o Brasil de verdade, como dizia Machado de Assis e ecoou Ariano Suassuna.</p>
-  <div class="ppl" id="ppl"></div>
- </div>
-</section>
-
-<section class="band alt" id="artistas">
- <div class="wrap">
-  <h2><span class="ic i-los"></span>Artistas e fotógrafos convidados</h2>
-  <div class="feat" id="feat" aria-live="polite" tabindex="-1"></div>
-  <h3>Convidados</h3>
-  <div class="arts" id="arts"></div>
- </div>
-</section>
-
-<section class="band" id="pesquisa">
- <div class="wrap">
-  <h2><span class="ic i-bri"></span>Pesquisa de imagens</h2>
-  <div class="feat" id="pfeat" aria-live="polite" tabindex="-1"></div>
-  <h3>Fontes</h3>
-  <div class="arts" id="parts"></div>
- </div>
-</section>
-
-<section class="band alt" id="campanha">
- <div class="wrap">
-  <h2><span class="ic i-sol"></span>Material da campanha</h2>
-  <p class="small">Imagens e vídeos de campanha que podemos aproveitar, separados pela pasta de origem.</p>
-  <div class="feat" id="cfeat" aria-live="polite" tabindex="-1"></div>
-  <h3>Pastas</h3>
-  <div class="arts" id="cparts"></div>
  </div>
 </section>
 
@@ -419,7 +429,6 @@ main img:not(.logo),.wrap img:not(.logo){cursor:zoom-in}button img{cursor:pointe
   <div class="four"><img src="img/kv26.jpg" alt=""><img src="img/kv27.jpg" alt=""><img src="img/kv28.jpg" alt=""><img src="img/kv29.jpg" alt=""><img src="img/kv30.jpg" alt=""></div>
  </div>
 </section>
-
 
 <section class="band alt" id="estudos">
  <div class="wrap">
@@ -482,17 +491,17 @@ const TS=[["Thiago Santos · Equipe g20","https://drive.google.com/drive/folders
 const BEA="https://drive.google.com/drive/folders/1YFazaoSQHKJskHmLVrLIb_GwgsERRiCr?usp=sharing";
 
 const I=[
- {n:1,tema:"Lula e legado",tref:"São Bernardo",hn:"Nova ordem de 04/12. Abre o Festival, logo depois da posse e antes do Igor Kannário. Horário provisório: a ordem dos shows está em revisão.",alt:64.8,h:"14h00",t:"Lula e Legado",o:8,rp:[["Conceitos", "A história da democracia brasileira atravessada pela trajetória de Luiz Inácio Lula da Silva. Os 4 L — Lula, Luta, Liberdade e Legado — funcionam como fios narrativos que conectam diferentes épocas, movimentos sociais, conquistas e transformações do Brasil. Uma narrativa documental, artística e poética, sem compromisso com a ordem cronológica. A proposta é despertar emoção, pertencimento, força, esperança e euforia, celebrando não apenas o que o povo brasileiro conquistou, mas sua capacidade de continuar construindo o futuro."], ["Imagens", "Cruzamento de fotografias históricas, imagens de arquivo, discursos de Lula em diferentes décadas, manifestações populares, greves, Diretas Já, Constituinte, movimentos sociais, conquistas de direitos, obras de artistas visuais brasileiros e registros contemporâneos das mobilizações de 2026."], ["Trilha", "A construção da trilha acompanha a narrativa visual, alternando momentos de tensão, contemplação e explosões de energia. Discursos históricos de Lula, vozes de diferentes épocas, sons de manifestações e efeitos sonoros se integram à música, criando contrastes entre passado e presente. Montagem sincronizada ao ritmo, com cortes marcados, pausas, silêncios e grandes paradas musicais. Um crescendo emocional que parte da memória e da luta para despertar"], ["Linguagem", "<a href=\"https://youtu.be/8CFrCk6_0rM\" target=\"_blank\" rel=\"noopener\">Referência no YouTube ↗</a> Mistura documentação política, imagens históricas, cenas do cotidiano e uma montagem dinâmica, com a potência de um videoclipe contemporâneo."]],rpl:"Roteiro · sugestão da Tati",sim:[["s_luta_legado_palco","Simulação no palco · fotos do Lula nas telas"],["c/v_02_abertura_falas_lula","Campanha · Abertura falas Lula · tirar cortes"]],eq:[["Roteiro e pesquisa (já temos)", "Tati e Pedro"], ["Upscale de imagens e vídeos", "Tati"], ["Animação", "Duda e Letícia"], ["Montagem", "João"], ["Trilha e SFX", "Nado"]],art:["Ricardo Stuckert"],dur:"5 min",s:"Roteiro: Pedro e Tati · Lula, Luta, Liberdade e Legado · ref. São Bernardo",img:"kv26",more:["kv27","kv29"],tag:"Série 4L do KV",pol:1,res:["p_stuckert","p_greve_volks","p_diretas","a_ricardo1"],fr:"“O L é de vocês, foram vocês que o ergueram.”",tem:["Conceito, imagens e trilha descritos","Pesquisa ampla de arquivo","Série 4L"],falta:["Cortes de vídeos e áudios do 02_ABERTURA_FALAS_LULA","Roteiro de montagem","Mobilizações de 2026","Trilha"]},
- {n:2,tema:"Virada da vitória",hn:"Nova ordem de 04/12. Entre Igor Kannário e o Coletivo 1. Horário provisório: a ordem dos shows está em revisão.",alt:57.9,h:"14h30",t:"Virada da Vitória",o:7,eq:[["Roteiro", "Pedro"], ["Edição", "Editor do Pedro"], ["Motion e animações", "Chico"], ["Trilha e SFX", "Nado"]],dur:"3 min",s:"Roteiro: Pedro e Tati",img:null,pol:1,sin:"Uma ode ao povo brasileiro, que se mobilizou, foi às ruas e acreditou que era possível. Antes de o presidente falar, quem aparece é o povo: o vídeo reconhece a mobilização que tornou a vitória possível. Não foi uma vitória de Lula, foi uma vitória do povo brasileiro.",fr:"“Obrigado, povo brasileiro.”",rp:[["Voz", "Narrado pela voz de Lula, com falas e frases reais do segundo turno."], ["Começa", "Lula dizendo que é uma ideia: “Eu sou uma ideia. Uma ideia misturada com a ideia de vocês.”"], ["Atravessa", "A mobilização: a rua, as redes, o voto. A voz de Lula acompanha o povo fazendo essa ideia acontecer."], ["Termina", "Lula agradecendo: “Eu devo essa vitória a cada um, a cada uma de vocês.”"], ["Imagem", "Sons, vídeos e fotos da mobilização popular: jovens, idosos votando, indígenas mobilizados, mulheres na luta. Os grandes atos de rua no centro."], ["Sentimento", "Lembrar para agradecer: a disputa, a dificuldade, a virada. Emoção, esperança e força, sem ser só apoteótico."], ["Mote", "“Obrigado, povo brasileiro.” fecha o vídeo. Não é slogan, é agradecimento."]],rpl:"Roteiro do Pedro · Obrigado, Povo Brasileiro (23/11)",tem:["Roteiro do Pedro (23/11)","Pesquisa do Memorial da Democracia","Ricardo Stuckert"],falta:["Referências","Trilha"]},
- {n:3,tema:"Negros nas artes",hn:"Nova ordem de 04/12. Entre o Coletivo 1 e o Arranjo Urbano. Horário provisório: a ordem dos shows está em revisão.",alt:42.9,h:"15h35",t:"Negros nas Artes",obs:"ABDIAS com interlúdio UM DEFEITO DE COR ou então já trazer aqui também a relação com os idosos -> Fabricio mencionou uma frase, mas não encontrei relação direta com Abdias ou com Um Defeito de Cor (\"enquanto se está vivo, é possível mudar\"). Única coisa que achei foi que Abdias se conectava mto com o conceito africano \"SANKOFA\" (\"voltar para buscar\" / relação com o provérbio \"nunca é tarde para voltar e apanhar aquilo que ficou para trás\")",o:3,rv:[3,5],eq:[["Layout, composição, edição e animação", "Letícia"], ["Captação (Um defeito de cor)", "Batman e Kfouri"], ["Trilha e SFX", "Nado"]],art:["Marcos Santos"],dur:"2 min",s:"Abdias ao som de tambores, macumba · Conceição Evaristo: leitura de Um defeito de cor",img:"v_oke",tag:"Estudo Panorama Okê",more:["v_autores_negros"],res:["p_abdias","a_usp"],tem:["Estudo Panorama Okê","Direção de som","Fotos de Abdias","Colagem USP (Marcos Santos)","Um defeito de cor: obra definida"],falta:["Roteiro","Obras de Abdias","Trecho de Um defeito de cor","Leitura gravada","Referências","Trilha"]},
- {n:4,tema:"Mulheres nas artes e +",hn:"Nova ordem de 04/12. Entre o Arranjo Urbano e o Arranjo Rock. Horário provisório: a ordem dos shows está em revisão.",alt:28.0,h:"16h40",t:"Mulheres nas Artes e +",o:6,obs:["Mulheres do Samba se junta com mulheres - Além das obras da Bia vamos trabalhar com outras fotografias de artistas a serem selecionadas e frases de importantes mulheres", "incluir fala que JJ fará em um evento nos próximos dias, a assistente dela vai compartilhar com a gente","Não tem captação em Mulheres: usaremos um corte da fala da JJ."],eq:[["Edição e animação das obras da Bea e de outras imagens", "Grazzi"], ["Edição", "João"], ["Trilha e SFX", "Nado"]],art:["Bea Machado"],dur:"1 min",s:"Mulheres do Samba e Mulheres em um só interlúdio · obras de Bea Machado (Sambistas)",img:"v_samba",more:["v_ivone_lara","v_mosaico_vermelho"],tag:"Estudos prováveis",ref:[["Bea Machado · Sambistas (ainda não autorizada)",BEA]],tem:["Pasta Sambistas da Bea","Estudos Samba e D. Ivone Lara","Tema"],falta:["Autorização da Bea","Fotografias de outras artistas (a selecionar)","Frases de mulheres importantes","Corte da fala de JJ","Confirmar estudos","Roteiro","Trilha"]},
- {n:5,tema:"Povos originários",hn:"Nova ordem de 04/12. Entre o Arranjo Rock e o Arranjo Pop. Horário provisório: a ordem dos shows está em revisão.",alt:13.2,h:"17h45",t:"Povos Originários",o:9,art:["Luiz Bering","Araquém Alcântara","Yrerewa Krenak"],dur:"2 min",s:"Fotos de Araquém Alcântara · homenagem a Raoni",img:"v_bebeto",res:["p_tuira","lb03","lb06"],tem:["Estudo Floresta tropical","Povos originários de Thiago Santos","Yrerewa Krenak","Fotos de Luiz Bering"],falta:["Fotos de Araquém","Homenagem a Raoni","Trilha"]},
- {n:6,tema:"Música / letra GENTE lida pelo Caetano",hn:"Nova ordem de 04/12. Entre o Arranjo Pop e o discurso do presidente. Horário provisório: a ordem dos shows está em revisão.",alt:-1.3,h:"~18h50",t:"Gente",o:2,eq:[["Captação", "Batman e Kfouri"], ["Edição", "João"], ["Trilha e SFX", "Nado"]],dur:"50 s",s:"Lido por Caetano · plano B: outro grande nome da música",img:"v_gente",vid:"v_gente",sim:[["g_pixelmap","Composição no pixel map"]],ref:[["Referência (Instagram)","https://www.instagram.com/reels/DeVvJVylEmo/"]],tem:["Texto: Gente, de Caetano","Plano B","Referência"],falta:["Gravar a leitura","Trilha"]},
- {n:7,tema:"Rostos / fotos do povo brasileiro",hn:"Nova ordem de 04/12. Entre o Coletivo 2 (Pretinho) e o Roger Waters. Horário provisório: a ordem dos shows está em revisão.",alt:-22.5,h:"~20h30",t:"Rostos do Povo Brasileiro",obs:["Rostos do povo brasileiro e Frases de despedida voltaram a ser dois interlúdios (nova ordem de 04/12). Tati segue com as obras de Thiago Santos."],o:1,eq:[["Composição e animação com as obras de Thiago Santos (Olha pra Mim)", "Tati"], ["Trilha e SFX", "Nado"]],art:["Thiago Santos"],dur:"1 min",cx:"Intermediária",cr:[["11/12","Trilha","Nado"],["15/12","Vídeo demo com marcações","João"],["21/12","Composição e animação para aprovação","Tati → Batman"]],sin:"Rostos de brasileiros e brasileiras, fotografados por Thiago Santos no projeto Olha pra Mim, vão tomando as telas, as estrelas e as torres, um a um, como na referência do Batman, até virar multidão. Em um minuto, animado no pulso da percussão e das vozes do povo, o palco se enche de gente olhando de volta para um milhão de pessoas na Esplanada: o Brasil se vendo no Brasil.",s:"Rostos do projeto Olha pra Mim, de Thiago Santos",img:"v_olha_pra_mim",tag:"Fotos de Thiago Santos, Olha pra Mim (autorizadas)",ref:[["Referência Batman (Instagram)","https://www.instagram.com/p/CPgYKh5lx9O/?img_index=4"],...TS],tr:["60 s em três tempos: chegada (0 a 15 s), crescimento (15 a 45 s) e explosão (45 a 60 s)", "Percussão brasileira e vozes de multidão. Palmas e coro, sem fala", "BPM fixo e acentos marcados, para o João marcar no demo: cada acento troca um bloco de rostos"],tem:["Fotos autorizadas do Thiago Santos (3 pastas)", "Referência do Batman"],falta:["Trilha (Nado, 11/12)","Vídeo demo com marcações (João, 15/12)","Composição e animação (Tati, 21/12)"]},
+ {n:1,tema:"Lula e legado",tref:"São Bernardo",hn:"Nova ordem de 04/12. Abre o Festival, logo depois da posse e antes do Igor Kannário. Horário provisório: a ordem dos shows está em revisão.",alt:64.8,h:"14h00",t:"Lula e Legado",o:8,rp:[["Conceitos", "A história da democracia brasileira atravessada pela trajetória de Luiz Inácio Lula da Silva. Os 4 L — Lula, Luta, Liberdade e Legado — funcionam como fios narrativos que conectam diferentes épocas, movimentos sociais, conquistas e transformações do Brasil. Uma narrativa documental, artística e poética, sem compromisso com a ordem cronológica. A proposta é despertar emoção, pertencimento, força, esperança e euforia, celebrando não apenas o que o povo brasileiro conquistou, mas sua capacidade de continuar construindo o futuro."], ["Imagens", "Cruzamento de fotografias históricas, imagens de arquivo, discursos de Lula em diferentes décadas, manifestações populares, greves, Diretas Já, Constituinte, movimentos sociais, conquistas de direitos, obras de artistas visuais brasileiros e registros contemporâneos das mobilizações de 2026."], ["Trilha", "A construção da trilha acompanha a narrativa visual, alternando momentos de tensão, contemplação e explosões de energia. Discursos históricos de Lula, vozes de diferentes épocas, sons de manifestações e efeitos sonoros se integram à música, criando contrastes entre passado e presente. Montagem sincronizada ao ritmo, com cortes marcados, pausas, silêncios e grandes paradas musicais. Um crescendo emocional que parte da memória e da luta para despertar"], ["Linguagem", "<a href=\"https://youtu.be/8CFrCk6_0rM\" target=\"_blank\" rel=\"noopener\">Referência no YouTube ↗</a> Mistura documentação política, imagens históricas, cenas do cotidiano e uma montagem dinâmica, com a potência de um videoclipe contemporâneo."]],rpl:"Roteiro · sugestão da Tati",sim:[["s_luta_legado_palco","Simulação no palco · fotos do Lula nas telas"],["c/v_02_abertura_falas_lula","Campanha · Abertura falas Lula · tirar cortes"]],eq:[["Roteiro e pesquisa (já temos)", "Tati e Pedro"], ["Upscale de imagens e vídeos", "Tati"], ["Animação", "Duda e Letícia"], ["Montagem", "João"], ["Trilha e SFX", "Nado"]],art:["Ricardo Stuckert"],dur:"5 min",s:"Roteiro: Pedro e Tati · Lula, Luta, Liberdade e Legado · ref. São Bernardo",img:"kv26",more:["kv27","kv29"],tag:"Série 4L do KV",pol:1,res:["p_stuckert","p_greve_volks","p_diretas","a_ricardo1"],fr:"“O L é de vocês, foram vocês que o ergueram.”",tem:["Conceito, imagens e trilha descritos","Pesquisa ampla de arquivo","Série 4L"],falta:["Cortes de vídeos e áudios do 02_ABERTURA_FALAS_LULA", "Roteiro de montagem", "Mobilizações de 2026", "Trilha", "Liberação acervo JB / CPDOC"],src:["<a href=\"https://www.jb.com.br/brasil/politica/2024/01/1048420-comicio-simbolo-das-diretas-ja-completa-40-anos-veja-fotos-do-acervo-do-jb.html\" target=\"_blank\" rel=\"noopener\">Acervo JB / CPDOC ↗</a> capas e fotos das Diretas Já (Ulysses, Tancredo, Brizola, Lula, Sobral Pinto, Covas e Chico Buarque)"]},
+ {n:2,tema:"Virada da vitória",hn:"Nova ordem de 04/12. Entre Igor Kannário e o Coletivo 1. Horário provisório: a ordem dos shows está em revisão.",alt:57.9,h:"14h30",t:"Virada da Vitória",o:7,eq:[["Roteiro", "Pedro"], ["Edição", "Editor do Pedro"], ["Motion e animações", "Chico"], ["Trilha e SFX", "Nado"]],dur:"3 min",s:"Roteiro: Pedro e Tati",img:"v_virada_abraco",pol:1,sin:"Uma ode ao povo brasileiro, que se mobilizou, foi às ruas e acreditou que era possível. Antes de o presidente falar, quem aparece é o povo: o vídeo reconhece a mobilização que tornou a vitória possível. Não foi uma vitória de Lula, foi uma vitória do povo brasileiro.",fr:"“Obrigado, povo brasileiro.”",rp:[["Voz", "Narrado pela voz de Lula, com falas e frases reais do segundo turno."], ["Começa", "Lula dizendo que é uma ideia: “Eu sou uma ideia. Uma ideia misturada com a ideia de vocês.”"], ["Atravessa", "A mobilização: a rua, as redes, o voto. A voz de Lula acompanha o povo fazendo essa ideia acontecer."], ["Termina", "Lula agradecendo: “Eu devo essa vitória a cada um, a cada uma de vocês.”"], ["Imagem", "Sons, vídeos e fotos da mobilização popular: jovens, idosos votando, indígenas mobilizados, mulheres na luta. Os grandes atos de rua no centro."], ["Sentimento", "Lembrar para agradecer: a disputa, a dificuldade, a virada. Emoção, esperança e força, sem ser só apoteótico."], ["Mote", "“Obrigado, povo brasileiro.” fecha o vídeo. Não é slogan, é agradecimento."]],rpl:"Roteiro do Pedro · Obrigado, Povo Brasileiro (23/11)",tem:["Roteiro do Pedro (23/11)","Pesquisa do Memorial da Democracia","Ricardo Stuckert"],falta:["Referências","Trilha"]},
+ {n:3,tema:"Negros nas artes",hn:"Nova ordem de 04/12. Entre o Coletivo 1 e o Arranjo Urbano. Horário provisório: a ordem dos shows está em revisão.",alt:42.9,h:"15h35",t:"Negros nas Artes",obs:"ABDIAS com interlúdio UM DEFEITO DE COR ou então já trazer aqui também a relação com os idosos -> Fabricio mencionou uma frase, mas não encontrei relação direta com Abdias ou com Um Defeito de Cor (\"enquanto se está vivo, é possível mudar\"). Única coisa que achei foi que Abdias se conectava mto com o conceito africano \"SANKOFA\" (\"voltar para buscar\" / relação com o provérbio \"nunca é tarde para voltar e apanhar aquilo que ficou para trás\")",o:3,rv:[3,5],eq:[["Layout, composição, edição e animação", "Letícia"], ["Captação (Um defeito de cor)", "Batman e Kfouri"], ["Trilha e SFX", "Nado"]],art:["Marcos Santos"],dur:"2 min",s:"Abdias ao som de tambores, macumba · Conceição Evaristo: leitura de Um defeito de cor",img:"v_oke",tag:"Estudo Panorama Okê",more:["v_autores_negros"],res:["p_abdias","a_usp"],tem:["Estudo Panorama Okê","Direção de som","Fotos de Abdias","Colagem USP (Marcos Santos)","Um defeito de cor: obra definida"],falta:["Roteiro", "Obras de Abdias", "Trecho de Um defeito de cor", "Leitura gravada", "Referências", "Trilha", "Liberação dos filmes (Bebeto)"],src:["Kbella, de Yasmim Tainá", "Do outro lado do Atlântico, de Milena Manfredini", "Encontro com Milton Santos, de Silvio Tendler (via Ana Rosa Tendler)", "Fotos do Abdias no acervo JB / CPDOC", "Giros Filmes: João Cabral e outros escritores"],frb:["Dos novos Palmares nós somos, viemos lutar. (Milton Nascimento)", "O meu texto é um lugar onde as mulheres se sentem em casa. (Conceição Evaristo)"]},
+ {n:4,tema:"Mulheres nas artes e +",hn:"Nova ordem de 04/12. Entre o Arranjo Urbano e o Arranjo Rock. Horário provisório: a ordem dos shows está em revisão.",alt:28.0,h:"16h40",t:"Mulheres nas Artes e +",o:6,obs:["Mulheres do Samba se junta com mulheres - Além das obras da Bia vamos trabalhar com outras fotografias de artistas a serem selecionadas e frases de importantes mulheres", "incluir fala que JJ fará em um evento nos próximos dias, a assistente dela vai compartilhar com a gente","Não tem captação em Mulheres: usaremos um corte da fala da JJ."],eq:[["Edição e animação das obras da Bea e de outras imagens", "Grazzi"], ["Edição", "João"], ["Trilha e SFX", "Nado"]],art:["Bea Machado"],dur:"1 min",s:"Mulheres do Samba e Mulheres em um só interlúdio · obras de Bea Machado (Sambistas)",img:"v_samba",more:["v_ivone_lara","v_mosaico_vermelho"],tag:"Estudos prováveis",ref:[["Bea Machado · Sambistas (ainda não autorizada)",BEA]],tem:["Pasta Sambistas da Bea","Estudos Samba e D. Ivone Lara","Tema"],falta:["Autorização da Bea", "Fotografias de outras artistas (a selecionar)", "Frases de mulheres importantes", "Corte da fala de JJ", "Confirmar estudos", "Roteiro", "Trilha", "Autorização das fotos de Henrique Sodré (João Sodré)"],src:["Um Olhar sobre o Samba, fotos de Henrique Sodré (via João Sodré)", "Damas do Samba e Clara Estrela, de Susana Lira (liberados)", "Eu sou o samba… Zé Ketti e Arqueologia do Samba, de Luiz Guimarães de Castro (liberados)", "As batidas do samba, do Bebeto"],frb:["Viver é construir as rimas da luta de cada dia, para afinar o canto e compor a vida. (D. Ivone Lara)", "Como posso ter mágoas, com este poder todo que Deus me deu de cantar… (Elza Soares)"]},
+ {n:5,tema:"Povos originários",hn:"Nova ordem de 04/12. Entre o Arranjo Rock e o Arranjo Pop. Horário provisório: a ordem dos shows está em revisão.",alt:13.2,h:"17h45",t:"Povos Originários",o:9,art:["Luiz Bering","Araquém Alcântara","Yrerewa Krenak"],dur:"2 min",s:"Fotos de Araquém Alcântara · homenagem a Raoni",img:"v_bebeto",res:["p_tuira","lb03","lb06"],tem:["Estudo Floresta tropical","Povos originários de Thiago Santos","Yrerewa Krenak","Fotos de Luiz Bering"],falta:["Fotos de Araquém", "Homenagem a Raoni", "Trilha", "Liberação Vídeo nas Aldeias (Bebeto)"],src:["Vídeo nas Aldeias / Vincent Carelli (Martírio, Corumbiara)"],frb:["A floresta fala, e é preciso aprender a ouvir. (Ailton Krenak)", "A Terra é viva, ela não pode ter dono. (Davi Kopenawa)", "A gente vai para a luta, porque a terra chama. (Sonia Guajajara)"]},
+ {n:6,tema:"Música / letra GENTE lida pelo Caetano",hn:"Nova ordem de 04/12. Entre o Arranjo Pop e o discurso do presidente. Horário provisório: a ordem dos shows está em revisão.",alt:-1.3,h:"~18h50",t:"Gente",o:2,eq:[["Captação", "Batman e Kfouri"], ["Edição", "João"], ["Trilha e SFX", "Nado"]],dur:"50 s",s:"Lido por Caetano · plano B: outro grande nome da música",img:"v_gente",vid:"v_gente",sim:[["g_pixelmap","Composição no pixel map"]],ref:[["Referência (Instagram)","https://www.instagram.com/reels/DeVvJVylEmo/"]],tem:["Texto: Gente, de Caetano","Plano B","Referência"],falta:["Gravar a leitura", "Trilha", "Liberação Giros Filmes (Bebeto)"],src:["Giros Filmes / Belisário Franca: festas e danças populares (maracatu rural, jongo, frevo, forró, bumba meu boi, capoeira, ciranda, carimbó)"],frb:["O samba é o pai da alegria. (Martinho da Vila)", "A alegria é a prova dos nove. (Oswald de Andrade)"]},
+ {n:7,tema:"Rostos / fotos do povo brasileiro",hn:"Nova ordem de 04/12. Entre o Coletivo 2 (Pretinho) e o Roger Waters. Horário provisório: a ordem dos shows está em revisão.",alt:-22.5,h:"~20h30",t:"Rostos do Povo Brasileiro",obs:["Rostos do povo brasileiro e Frases de despedida voltaram a ser dois interlúdios (nova ordem de 04/12). Tati segue com as obras de Thiago Santos."],o:1,eq:[["Composição e animação com as obras de Thiago Santos (Olha pra Mim)", "Tati"], ["Trilha e SFX", "Nado"]],art:["Thiago Santos"],dur:"1 min",cx:"Intermediária",cr:[["11/12","Trilha","Nado"],["15/12","Vídeo demo com marcações","João"],["21/12","Composição e animação para aprovação","Tati → Batman"]],sin:"Rostos de brasileiros e brasileiras, fotografados por Thiago Santos no projeto Olha pra Mim, vão tomando as telas, as estrelas e as torres, um a um, como na referência do Batman, até virar multidão. Em um minuto, animado no pulso da percussão e das vozes do povo, o palco se enche de gente olhando de volta para um milhão de pessoas na Esplanada: o Brasil se vendo no Brasil.",s:"Rostos do projeto Olha pra Mim, de Thiago Santos",img:"v_olha_pra_mim",tag:"Fotos de Thiago Santos, Olha pra Mim (autorizadas)",ref:[["Referência Batman (Instagram)","https://www.instagram.com/p/CPgYKh5lx9O/?img_index=4"],...TS],tem:["Fotos autorizadas do Thiago Santos (3 pastas)", "Referência do Batman"],falta:["Trilha (Nado, 11/12)", "Vídeo demo com marcações (João, 15/12)", "Composição e animação (Tati, 21/12)", "Liberação dos Retratos Pintados (Bat)"],src:["Retratos Pintados de Mestre Julio (Bat libera com ele)", "Retratos desenhados por Bat (liberado)", "Maribe", "Acervo do Governo do Ceará"],frb:["O Brasil não é quintal de ninguém. (Lula)"]},
  {n:8,tema:"Gil + Margareth",hn:"Nova ordem de 04/12. Entre o Roger Waters e o BB. Horário provisório: a ordem dos shows está em revisão.",alt:-49.6,h:"23h25",t:"Gil + Margareth",obs:"complementar o interlúdio GIL CULTURA com fala da Margareth Menezes enquanto ministra da cultura tbm",o:10,eq:[["Composição (se usarmos o vídeo do Chico) e animação", "Chico"], ["Captação", "Batman e Kfouri"], ["Edição", "João"], ["Trilha e SFX", "Nado"]],dur:"1 min",s:"Cultura",img:"v_gil_cultura",vid:"v_gil_cultura",ref:[["Referência (Instagram)","https://www.instagram.com/reels/DZhjKWvlOYK/"]],tem:["Tema","Referência","Vídeo do Gil · cultura como necessidade básica (via noticia.preta)"],falta:["Roteiro","Imagens","Fala de Margareth Menezes","Trilha"]},
  {n:9,tema:"Nordeste: fotos da cultura popular nordestina",tref:"Festival Solar / Tiago Santana",hn:"Nova ordem de 04/12. Entre o BB e o BaianaSystem. Horário provisório: a ordem dos shows está em revisão.",alt:-50.3,h:"01h00",t:"Nordeste",o:13,s:"Sugestão: obra de Samuel Macedo",art:["Samuel Macedo"],img:"sm18",obs:"Sugestão: usar as fotografias do Samuel Macedo neste interlúdio.",ref:[["Fotos animadas do Samuel (Dropbox)","https://www.dropbox.com/scl/fo/o50sjjkuv6tgpm729dojq/AE2GAoyn26ug0RqjhvKkVGk?rlkey=nwnwpqp4lzs7qexbmv4hc99b7&dl=0"],["Samuel no Instagram","https://www.instagram.com/samuelmacedo_fotografo"]],tem:["Tema","Sugestão: obra de Samuel Macedo (fotos em alta e fotos animadas)"],falta:["Tempo","Equipe","Roteiro","Seleção das fotos do Samuel","Autorização do Samuel (contato via Valentino)","Trilha"]},
- {n:10,tema:"Frases de despedida",hn:"Nova ordem de 04/12. Encerra o Festival, depois do BaianaSystem, na dispersão do público. Horário provisório: a ordem dos shows está em revisão.",alt:-38.1,h:"02h40",t:"Frases de Despedida",obs:["Rostos do povo brasileiro e Frases de despedida voltaram a ser dois interlúdios (nova ordem de 04/12). Rodrigo segue com os textos."],o:11,eq:[["Composição e animação das frases", "Rodrigo"], ["Trilha e SFX", "Nado"]],dur:"1 min",s:"Bora Brasil … até Darcy Ribeiro, com a tipografia do KV",img:"kv05",tag:"Tipografia do KV",res:["p_darcy"],fr:"“A coisa mais importante para os brasileiros é inventar o Brasil que nós queremos.”",tem:["Frase final","Tipografia do KV"],falta:["Lista de frases", "Animação das frases (Rodrigo)", "Trilha"]},
- {n:11,tema:"Ainda estou aqui / cinema",hn:"Nova ordem de 04/12: é o 11º interlúdio, e o roteiro tem 10 espaços entre shows. Posição a definir.",alt:null,h:"a definir",t:"Cinema",o:4,eq:[["Edição", "João"], ["Trilha e SFX", "Nado"]],dur:"1 min",s:"“Nós vamos sorrir” · plano B: juventude, ditadura e enfrentamento",img:"v_paiva",vid:"v_paiva",sim:[["v_ainda_estou_aqui","Estudo Ainda Estou Aqui"]],obs:"Sugestão: paralaxe com a foto da família Paiva, usando o áudio do vídeo.",tem:["Vídeo da cena","Estudo Ainda Estou Aqui","Plano B"],falta:["Autorizar a cena","Montagem e trilha"]}
+ {n:10,tema:"Frases de despedida",hn:"Nova ordem de 04/12. Encerra o Festival, depois do BaianaSystem, na dispersão do público. Horário provisório: a ordem dos shows está em revisão.",alt:-38.1,h:"02h40",t:"Frases de Despedida",o:11,eq:[["Composição e animação das frases", "Rodrigo"], ["Trilha e SFX", "Nado"]],dur:"1 min",s:"Bora Brasil … até Darcy Ribeiro, com a tipografia do KV",img:"kv05",tag:"Tipografia do KV",res:["p_darcy"],fr:"“A coisa mais importante para os brasileiros é inventar o Brasil que nós queremos.”",tem:["Frase final","Tipografia do KV"],falta:["Lista de frases", "Animação das frases (Rodrigo)", "Trilha"]},
+ {n:11,tema:"Ainda estou aqui / cinema",hn:"Nova ordem de 04/12: é o 11º interlúdio, e o roteiro tem 10 espaços entre shows. Posição a definir.",alt:null,h:"a definir",t:"Cinema",o:4,eq:[["Edição", "João"], ["Trilha e SFX", "Nado"]],dur:"1 min",s:"“Nós vamos sorrir” · plano B: juventude, ditadura e enfrentamento",img:"v_paiva",vid:"v_paiva",sim:[["v_ainda_estou_aqui","Estudo Ainda Estou Aqui"]],obs:"Sugestão: paralaxe com a foto da família Paiva, usando o áudio do vídeo.",tem:["Vídeo da cena","Estudo Ainda Estou Aqui","Plano B"],falta:["Autorizar a cena", "Montagem e trilha", "Autorização da cena de Ainda estou aqui"],src:["Cena “Sorriam!” de Ainda estou aqui, para abrir ou fechar", "Manifestações pró-Lula e imagens de arquivo das Diretas Já"],frb:["A vida presta. (Fernanda Torres)"]}
 ];
 const C=['#00a912','#ffed00','#ff0000','#0024ff','#5600af','#fdb913','#ff0000','#000','#00a912','#ffed00','#0024ff'];
 
@@ -555,10 +564,10 @@ const A=[
  {n:"Marcos Santos",l:"USP Imagens",d:"Colagem de personalidades negras",g:["a_usp"],s:"A pedir"},
  {n:"Bea Machado",l:"",d:"Sambistas · pensada para o 04 Mulheres nas Artes e +",s:"Ainda não autorizada",k:"r",dr:[["Pasta Sambistas",BEA]],g:Array.from({length:12},(_,k)=>"bm"+pad(k+1))},
  {n:"Samuel Macedo",l:"Ceará",d:"Cor, festas e cultura popular do Nordeste · sugerido para o 09 Nordeste. Temos fotografias dele animadas (link do Dropbox)",s:"Contato via Valentino",k:"c",dr:[["Fotos animadas (Dropbox)","https://www.dropbox.com/scl/fo/o50sjjkuv6tgpm729dojq/AE2GAoyn26ug0RqjhvKkVGk?rlkey=nwnwpqp4lzs7qexbmv4hc99b7&dl=0"]],u:"https://www.instagram.com/samuelmacedo_fotografo",g:["sm06"].concat(Array.from({length:18},(_,k)=>"sm"+pad(k+1)).filter(x=>x!="sm06"))},
- {n:"Marilu Cruz",l:"Pará",d:"Redes de Afeto e Resistência, Marajó",s:"Sem contato",k:"r",u:"https://fotodoc.com.br/en/portfolio-en/redes-de-afeto-e-resistencia/"},
+ {n:"Marilu Cruz",l:"Pará",d:"Redes de Afeto e Resistência, Marajó · fotos do portfólio no FotoDoc 2025",s:"Sem contato",k:"r",u:"https://fotodoc.com.br/en/portfolio-en/redes-de-afeto-e-resistencia/",g:Array.from({length:12},(_,k)=>"mc"+pad(k+1))},
  {n:"Yrerewa Krenak",l:"",d:"",s:"A pedir",u:"https://www.instagram.com/yrerewakrenak"},
- {n:"Marcela Bonfim",l:"Rondônia",d:"(Re)conhecendo a Amazônia Negra",s:"Sem contato",k:"r",u:"https://www.instagram.com/bonfim_marcela"},
- {n:"Yan Carpenter",l:"",d:"Cotidiano · pasta do G20 ainda não compartilhada",s:"Pasta pendente",k:"c"},
+ {n:"Marcela Bonfim",l:"Rondônia",d:"(Re)conhecendo a Amazônia Negra · fotos do ensaio na Agência Pública (não liberadas para republicação)",s:"Sem contato",k:"r",dr:[["Ensaio na Agência Pública","https://apublica.org/ensaio/2019/10/encontrei-uma-amazonia-da-cor-da-minha-pele/"]],u:"https://www.instagram.com/bonfim_marcela",g:["mb03","mb01","mb02","mb04","mb05","mb06","mb07","mb08","mb09","mb10","mb11","mb12"]},
+ {n:"Yan Carpenter",l:"Rio de Janeiro",d:"Cotidiano · fotos do portfólio no Artsper. A pasta do G20 ainda não foi compartilhada",s:"Pasta pendente",k:"c",u:"https://www.artsper.com/us/contemporary-artists/brazil/133623/yan-carpenter",g:Array.from({length:12},(_,k)=>"yc"+pad(k+1))},
  {n:"Araquém Alcântara",l:"",d:"Citado no roteiro do Krenak",s:"Sem material",k:"r"}
 ];
 const links=a=>`${(a.dr||[]).map(d=>`<a href="${d[1]}" target="_blank" rel="noopener">${d[0]} ↗</a>`).join('')}${a.u?`<a href="${a.u}" target="_blank" rel="noopener">Ver trabalho ↗</a>`:''}`;
@@ -598,7 +607,7 @@ $('studies').innerHTML=S.map(s=>`<div class="tile"><img src="img/${s[0]}.jpg" al
 const PP=[["Paulo Freire",""],["Abdias do Nascimento","Interlúdio 03 · Negros nas Artes"],["Jovelina Pérola Negra","Pode dialogar com o 04 Mulheres nas Artes e +"],["Pixinguinha",""],["Machado de Assis",""],["Milton Santos",""],["Tarsila do Amaral",""],["Conceição Evaristo","Interlúdio 03 · Negros nas Artes"],["Raoni","Interlúdio 05 · Povos Originários"]];
 $('ppl').innerHTML=PP.map((p,k)=>`<div>${ic(k,26)}<b>${p[0]}</b><span class="${p[1]?'':'no'}">${p[1]||'Sem encaixe'}</span></div>`).join('');
 
-const Q=["Entrega real ou reduzida","Arquivo novo do palco","Quem grava Gente e Um defeito de cor","Autorizações: Bea Machado, demais artistas e cena de Fernanda Torres","Ligar os estudos soltos aos interlúdios","Software do João e retorno do Bodão","Onde entra o 11 Cinema: o roteiro tem 10 espaços entre shows"];
+const Q=["Entrega real ou reduzida","Arquivo novo do palco","Quem grava Gente e Um defeito de cor","Autorizações: Bea Machado, demais artistas e cena de Fernanda Torres","Ligar os estudos soltos aos interlúdios","Software do João e retorno do Bodão","Onde entra o 11 Cinema: o roteiro tem 10 espaços entre shows","Sugestão do Bebeto: um interlúdio sobre Ciência e Educação","Visita do Lula à UFF (27/11): alguém filmou?"];
 $('qs').innerHTML=Q.map(q=>`<li>${q}</li>`).join('');
 
 const solo=$('solo');
@@ -621,12 +630,14 @@ const frameHTML=k=>{const i=I[k],P=I[(k+I.length-1)%I.length],N=I[(k+1)%I.length
   ${i.obs?[].concat(i.obs).map(x=>`<p class="obs" style="font-size:14px">${x}</p>`).join(''):''}
   ${i.rp?`<div class="blk2">${L(i.rpl||'Roteiro')}<dl class="rp">${i.rp.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl></div>`:''}
   ${i.cr?`<div class="blk2">${L('Cronograma')}<ol class="cr">${i.cr.map(c=>`<li><b>${c[0]}</b><span>${c[1]}</span><em>${c[2]}</em></li>`).join('')}</ol></div>`:''}
+  ${i.frb?`<div class="blk2">${L('Frases sugeridas pelo Bebeto')}<ul class="bv fq2">${i.frb.map(x=>`<li>${x}</li>`).join('')}</ul></div>`:''}
   ${refs.length?`<div class="blk2">${L('Referências e pastas')}<div class="chipl">${refs.map(r=>`<a href="${r[1]}" target="_blank" rel="noopener">${r[0]} ↗</a>`).join('')}</div></div>`:''}
   ${rvHTML(i)}
  </div>
  <div>${i.tr?`<div class="blk2">${L('Orientação para a trilha (proposta)')}<ul class="ls tr">${i.tr.map(x=>`<li>${x}</li>`).join('')}</ul></div>`:''}
   <div class="blk2">${L('Quem faz')}${i.eq?`<ul class="qf">${i.eq.map(([r,w])=>`<li><span>${r}</span><b>${w}</b></li>`).join('')}</ul>`:'<p class="qf0">Equipe a definir</p>'}</div>
   <div class="tf"><div>${L('Temos')}<ul class="ls">${i.tem.map(x=>`<li>${x}</li>`).join('')}</ul></div><div>${L('Falta')}<ul class="ls f">${i.falta.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>
+  ${i.src?`<div class="blk2" style="margin-top:14px">${L('Fontes a liberar · roteiro v1 do Bebeto')}<ul class="bv">${i.src.map(x=>`<li>${x}</li>`).join('')}</ul></div>`:''}
   <p class="small" style="margin-top:14px">Todas as telas, estrelas e torres de delay, sempre com trilha. <a href="#telas">Kit</a></p>
  </div></div>`;};
 const renderSolo=k=>{const P=I[(k+I.length-1)%I.length],N=I[(k+1)%I.length];solo.innerHTML=`<div class="bar"><a href="#interludios">← Todos os interlúdios</a><span><a href="#i${pad(P.n)}">← ${pad(P.n)}</a> &nbsp; <a href="#i${pad(N.n)}">${pad(N.n)} →</a></span></div><div class="frame">${frameHTML(k)}</div>`;if(typeof paintEnt=='function')paintEnt();};
