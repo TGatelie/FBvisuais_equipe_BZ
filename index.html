@@ -554,7 +554,7 @@ const A=[
  {n:"Thiago Santos",l:"Recife, PE",d:"Projeto Olha pra Mim · pensado para o 07 Rostos do Povo Brasileiro",s:"Autorizado",k:"g",u:"https://www.instagram.com/projetoolhapramim",dr:[["Equipe g20",TS[0][1]],["Recortadas",TS[1][1]],["Diversas",TS[2][1]]],g:Array.from({length:18},(_,k)=>"ts"+pad(k+1))},
  {n:"Ricardo Stuckert",l:"Brasília, DF",d:"Encontros, afetos e emoções do povo brasileiro",g:["a_ricardo1","a_ricardo2","a_ricardo3","a_ricardo4"],s:"A pedir",u:"https://www.flickr.com/photos/lulaoficial/albums/"},
  {n:"Marcos Santos",l:"USP Imagens",d:"Colagem de personalidades negras",g:["a_usp"],s:"A pedir"},
- {n:"Bea Machado",l:"",d:"Sambistas · pensada para o Mulheres",s:"Ainda não autorizada",k:"r",dr:[["Pasta Sambistas",BEA]]},
+ {n:"Bea Machado",l:"",d:"Sambistas · pensada para o 04 Mulheres nas Artes e +",s:"Ainda não autorizada",k:"r",dr:[["Pasta Sambistas",BEA]],g:Array.from({length:12},(_,k)=>"bm"+pad(k+1))},
  {n:"Alex Oliveira",l:"Jequié, BA",d:"Fotoperformance Popular · retratos e fundos cromáticos",s:"A pedir",u:"https://www.instagram.com/fotoperformancepopular"},
  {n:"Roberto Stuckert Filho",l:"",d:"Vozes do Povo · manifestações e cartazes",s:"A pedir",u:"https://www.instagram.com/stuckert"},
  {n:"Samuel Macedo",l:"Ceará",d:"Cor, festas e cultura popular do Nordeste",s:"Contato via Valentino",k:"c",u:"https://www.instagram.com/samuelmacedo_fotografo"},
@@ -567,7 +567,7 @@ const A=[
 const links=a=>`${(a.dr||[]).map(d=>`<a href="${d[1]}" target="_blank" rel="noopener">${d[0]} ↗</a>`).join('')}${a.u?`<a href="${a.u}" target="_blank" rel="noopener">Ver trabalho ↗</a>`:''}`;
 $('arts').innerHTML=A.map((a,k)=>`<div class="art" data-k="${k}"><button type="button" class="pic" data-k="${k}" aria-label="Abrir ${a.n}">${a.g?`<img src="img/${a.g[0]}.jpg" alt="Obra de ${a.n}" loading="lazy">`:`<div class="ph2">${ic(k,38)}Obra a inserir</div>`}</button><div class="tx"><button type="button" class="nmb" data-k="${k}">${a.n}</button><span>${[a.l,a.d].filter(Boolean).join(' · ')}</span><span class="tag ${a.k||''}">${a.s}</span><div class="lk">${links(a)}</div></div></div>`).join('');
 const showArt=(k,go)=>{const a=A[k],n=a.g?a.g.length:0;
- const gal=n?`<div class="lbg${n==1?' one':n<5?' few':''}">${a.g.map((g,j)=>`<img src="img/${g}.jpg" alt="Obra de ${a.n}"${n>=5&&(j==0||j==9)?' class="w"':''} loading="lazy">`).join('')}</div>`:`<div class="ph2">${ic(k,56)}Obra a inserir${a.dr||a.u?'. Por enquanto, veja nos links ao lado.':''}</div>`;
+ const gal=n?`<div class="lbg${n==1?' one':n<5?' few':''}">${a.g.map((g,j)=>`<img src="img/${g}.jpg" alt="Obra de ${a.n}"${n>=5&&(j==0||j==(n==12?7:9))?' class="w"':''} loading="lazy">`).join('')}</div>`:`<div class="ph2">${ic(k,56)}Obra a inserir${a.dr||a.u?'. Por enquanto, veja nos links ao lado.':''}</div>`;
  $('feat').innerHTML=`<div><h3 style="margin-top:0">${a.lb||'Artista convidado'}</h3><p class="nm">${a.n}</p><div class="tags"><span class="tag ${a.k||''}">${a.s}</span>${a.s2?`<span class="tag">${a.s2}</span>`:''}</div><p class="small">${[a.l,a.d].filter(Boolean).join(' · ')}</p><div class="lk">${links(a)}</div></div>${gal}`;
  document.querySelectorAll('#arts .art').forEach(c=>c.classList.toggle('on',+c.dataset.k==k));
  if(go)$('feat').scrollIntoView({behavior:'smooth',block:'start'});};
