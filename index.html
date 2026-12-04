@@ -41,6 +41,7 @@ nav a:hover,nav a:focus-visible{background:var(--am);color:#000;outline:none}
 .icons a .ic{--s:clamp(34px,3.6vw,52px);transition:transform .2s}
 .icons a:hover,.icons a:focus-visible{background:var(--card);outline:none}
 .icons a:hover .ic,.icons a:focus-visible .ic{transform:scale(1.12)}
+.capav{display:block;width:100%;height:min(48vh,470px);object-fit:cover;background:#000;margin:auto 0 clamp(24px,3vw,40px)}
 .lead{font-size:clamp(20px,2.4vw,32px);font-weight:500;line-height:1.3;max-width:none;margin:0}
 .kv img{width:100%;max-width:1240px;margin:0 auto}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:8px}
@@ -283,20 +284,7 @@ main img:not(.logo),.wrap img:not(.logo){cursor:zoom-in}button img{cursor:pointe
  <div class="wrap">
   <div class="top"><img class="logo" src="img/logo.png" alt="Festival do Brasil"><span>05 JAN 2027 · Brasília</span></div>
   <h1 style="position:absolute;left:-9999px">Festival do Brasil · Interlúdios</h1>
-  <div class="icons">
-   <a href="#escopo"><span class="ic i-est"></span>Escopo</a>
-   <a href="#roteiro"><span class="ic i-los"></span>Roteiro do dia</a>
-   <a href="#interludios"><span class="ic i-cat"></span>Interlúdios</a>
-   <a href="#artistas"><span class="ic i-los"></span>Artistas e fotógrafos</a>
-   <a href="#pesquisa"><span class="ic i-bri"></span>Pesquisa de imagens</a>
-   <a href="#campanha"><span class="ic i-sol"></span>Material da campanha</a>
-   <a href="#personagens"><span class="ic i-sol"></span>Brasil profundo</a>
-   <a href="#equipe"><span class="ic i-cat"></span>Equipe</a>
-   <a href="#telas"><span class="ic i-bri"></span>Telas e kit</a>
-   <a href="#idv"><span class="ic i-xad"></span>Identidade visual</a>
-   <a href="#estudos"><span class="ic i-est"></span>Estudos soltos</a>
-   <a href="#decidir"><span class="ic i-sol"></span>Falta decidir</a>
-  </div>
+  <video class="capav" src="img/v_capa.mp4" poster="img/v_capa.jpg" autoplay muted loop playsinline aria-label="Simulação do palco com os painéis de LED"></video>
   <p class="lead">Caderno de criação visual Festival do Brasil</p>
  </div>
 </header>
@@ -322,8 +310,6 @@ main img:not(.logo),.wrap img:not(.logo){cursor:zoom-in}button img{cursor:pointe
    <div><b>9</b><h4>Chamada das bandas</h4><p>Nome do grupo com a IDV, uma por show.</p><p class="who"><span>Quem faz</span>Bê e Rodrigo</p><span class="tag r">Convidados: a confirmar</span></div>
    <div><b>6+</b><h4>Avisos</h4><p>Água, banheiros, fraldários, alimentação, em breve e próxima atração.</p><p class="who"><span>Quem faz</span>Bê e Rodrigo</p><span class="tag r">Lista final: a confirmar</span></div>
   </div>
-  <h3>Etapas</h3>
-  <ol class="steps"><li class="now">Organizar o que temos</li><li>Roteiro e pesquisa</li><li>Frame-chave aprovado</li><li>Produção e som</li><li>Previz e aprovação</li><li>Entrega 30/12</li><li>Ajustes e ensaios 02 a 04/01</li></ol>
  </div>
 </section>
 
