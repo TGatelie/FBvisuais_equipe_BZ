@@ -36,7 +36,7 @@ nav a:hover,nav a:focus-visible{background:var(--am);color:#000;outline:none}
 .cover .wrap{width:100%;display:flex;flex-direction:column}
 .cover .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;font-size:13px;font-weight:500;color:var(--soft)}
 .cover .logo{width:clamp(110px,12vw,150px);height:auto}
-.icons{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;margin-top:auto;margin-bottom:clamp(24px,3vw,40px)}
+.icons{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:8px;margin-top:auto;margin-bottom:clamp(24px,3vw,40px)}
 .icons a{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:14px 12px;color:var(--ink);text-decoration:none;font-size:13px;font-weight:500;line-height:1.25;border-top:1px solid var(--line);transition:background .2s}
 .icons a .ic{--s:clamp(34px,3.6vw,52px);transition:transform .2s}
 .icons a:hover,.icons a:focus-visible{background:var(--card);outline:none}
@@ -78,6 +78,10 @@ nav a:hover,nav a:focus-visible{background:var(--am);color:#000;outline:none}
 .qfg h4 span{font:400 18px Chunk,"Arial Black",sans-serif;color:var(--az)}
 .qfg h4 em{margin-left:auto;white-space:nowrap;font-style:normal;font-size:12px;color:var(--am);font-weight:500}
 @media(max-width:860px){.qfg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cpg .vt{aspect-ratio:1;background:var(--bg2);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;padding:6px;text-align:center}
+.cpg .vt b{font-size:20px;color:var(--ci);font-weight:400}.cpg .vt span{font-size:11px;font-weight:600;line-height:1.2;word-break:break-word}.cpg .vt em{font-style:normal;font-size:10px;color:var(--soft)}
+.cpg a img{object-fit:cover}
+.art .vph{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:3/2;font-size:34px;color:var(--ci);background:var(--bg2)}
 .dlv{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:18px}
 .dlv div{background:var(--card);padding:16px 18px;display:flex;flex-direction:column;gap:6px}
 .dlv b{font:400 34px Chunk,"Arial Black",sans-serif;color:var(--am);line-height:1}
@@ -272,6 +276,7 @@ footer{padding:24px max(5vw,16px);color:var(--soft);font-size:13px;background:va
    <a href="#personagens"><span class="ic i-sol"></span>Brasil profundo</a>
    <a href="#artistas"><span class="ic i-los"></span>Artistas e fotógrafos</a>
    <a href="#pesquisa"><span class="ic i-bri"></span>Pesquisa de imagens</a>
+   <a href="#campanha"><span class="ic i-sol"></span>Material da campanha</a>
    <a href="#idv"><span class="ic i-xad"></span>Identidade visual</a>
    <a href="#estudos"><span class="ic i-est"></span>Estudos soltos</a>
    <a href="#decidir"><span class="ic i-sol"></span>Falta decidir</a>
@@ -279,7 +284,7 @@ footer{padding:24px max(5vw,16px);color:var(--soft);font-size:13px;background:va
   <p class="lead">Caderno de direção dos interlúdios do Festival do Brasil.<br>O que já temos, o que falta e quem faz parte do time.</p>
  </div>
 </header>
-<nav aria-label="Seções"><a href="#escopo">Escopo e equipe</a><a href="#roteiro">Roteiro do dia</a><a href="#telas">Telas e kit</a><a href="#interludios">Interlúdios</a><a href="#personagens">Brasil profundo</a><a href="#artistas">Artistas e fotógrafos</a><a href="#pesquisa">Pesquisa de imagens</a><a href="#idv">Identidade visual</a><a href="#estudos">Estudos soltos</a><a href="#decidir">Falta decidir</a></nav>
+<nav aria-label="Seções"><a href="#escopo">Escopo e equipe</a><a href="#roteiro">Roteiro do dia</a><a href="#telas">Telas e kit</a><a href="#interludios">Interlúdios</a><a href="#personagens">Brasil profundo</a><a href="#artistas">Artistas e fotógrafos</a><a href="#pesquisa">Pesquisa de imagens</a><a href="#campanha">Material da campanha</a><a href="#idv">Identidade visual</a><a href="#estudos">Estudos soltos</a><a href="#decidir">Falta decidir</a></nav>
 <main id="solo" class="band" hidden></main>
 <div class="band" style="padding-block:20px">
  <div class="wrap facts">
@@ -374,7 +379,17 @@ footer{padding:24px max(5vw,16px);color:var(--soft);font-size:13px;background:va
  </div>
 </section>
 
-<section class="band alt" id="idv">
+<section class="band alt" id="campanha">
+ <div class="wrap">
+  <h2><span class="ic i-sol"></span>Material da campanha</h2>
+  <p class="small">Imagens e vídeos de campanha que podemos aproveitar, separados pela pasta de origem.</p>
+  <div class="feat" id="cfeat" aria-live="polite" tabindex="-1"></div>
+  <h3>Pastas</h3>
+  <div class="arts" id="cparts"></div>
+ </div>
+</section>
+
+<section class="band" id="idv">
  <div class="wrap">
   <h2><span class="ic i-xad"></span>Identidade visual</h2>
   <div class="idv">
@@ -394,7 +409,7 @@ footer{padding:24px max(5vw,16px);color:var(--soft);font-size:13px;background:va
 </section>
 
 
-<section class="band" id="estudos">
+<section class="band alt" id="estudos">
  <div class="wrap">
   <h2><span class="ic i-est"></span>Estudos soltos</h2>
   <p class="small">Sem interlúdio definido. Feitos no palco anterior.</p>
@@ -402,7 +417,7 @@ footer{padding:24px max(5vw,16px);color:var(--soft);font-size:13px;background:va
  </div>
 </section>
 
-<section class="band alt" id="decidir">
+<section class="band" id="decidir">
  <div class="wrap">
   <h2><span class="ic i-sol"></span>Falta decidir</h2>
   <ol class="qs" id="qs"></ol>
@@ -556,6 +571,16 @@ const showPq=(k,go)=>{const a=PQ[k];
  if(go)$('pfeat').scrollIntoView({behavior:'smooth',block:'start'});};
 $('parts').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(b)showPq(+b.dataset.k,1)});
 showPq(0);
+const CP=[{"n": "Pré-evento · Onde tudo começou", "d": "APOIO › PESQUISA IMAGENS › CONTEUDOCAMPANHA", "g": [["c_onde_tudo", "PRE EVENTO_ONDE TUDO COMECOU.png", "img", "26,6 MB"]]}, {"n": "02 Abertura", "d": "APOIO › PESQUISA IMAGENS › CONTEUDOCAMPANHA", "g": [[null, "02_ABERTURA.mov", "vid", "2,9 GB"], [null, "02_ABERTURA_FALAS_LULA.mov", "vid", "9,8 GB"]]}, {"n": "03 Depoimento grevistas", "d": "APOIO › PESQUISA IMAGENS › CONTEUDOCAMPANHA", "g": [[null, "03_DEPOIMENTO_GREVISTAS.mov", "vid", "9,8 GB"]]}, {"n": "05 Hino Nacional", "d": "APOIO › PESQUISA IMAGENS › CONTEUDOCAMPANHA › 05_HINO_NACIONAL", "g": [["c_bandeira_still", "BANDEIRA BRASIL - STILL.jpg", "img", "3,6 MB"], [null, "BANDEIRA BRASIL_LOOP.mov", "vid", "1,1 GB"], [null, "BANDEIRAS_BRASIL.mov", "vid", "0,9 GB"]]}, {"n": "Pré-evento 01-A · Bandeiras dos estados", "d": "APOIO › PESQUISA IMAGENS › CONTEUDOCAMPANHA › PRE-EVENTO 01-A_BANDEIRAS_ESTADOS", "g": [[null, "ACRE.mov", "vid", "1,1 GB"], [null, "ALAGOAS.mov", "vid", "1,5 GB"], [null, "AMAPA.mov", "vid", "1,1 GB"], [null, "AMAZONAS.mov", "vid", "1,2 GB"], [null, "BAHIA.mov", "vid", "1,2 GB"], [null, "CEARA.mov", "vid", "1,3 GB"], [null, "DISTRITO FEDERAL.mov", "vid", "1,1 GB"], [null, "ESPIRITO SANTO.mov", "vid", "1,0 GB"], [null, "MARANHAO.mov", "vid", "1,0 GB"], [null, "MATO GROSSO.mov", "vid", "1,2 GB"], [null, "MATO GROSSO DO SUL.mov", "vid", "1,1 GB"], [null, "MINAS GERAIS.mov", "vid", "1,1 GB"], [null, "PARA.mov", "vid", "1,1 GB"], [null, "PARAIBA.mov", "vid", "1,0 GB"], [null, "PARANA.mov", "vid", "1,3 GB"], [null, "PERNAMBUCO.mov", "vid", "1,4 GB"], [null, "PIAUI.mov", "vid", "1,3 GB"], [null, "RIO DE JANEIRO.mov", "vid", "1,5 GB"], [null, "RIO GRANDE DO SUL.mov", "vid", "1,5 GB"], [null, "RORAIMA.mov", "vid", "1,2 GB"], [null, "SANTA CATARINA.mov", "vid", "1,7 GB"], [null, "SAO PAULO.mov", "vid", "1,1 GB"], [null, "SERGIPE.mov", "vid", "1,4 GB"], [null, "TOCANTINS.mov", "vid", "1,3 GB"]]}];
+const cpCount=a=>{const v=a.g.filter(x=>x[2]=='vid').length,i=a.g.length-v;return [i?`${i} ${i>1?'imagens':'imagem'}`:'',v?`${v} ${v>1?'vídeos':'vídeo'}`:''].filter(Boolean).join(' · ')};
+const cpTile=(x,a,big)=>x[0]?`<a href="img/c/${x[0]}.jpg" target="_blank" rel="noopener" title="${x[1]} · Origem: ${a.d}"><img src="img/c/${x[0]}_t.jpg" alt="${x[1]}" loading="lazy"></a>`:`<div class="vt" title="${x[1]} · Origem: ${a.d}"><b>▶</b><span>${x[1].replace(/\.mov$/,'')}</span><em>${x[3]}</em></div>`;
+$('cparts').innerHTML=CP.map((a,k)=>{const f=a.g.find(x=>x[0]);return `<div class="art" data-k="${k}"><button type="button" class="pic" data-k="${k}" aria-label="Abrir ${a.n}">${f?`<img src="img/c/${f[0]}_t.jpg" alt="" loading="lazy">`:'<span class="vph">▶</span>'}</button><div class="tx"><button type="button" class="nmb" data-k="${k}">${a.n}</button><span>${cpCount(a)}</span><span class="tag c">Campanha</span></div></div>`}).join('');
+const showCp=(k,go)=>{const a=CP[k];
+ $('cfeat').innerHTML=`<div><h3 style="margin-top:0">Pasta</h3><p class="nm">${a.n}</p><div class="tags"><span class="tag c">Campanha</span><span class="tag">${cpCount(a)}</span></div><p class="small">Origem: ${a.d}. Clique numa imagem para abrir maior. Os vídeos ficam na pasta e aparecem aqui pelo nome.</p></div><div class="pg cpg">${a.g.map(x=>cpTile(x,a)).join('')}</div>`;
+ document.querySelectorAll('#cparts .art').forEach(c=>c.classList.toggle('on',+c.dataset.k==k));
+ if(go)$('cfeat').scrollIntoView({behavior:'smooth',block:'start'});};
+$('cparts').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(b)showCp(+b.dataset.k,1)});
+showCp(0);
 
 const S=[["v_bebeto","Fotos de Luiz Bering no palco",""],["v_reencontro","Reencontro entre memórias e afeto",""],["v_alegria","Alegria","Samuel Macedo e Marilu Cruz"]];
 $('studies').innerHTML=S.map(s=>`<div class="tile"><img src="img/${s[0]}.jpg" alt=""><div class="cap">${s[1]}${s[2]?`<span>${s[2]}</span>`:''}</div></div>`).join('');
