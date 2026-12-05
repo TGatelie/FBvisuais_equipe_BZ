@@ -382,6 +382,7 @@ main img:not(.logo),.wrap img:not(.logo){cursor:zoom-in}button img{cursor:pointe
  <div class="wrap">
   <h2><span class="ic i-bri"></span>Telas e kit de criação</h2>
   <p class="rule">Todos os interlúdios usam telas 01 a 05, estrelas e torres de delay, sempre com trilha.</p>
+  <p class="rule">Nunca usar fundo branco no LED: ele revela os problemas da tela. Nos recortes, atenção aos detalhes: não comer rosto, cabelo nem mãos.</p>
   <p class="small">Palco virado para o oeste, de costas para o Congresso. Das 14h ao pôr do sol (18h48), o sol bate de frente nas telas.</p>
   <h3>Pixel map atualizado</h3>
   <img src="img/pm_canvas.jpg" alt="Pixel map reduzido com as 5 telas e as 4 estrelas">
@@ -625,7 +626,7 @@ const frameHTML=k=>{const i=I[k],P=I[(k+I.length-1)%I.length],N=I[(k+1)%I.length
   <div class="blk2">${L('Quem faz')}${i.eq?`<ul class="qf">${i.eq.map(([r,w])=>`<li><span>${r}</span><b>${w}</b></li>`).join('')}</ul>`:'<p class="qf0">Equipe a definir</p>'}</div>
   <div class="tf"><div>${L('Temos')}<ul class="ls">${i.tem.map(x=>`<li>${x}</li>`).join('')}</ul></div><div>${L('Falta')}<ul class="ls f">${i.falta.map(x=>`<li>${x}</li>`).join('')}</ul></div></div>
   ${i.src?`<div class="blk2" style="margin-top:14px">${L('Fontes a liberar · roteiro v1 do Bebeto')}<ul class="bv">${i.src.map(x=>`<li>${x}</li>`).join('')}</ul></div>`:''}
-  <p class="small" style="margin-top:14px">Todas as telas, estrelas e torres de delay, sempre com trilha. <a href="#telas">Kit</a></p>
+  <p class="small" style="margin-top:14px">Todas as telas, estrelas e torres de delay, sempre com trilha. Sem fundo branco no LED. <a href="#telas">Kit</a></p>
  </div></div>`;};
 const renderSolo=k=>{const P=I[(k+I.length-1)%I.length],N=I[(k+1)%I.length];solo.innerHTML=`<div class="bar"><a href="#interludios">← Todos os interlúdios</a><span><a href="#i${pad(P.n)}">← ${pad(P.n)}</a> &nbsp; <a href="#i${pad(N.n)}">${pad(N.n)} →</a></span></div><div class="frame">${frameHTML(k)}</div>`;if(typeof paintEnt=='function')paintEnt();};
 const route=()=>{const m=location.hash.match(/^#i(\d\d)$/);
