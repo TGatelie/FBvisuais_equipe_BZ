@@ -1,0 +1,338 @@
+{
+ "name": "Festival do Brasil",
+ "version": 3,
+ "meta": {
+  "source": "Manual de idv.ai (28 pranchas, 13/11/2026) · Perfil whatsapp.ai · LOGOS/*.ai · IDV Festival do Brasil (festival do brasil.ai, 04/12/2026)"
+ },
+ "color": {
+  "themes": [
+   {
+    "id": "manual",
+    "name": "Manual"
+   }
+  ],
+  "tokens": [
+   {
+    "name": "verde",
+    "value": "#00ff18",
+    "usage": "Verde neon. Sombra/extrusão do logo amarelo no key visual azul; fundo da capa TÉCNICA. Texto e logo em `preto` por cima. RGB 0, 255, 24 · HSB 126, 100%, 100% · CMYK 62, 0, 100, 0."
+   },
+   {
+    "name": "azul",
+    "value": "#0024ff",
+    "usage": "Azul principal. Fundo dos key visuals azuis e da prancha de tipografia; capa ROTEIRO. Texto e logo em `branco` por cima. RGB 0, 36, 255 · HSB 232, 100%, 100% · CMYK 87, 75, 0, 0."
+   },
+   {
+    "name": "amarelo",
+    "value": "#ffed00",
+    "usage": "Amarelo da bandeira. Fundo do key visual amarelo, cartazes e camisetas; letra do logo no key visual azul-amarelo; capa ARTES VISUAIS. Texto em `preto`, nunca `branco` puro sem sombra. RGB 255, 237, 0 · HSB 56, 100%, 100% · CMYK 3, 1, 97, 0."
+   },
+   {
+    "name": "vermelho",
+    "value": "#ff0000",
+    "usage": "Cor do logo vertical sobre branco; sombra do logo branco no key visual azul; capa DIREÇÃO. `branco` por cima só em texto ≥24px (4,0:1). RGB 255, 0, 0 · HSB 0, 100%, 100% · CMYK 0, 99, 100, 0."
+   },
+   {
+    "name": "ciano",
+    "value": "#00fff6",
+    "usage": "Acento: losango-bandeira ao lado do logo nos key visuals, data no key visual azul-amarelo; capa CASTING / LINEUP. `preto` por cima. RGB 0, 255, 246 · HSB 178, 100%, 100% · CMYK 52, 0, 17, 0."
+   },
+   {
+    "name": "roxo",
+    "value": "#5600af",
+    "usage": "Fundo do key visual roxo, da prancha de elementos e da capa STAGE DESIGN; data no key visual amarelo. `branco` por cima (10,4:1). RGB 86, 0, 175 · HSB 269, 100%, 69% · CMYK 81, 95, 0, 0."
+   },
+   {
+    "name": "laranja",
+    "value": "#fdb913",
+    "usage": "Amarelo-ouro do padrão de bandeiras; fundo da capa LUL4FEST e acento das capas CASTING e STAGE DESIGN. `preto` por cima. RGB 253, 185, 19 · HSB 43, 92%, 99% · CMYK 0, 30, 99, 0."
+   },
+   {
+    "name": "verde-bandeira",
+    "value": "#00a912",
+    "usage": "Verde do padrão de bandeiras; fundo do logo vertical branco (manual) e da capa IMPLANTAÇÃO. `branco` por cima só em ≥24px (3,1:1); `preto` 6,7:1. RGB 0, 169, 18 · HSB 126, 100%, 66% · CMYK 82, 4, 100, 0."
+   },
+   {
+    "name": "marinho",
+    "value": "#172f54",
+    "usage": "Escuro da marca: módulos do padrão de bandeiras, fundo da capa COORDENAÇÃO DE COMUNICAÇÃO. `branco` por cima (13,4:1). RGB 23, 47, 84 · HSB 216, 73%, 33% · CMYK 99, 85, 40, 34."
+   },
+   {
+    "name": "azul-claro",
+    "value": "#1163f6",
+    "usage": "Azul secundário do padrão de bandeiras; sombra do logo no key visual amarelo; fundo da capa ARTE / IDV. `branco` por cima (5,1:1). RGB 17, 99, 246 · HSB 219, 93%, 96% · CMYK 81, 63, 0, 0."
+   },
+   {
+    "name": "branco",
+    "value": "#ffffff",
+    "usage": "Fundo das aplicações principais do logo; letra do logo nos key visuals azul, amarelo e roxo; tinta das capas de fundo escuro."
+   },
+   {
+    "name": "preto",
+    "value": "#000000",
+    "usage": "Texto das pranchas do manual e tinta das capas de fundo claro (verde, amarelo, ciano, laranja)."
+   },
+   {
+    "name": "azul-logo",
+    "value": "#0033ff",
+    "usage": "Azul exato do arquivo LOGO FINAL.ai e da prancha Aplicação principal (difere do `azul` #0024FF da prancha Cores). Use só no logo horizontal sobre branco; em todo o resto, `azul`."
+   },
+   {
+    "name": "tinta-sobre-verde",
+    "value": "{preto}",
+    "usage": "Logo e texto sobre `verde`: `preto` (15.3:1), como na capa TÉCNICA."
+   },
+   {
+    "name": "tinta-sobre-azul",
+    "value": "{branco}",
+    "usage": "Logo e texto sobre `azul`: `branco` (7.8:1), como na capa ROTEIRO."
+   },
+   {
+    "name": "tinta-sobre-amarelo",
+    "value": "{preto}",
+    "usage": "Logo e texto sobre `amarelo`: `preto` (17.4:1), como na capa ARTES VISUAIS."
+   },
+   {
+    "name": "tinta-sobre-vermelho",
+    "value": "{branco}",
+    "usage": "Logo e texto sobre `vermelho`: `branco` (4.0:1), como na capa DIREÇÃO. Abaixo de 4,5:1: só títulos ≥24px."
+   },
+   {
+    "name": "tinta-sobre-ciano",
+    "value": "{preto}",
+    "usage": "Logo e texto sobre `ciano`: `preto` (16.6:1), como na capa CASTING / LINEUP."
+   },
+   {
+    "name": "tinta-sobre-roxo",
+    "value": "{branco}",
+    "usage": "Logo e texto sobre `roxo`: `branco` (10.4:1), como na capa STAGE DESIGN / CENOGRAFIA."
+   },
+   {
+    "name": "tinta-sobre-laranja",
+    "value": "{preto}",
+    "usage": "Logo e texto sobre `laranja`: `preto` (12.1:1), como na capa LUL4FEST."
+   },
+   {
+    "name": "tinta-sobre-verde-bandeira",
+    "value": "{branco}",
+    "usage": "Logo e texto sobre `verde-bandeira`: `branco` (3.1:1), como na capa IMPLANTAÇÃO. Abaixo de 4,5:1: só títulos ≥24px."
+   },
+   {
+    "name": "tinta-sobre-marinho",
+    "value": "{branco}",
+    "usage": "Logo e texto sobre `marinho`: `branco` (13.4:1), como na capa COORDENAÇÃO DE COMUNICAÇÃO."
+   },
+   {
+    "name": "tinta-sobre-azul-claro",
+    "value": "{branco}",
+    "usage": "Logo e texto sobre `azul-claro`: `branco` (5.1:1), como na capa ARTE / IDV."
+   },
+   {
+    "name": "acento-sobre-verde",
+    "value": "{branco}",
+    "usage": "Cor do losango-bandeira ao lado do logo sobre `verde` (capa TÉCNICA). Elemento gráfico, não texto."
+   },
+   {
+    "name": "acento-sobre-azul",
+    "value": "{verde}",
+    "usage": "Cor do losango-bandeira ao lado do logo sobre `azul` (capa ROTEIRO). Elemento gráfico, não texto."
+   },
+   {
+    "name": "acento-sobre-amarelo",
+    "value": "{vermelho}",
+    "usage": "Cor do losango-bandeira ao lado do logo sobre `amarelo` (capa ARTES VISUAIS). Elemento gráfico, não texto."
+   },
+   {
+    "name": "acento-sobre-vermelho",
+    "value": "{azul}",
+    "usage": "Cor do losango-bandeira ao lado do logo sobre `vermelho` (capa DIREÇÃO). Elemento gráfico, não texto."
+   },
+   {
+    "name": "acento-sobre-ciano",
+    "value": "{laranja}",
+    "usage": "Cor do losango-bandeira ao lado do logo sobre `ciano` (capa CASTING / LINEUP). Elemento gráfico, não texto."
+   },
+   {
+    "name": "acento-sobre-roxo",
+    "value": "{laranja}",
+    "usage": "Cor do losango-bandeira ao lado do logo sobre `roxo` (capa STAGE DESIGN / CENOGRAFIA). Elemento gráfico, não texto."
+   },
+   {
+    "name": "acento-sobre-laranja",
+    "value": "{verde}",
+    "usage": "Cor do losango-bandeira ao lado do logo sobre `laranja` (capa LUL4FEST). Elemento gráfico, não texto."
+   },
+   {
+    "name": "acento-sobre-verde-bandeira",
+    "value": "{roxo}",
+    "usage": "Cor do losango-bandeira ao lado do logo sobre `verde-bandeira` (capa IMPLANTAÇÃO). Elemento gráfico, não texto."
+   },
+   {
+    "name": "acento-sobre-marinho",
+    "value": "{amarelo}",
+    "usage": "Cor do losango-bandeira ao lado do logo sobre `marinho` (capa COORDENAÇÃO DE COMUNICAÇÃO). Elemento gráfico, não texto."
+   },
+   {
+    "name": "acento-sobre-azul-claro",
+    "value": "{ciano}",
+    "usage": "Cor do losango-bandeira ao lado do logo sobre `azul-claro` (capa ARTE / IDV). Elemento gráfico, não texto."
+   }
+  ]
+ },
+ "type": {
+  "fonts": [
+   {
+    "family": "TBJ Burn",
+    "file": "fonts/TBJBurn-ExtraBold.otf",
+    "weight": "800"
+   },
+   {
+    "family": "TBJ Burn",
+    "file": "fonts/TBJBurn-Light.otf",
+    "weight": "300"
+   },
+   {
+    "family": "Chunk",
+    "file": "fonts/Chunk-Regular.otf",
+    "weight": "400"
+   },
+   {
+    "family": "Enligas",
+    "file": "fonts/Enligas.otf",
+    "weight": "400"
+   },
+   {
+    "family": "Relaxe",
+    "file": "fonts/Relaxe-Regular.otf",
+    "weight": "400"
+   },
+   {
+    "family": "Baserio",
+    "file": "fonts/Baserio.ttf",
+    "weight": "400"
+   }
+  ],
+  "families": {
+   "burn": "\"TBJ Burn\", Impact, \"Arial Narrow\", sans-serif",
+   "chunk": "Chunk, \"Arial Black\", sans-serif",
+   "enligas": "Enligas, Georgia, serif",
+   "relaxe": "Relaxe, Chunk, sans-serif",
+   "baserio": "Baserio, \"Arial Black\", sans-serif",
+   "barlow": "Barlow, \"Arial Narrow\", sans-serif"
+  },
+  "groups": [
+   {
+    "name": "Principais",
+    "family": "burn",
+    "styles": [
+     {
+      "name": "burn-display",
+      "fontSize": "139.6px",
+      "lineHeight": 0.913,
+      "fontWeight": 800,
+      "sample": "LOREM IPSUM DOLOR SIT",
+      "usage": "TBJ Burn ExtraBold, sempre caixa alta. Medidas da prancha Tipografias principais (1920px): corpo 139,6, entrelinha 127,45 (0,913). Chamadas, títulos, nome de atração."
+     },
+     {
+      "name": "burn-numerais",
+      "fontSize": "91.6px",
+      "lineHeight": 1,
+      "fontWeight": 800,
+      "sample": "1234567890",
+      "usage": "Numerais do Burn como no espécime (91,6px)."
+     },
+     {
+      "name": "chunk-display",
+      "family": "chunk",
+      "fontSize": "103.6px",
+      "lineHeight": 1.096,
+      "fontWeight": 400,
+      "sample": "IPSUM DOLOR SIT AMET",
+      "usage": "Chunk Regular, caixa alta. Espécime: corpo 103,6, entrelinha 113,55 (1,096). Também a data dos key visuals (05 / JAN / 2027, espaçada)."
+     },
+     {
+      "name": "chunk-numerais",
+      "family": "chunk",
+      "fontSize": "90.1px",
+      "lineHeight": 1,
+      "fontWeight": 400,
+      "sample": "1234567890",
+      "usage": "Numerais do Chunk como no espécime (90,1px)."
+     },
+     {
+      "name": "rotulo",
+      "fontSize": "32.2px",
+      "lineHeight": 1.2,
+      "fontWeight": 800,
+      "letterSpacing": "0.55em",
+      "sample": "TIPOGRAFIAS PRINCIPAIS",
+      "usage": "Títulos de prancha do manual: Burn ExtraBold 32,2px, letras separadas por espaço (≈0,55em), preto sobre a faixa branca."
+     },
+     {
+      "name": "rotulo-aplicacao",
+      "fontSize": "35px",
+      "lineHeight": 1.2,
+      "fontWeight": 300,
+      "letterSpacing": "0.55em",
+      "sample": "APLICAÇÃO PRINCIPAL",
+      "usage": "Legenda das pranchas de logo: primeira palavra em Burn Light 35px, segunda em Burn ExtraBold, ambas espaçadas."
+     }
+    ]
+   },
+   {
+    "name": "Secundárias",
+    "family": "enligas",
+    "styles": [
+     {
+      "name": "enligas-display",
+      "fontSize": "139.6px",
+      "lineHeight": 0.756,
+      "fontWeight": 400,
+      "sample": "ipsum dolor sit amet",
+      "usage": "Enligas Regular em caixa baixa, entrelinha bem fechada (105,55 em 139,6 = 0,756). Frases poéticas (camisetas) e o “do” do logo."
+     },
+     {
+      "name": "enligas-numerais",
+      "fontSize": "88.4px",
+      "lineHeight": 1,
+      "fontWeight": 400,
+      "sample": "1234567890",
+      "usage": "Numerais do Enligas (88,4px)."
+     },
+     {
+      "name": "relaxe-display",
+      "family": "relaxe",
+      "fontSize": "103.6px",
+      "lineHeight": 1.096,
+      "fontWeight": 400,
+      "sample": "SIT AMET",
+      "usage": "Relaxe Regular, caixa alta, letras irregulares de cartaz. Espécime: 103,6 / 113,55. Ligaduras e alternativas ficam na área privada da fonte (o C com laço de “CORAÇÃO”). O arquivo entregue não desenha acentos: Á, Ã e Ç saem sem diacrítico; nos cartazes os acentos foram aplicados à parte."
+     }
+    ]
+   },
+   {
+    "name": "Apoio",
+    "family": "barlow",
+    "styles": [
+     {
+      "name": "capa-area",
+      "fontSize": "70px",
+      "lineHeight": 1,
+      "fontWeight": 400,
+      "sample": "ARTES VISUAIS",
+      "usage": "Barlow Regular 70px (artboard 800px) no nome da área, em arco, nas capas de WhatsApp. Fonte do Google, sem arquivo no pacote."
+     },
+     {
+      "name": "baserio-s",
+      "family": "baserio",
+      "fontSize": "176px",
+      "lineHeight": 1,
+      "fontWeight": 400,
+      "sample": "S",
+      "usage": "Baserio: só o “S” com laço do logo (FE·S·TIV4L). Não use para texto."
+     }
+    ]
+   }
+  ]
+ }
+}

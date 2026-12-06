@@ -1,0 +1,14 @@
+cor	HEX	RGB	CMYK	texto por cima
+verde	#00FF18	0, 255, 24	62, 0, 100, 0	preto
+azul	#0024FF	0, 36, 255	87, 75, 0, 0	branco
+amarelo	#FFED00	255, 237, 0	3, 1, 97, 0	preto
+vermelho	#FF0000	255, 0, 0	0, 99, 100, 0	branco
+ciano	#00FFF6	0, 255, 246	52, 0, 17, 0	preto
+roxo	#5600AF	86, 0, 175	81, 95, 0, 0	branco
+laranja	#FDB913	253, 185, 19	0, 30, 99, 0	preto
+verde-bandeira	#00A912	0, 169, 18	82, 4, 100, 0	branco
+marinho	#172F54	23, 47, 84	99, 85, 40, 34	branco
+azul-claro	#1163F6	17, 99, 246	81, 63, 0, 0	branco
+branco	#FFFFFF	255, 255, 255	0, 0, 0, 0	preto
+preto	#000000	0, 0, 0	0, 0, 0, 100	branco
+azul-logo	#0033FF	0, 51, 255		

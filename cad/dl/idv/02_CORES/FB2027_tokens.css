@@ -1,0 +1,61 @@
+/* Festival do Brasil — generated from tokens.json */
+@font-face { font-family: 'TBJ Burn'; src: url('fonts/TBJBurn-ExtraBold.otf') format('opentype'); font-weight: 800; font-display: swap; }
+@font-face { font-family: 'TBJ Burn'; src: url('fonts/TBJBurn-Light.otf') format('opentype'); font-weight: 300; font-display: swap; }
+@font-face { font-family: 'Chunk'; src: url('fonts/Chunk-Regular.otf') format('opentype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Enligas'; src: url('fonts/Enligas.otf') format('opentype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Relaxe'; src: url('fonts/Relaxe-Regular.otf') format('opentype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Baserio'; src: url('fonts/Baserio.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+:root, [data-theme="manual"] {
+  --verde: #00ff18;
+  --azul: #0024ff;
+  --amarelo: #ffed00;
+  --vermelho: #ff0000;
+  --ciano: #00fff6;
+  --roxo: #5600af;
+  --laranja: #fdb913;
+  --verde-bandeira: #00a912;
+  --marinho: #172f54;
+  --azul-claro: #1163f6;
+  --branco: #ffffff;
+  --preto: #000000;
+  --azul-logo: #0033ff;
+  --tinta-sobre-verde: var(--preto);
+  --tinta-sobre-azul: var(--branco);
+  --tinta-sobre-amarelo: var(--preto);
+  --tinta-sobre-vermelho: var(--branco);
+  --tinta-sobre-ciano: var(--preto);
+  --tinta-sobre-roxo: var(--branco);
+  --tinta-sobre-laranja: var(--preto);
+  --tinta-sobre-verde-bandeira: var(--branco);
+  --tinta-sobre-marinho: var(--branco);
+  --tinta-sobre-azul-claro: var(--branco);
+  --acento-sobre-verde: var(--branco);
+  --acento-sobre-azul: var(--verde);
+  --acento-sobre-amarelo: var(--vermelho);
+  --acento-sobre-vermelho: var(--azul);
+  --acento-sobre-ciano: var(--laranja);
+  --acento-sobre-roxo: var(--laranja);
+  --acento-sobre-laranja: var(--verde);
+  --acento-sobre-verde-bandeira: var(--roxo);
+  --acento-sobre-marinho: var(--amarelo);
+  --acento-sobre-azul-claro: var(--ciano);
+}
+:root {
+  --font-burn: "TBJ Burn", Impact, "Arial Narrow", sans-serif;
+  --font-chunk: Chunk, "Arial Black", sans-serif;
+  --font-enligas: Enligas, Georgia, serif;
+  --font-relaxe: Relaxe, Chunk, sans-serif;
+  --font-baserio: Baserio, "Arial Black", sans-serif;
+  --font-barlow: Barlow, "Arial Narrow", sans-serif;
+}
+.burn-display { font-family: var(--font-burn); font-size: 139.6px; line-height: 0.913; font-weight: 800; }
+.burn-numerais { font-family: var(--font-burn); font-size: 91.6px; line-height: 1; font-weight: 800; }
+.chunk-display { font-family: var(--font-chunk); font-size: 103.6px; line-height: 1.096; font-weight: 400; }
+.chunk-numerais { font-family: var(--font-chunk); font-size: 90.1px; line-height: 1; font-weight: 400; }
+.rotulo { font-family: var(--font-burn); font-size: 32.2px; line-height: 1.2; font-weight: 800; letter-spacing: 0.55em; }
+.rotulo-aplicacao { font-family: var(--font-burn); font-size: 35px; line-height: 1.2; font-weight: 300; letter-spacing: 0.55em; }
+.enligas-display { font-family: var(--font-enligas); font-size: 139.6px; line-height: 0.756; font-weight: 400; }
+.enligas-numerais { font-family: var(--font-enligas); font-size: 88.4px; line-height: 1; font-weight: 400; }
+.relaxe-display { font-family: var(--font-relaxe); font-size: 103.6px; line-height: 1.096; font-weight: 400; }
+.capa-area { font-family: var(--font-barlow); font-size: 70px; line-height: 1; font-weight: 400; }
+.baserio-s { font-family: var(--font-baserio); font-size: 176px; line-height: 1; font-weight: 400; }
