@@ -319,7 +319,7 @@ main img:not(.logo),.wrap img:not(.logo){cursor:zoom-in}button img{cursor:pointe
   <p class="lead">Caderno de criação visual Festival do Brasil</p>
  </div>
 </header>
-<nav aria-label="Seções"><a href="#palco">Palco</a><a href="#escopo">Escopo</a><a href="#interludios">Roteiro</a><a href="#artistas">Artistas e fotógrafos</a><a href="#obras">Obras a liberar</a><a href="#pesquisa">Pesquisa de imagens</a><a href="#campanha">Material da campanha</a><a href="#personagens">Brasil profundo</a><a href="#equipe">Equipe</a><a href="#telas">Telas e kit</a><a href="#idv">Identidade visual</a><a href="#estudos">Estudos soltos</a><a href="#decidir">Falta decidir</a></nav>
+<nav aria-label="Seções"><a href="#palco">Palco</a><a href="#escopo">Escopo</a><a href="#interludios">Roteiro</a><a href="#artistas">Artistas e obras a liberar</a><a href="#pesquisa">Pesquisa de imagens</a><a href="#campanha">Material da campanha</a><a href="#personagens">Brasil profundo</a><a href="#equipe">Equipe</a><a href="#telas">Telas e kit</a><a href="#idv">Identidade visual</a><a href="#estudos">Estudos soltos</a><a href="#decidir">Falta decidir</a></nav>
 <main id="solo" class="band" hidden></main>
 <div class="band" style="padding-block:20px">
  <div class="wrap facts">
@@ -373,17 +373,8 @@ main img:not(.logo),.wrap img:not(.logo){cursor:zoom-in}button img{cursor:pointe
 
 <section class="band" id="artistas">
  <div class="wrap">
-  <h2><span class="ic i-los"></span>Artistas e fotógrafos convidados</h2>
-  <div class="feat" id="feat" aria-live="polite" tabindex="-1"></div>
-  <h3>Convidados</h3>
-  <div class="arts" id="arts"></div>
- </div>
-</section>
-
-<section class="band alt" id="obras">
- <div class="wrap">
-  <h2><span class="ic i-cat"></span>Obras que precisamos liberar</h2>
-  <h3>Bebeto</h3>
+  <h2><span class="ic i-los"></span>Artistas, fotógrafos e obras a liberar</h2>
+  <h3 style="margin-top:8px">Obras que precisamos liberar · Bebeto</h3>
   <div class="obr">
    <div><b>Luiz Bhering</b><span>Fotos caras do Brasil + Indígenas</span></div>
    <div><b>Giros Filmes</b><span>Danças Brasileiras + 7 X Bossa nova</span></div>
@@ -395,9 +386,10 @@ main img:not(.logo),.wrap img:not(.logo){cursor:zoom-in}button img{cursor:pointe
    <div><b>Jom Tob Azulay</b><span>Elis e Tom, só tinha que ser com você</span></div>
    <div><b>Fotos Direta Já</b><span>com Ulissez Guimarães, Tancredo, Sobral Pinto, Brizola, Lula, Mário Covas e Chico Buarque</span></div>
   </div>
-  <h3>Sugestão TG</h3>
-  <p class="small">Os demais artistas e fotógrafos da seção <a href="#artistas">Artistas e fotógrafos</a>, com a situação de cada um.</p>
-  <div class="obr" id="obtg"></div>
+  <h3>Sugestão TG · artistas e fotógrafos convidados</h3>
+  <p class="small" style="margin-bottom:12px">Cada um com a situação da liberação. Clique para ver as obras.</p>
+  <div class="feat" id="feat" aria-live="polite" tabindex="-1"></div>
+  <div class="arts" id="arts"></div>
  </div>
 </section>
 
@@ -690,7 +682,6 @@ const A=[
  {n:"Yan Carpenter",l:"Rio de Janeiro",d:"Cotidiano · fotos do portfólio no Artsper. A pasta do G20 ainda não foi compartilhada",s:"Pasta pendente",k:"c",u:"https://www.artsper.com/us/contemporary-artists/brazil/133623/yan-carpenter",g:Array.from({length:12},(_,k)=>"yc"+pad(k+1))},
  {n:"Araquém Alcântara",l:"",d:"Citado no roteiro do Krenak",s:"Sem material",k:"r"}
 ];
-$('obtg').innerHTML=A.filter(a=>!/Bh?ering/.test(a.n)).map(a=>`<div><b>${a.n}</b><span>${[a.l,a.d].filter(Boolean).join(' · ')||'Obra a definir'}</span><span class="tag ${a.k||''}">${a.s}</span></div>`).join('');
 const links=a=>`${(a.dr||[]).map(d=>`<a href="${d[1]}" target="_blank" rel="noopener">${d[0]} ↗</a>`).join('')}${a.u?`<a href="${a.u}" target="_blank" rel="noopener">Ver trabalho ↗</a>`:''}`;
 $('arts').innerHTML=A.map((a,k)=>`<div class="art" data-k="${k}"><button type="button" class="pic" data-k="${k}" aria-label="Abrir ${a.n}">${a.g?`<img src="img/${a.g[0]}.jpg" alt="Obra de ${a.n}" loading="lazy">`:`<div class="ph2">${ic(k,38)}Obra a inserir</div>`}</button><div class="tx"><button type="button" class="nmb" data-k="${k}">${a.n}</button><span>${[a.l,a.d].filter(Boolean).join(' · ')}</span><span class="tag ${a.k||''}">${a.s}</span><div class="lk">${links(a)}</div></div></div>`).join('');
 const showArt=(k,go)=>{const a=A[k],n=a.g?a.g.length:0;
