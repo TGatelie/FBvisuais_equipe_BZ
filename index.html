@@ -307,7 +307,7 @@ main img:not(.logo),.wrap img:not(.logo){cursor:zoom-in}button img{cursor:pointe
   <p class="lead">Caderno de criação visual Festival do Brasil</p>
  </div>
 </header>
-<nav aria-label="Seções"><a href="#escopo">Escopo</a><a href="#roteiro">Roteiro do dia</a><a href="#interludios">Interlúdios</a><a href="#artistas">Artistas e fotógrafos</a><a href="#pesquisa">Pesquisa de imagens</a><a href="#campanha">Material da campanha</a><a href="#personagens">Brasil profundo</a><a href="#equipe">Equipe</a><a href="#telas">Telas e kit</a><a href="#idv">Identidade visual</a><a href="#estudos">Estudos soltos</a><a href="#decidir">Falta decidir</a></nav>
+<nav aria-label="Seções"><a href="#escopo">Escopo</a><a href="#interludios">Roteiro</a><a href="#artistas">Artistas e fotógrafos</a><a href="#pesquisa">Pesquisa de imagens</a><a href="#campanha">Material da campanha</a><a href="#personagens">Brasil profundo</a><a href="#equipe">Equipe</a><a href="#telas">Telas e kit</a><a href="#idv">Identidade visual</a><a href="#estudos">Estudos soltos</a><a href="#decidir">Falta decidir</a></nav>
 <main id="solo" class="band" hidden></main>
 <div class="band" style="padding-block:20px">
  <div class="wrap facts">
@@ -332,17 +332,12 @@ main img:not(.logo),.wrap img:not(.logo){cursor:zoom-in}button img{cursor:pointe
  </div>
 </section>
 
-<section class="band" id="roteiro">
- <div class="wrap">
-  <h2><span class="ic i-los"></span>Roteiro do dia</h2>
-  <p class="rule">Roteiro Plano A de 06/12. O festival vai das 14h à 0h30 e abre com a Virada da Vitória (5 min). Depois, cada passagem tem 5 min: 2 min de vídeo de patrocínio nos telões e 3 min de interlúdio (duração provisória). Convidados podem aparecer no palco, ao vivo por vídeo ou em chamada gravada.</p>
-  <ol class="tl" id="tl"></ol>
- </div>
-</section>
 
 <section class="band alt" id="interludios" tabindex="-1" style="padding-top:28px">
  <div class="wrap">
-  <h2><span class="ic i-cat"></span>Interlúdios e atrações</h2>
+  <h2><span class="ic i-cat"></span>Roteiro dia 05 de janeiro · Festival do Brasil · Interlúdios e atrações</h2>
+  <p class="rule" style="margin-bottom:6px">Começa às 14h00 com a Virada da Vitória e termina às 0h30, com a dispersão do público.</p>
+  <p class="small" style="margin:0 0 14px">Roteiro Plano A de 06/12. Antes, às 10h, a posse no Congresso. Cada passagem tem 5 min: 2 min de vídeo de patrocínio nos telões e 3 min de interlúdio (duração provisória). Das 18h25 às 19h00, discurso do presidente Lula no Palco 1, seguido do Manifesto. Horários de início e fim previstos em cada thumb.</p>
   <div class="strip" id="strip"></div>
   <div class="frame" id="ficha" aria-live="polite"></div>
   <div class="nav2"><button type="button" id="prev" aria-label="Anterior">‹</button><button type="button" id="next" aria-label="Próximo">›</button></div>
@@ -598,7 +593,7 @@ const skySVG=(i,k)=>{const a=i.alt,c=SKY(a),w=a>30?.5:a>15?.55:a>0?.45:a>-6?.12:
  <rect y="226" width="800" height="34" fill="${day?'#2b3326':'#030406'}"/></svg>`};
 const th=i=>i.img||(i.res&&i.res[0]);
 const st=$('strip'),fi=$('ficha');
-st.innerHTML=I.map((i,k)=>`<button type="button" data-k="${k}" aria-pressed="false" aria-label="${nn(i)} ${i.t}" class="${i.alt==null?'nd':''}${i.sh?' shw':''}" style="--c:${C[i.o-1]||'#10233f'}">${th(i)?`<img src="img/${th(i)}.jpg" alt="">`:''}${i.sh?`<b class="snm">${i.sn}</b>`:`<b>${nn(i)}</b>`}<i>${i.h}</i></button>`).join('');
+st.innerHTML=I.map((i,k)=>`<button type="button" data-k="${k}" aria-pressed="false" aria-label="${nn(i)} ${i.t}" class="${i.alt==null?'nd':''}${i.sh?' shw':''}" style="--c:${C[i.o-1]||'#10233f'}">${th(i)?`<img src="img/${th(i)}.jpg" alt="">`:''}${i.sh?`<b class="snm">${i.sn}</b>`:`<b>${nn(i)}</b>`}<i>${i.sh?i.h+'–'+i.fim:i.hp?i.hp.split(' · ')[0]:i.h}</i></button>`).join('');
 let cur=0;
 const show=k=>{cur=(k+I.length)%I.length;const i=I[cur];
  st.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j==cur));
@@ -630,10 +625,10 @@ const T=[
  ["22h25","s","Palco 2","BaianaSystem e Nação Zumbi convidam Anitta e Margareth Menezes","Part. Manu Chao e Tom Morello · conteúdo visual próprio · 90 min"],
  ["23h55","i",9]
 ];
-$('tl').innerHTML=T.map(t=>{if(t[1]=='i'){const x=I.findIndex(y=>y.n==t[2]),i=I[x];return `<li class="it"><time>${t[0]}</time><div class="ev"><button type="button" data-n="${x}"><span>${nn(i)}</span>${i.t}</button><small>${i.lb?'Manifesto audiovisual':i.np?'Abertura do festival':'Patrocínio 2 min + interlúdio'} · ${i.hp?i.hp.split(' · ')[0]:''} · ${i.dur||'3 min'} · <a href="#i${pad(i.n)}">página</a></small></div></li>`}
+if($('tl'))$('tl').innerHTML=T.map(t=>{if(t[1]=='i'){const x=I.findIndex(y=>y.n==t[2]),i=I[x];return `<li class="it"><time>${t[0]}</time><div class="ev"><button type="button" data-n="${x}"><span>${nn(i)}</span>${i.t}</button><small>${i.lb?'Manifesto audiovisual':i.np?'Abertura do festival':'Patrocínio 2 min + interlúdio'} · ${i.hp?i.hp.split(' · ')[0]:''} · ${i.dur||'3 min'} · <a href="#i${pad(i.n)}">página</a></small></div></li>`}
  const sj=t[1]=='s'?I.find(y=>y.sh&&y.h==t[0]):null;return `<li class="${t[1]=='ex'||t[1]=='x'?'ex':''}"><time>${t[0]}</time><div class="ev">${t[2]?`<span class="pl">${t[2]}</span>`:''}<b>${t[3]}</b><small>${t[4]}${sj?` · <a href="#i${pad(sj.n)}">página</a>`:''}</small></div></li>`}).join('')+'<li class="ex"><time>0h30</time><div class="ev"><b>Fim do festival</b></div></li>';
-{const u=I.filter(i=>i.alt==null);if(u.length)$('tl').insertAdjacentHTML('afterend',`<p class="small" style="margin-top:14px"><b style="color:var(--am)">Sem lugar no roteiro de 06/12:</b> ${u.map(i=>`<a href="#i${pad(i.n)}">${i.t}</a>`).join(' · ')}</p>`)}
-$('tl').addEventListener('click',e=>{const b=e.target.closest('button[data-n]');if(b){show(+b.dataset.n);$('interludios').scrollIntoView({behavior:'smooth'})}});
+{const u=I.filter(i=>i.alt==null);if(u.length&&$('tl'))$('tl').insertAdjacentHTML('afterend',`<p class="small" style="margin-top:14px"><b style="color:var(--am)">Sem lugar no roteiro de 06/12:</b> ${u.map(i=>`<a href="#i${pad(i.n)}">${i.t}</a>`).join(' · ')}</p>`)}
+if($('tl'))$('tl').addEventListener('click',e=>{const b=e.target.closest('button[data-n]');if(b){show(+b.dataset.n);$('interludios').scrollIntoView({behavior:'smooth'})}});
 
 const A=[
  {n:"Luiz Bering",au:"luiz_bering",l:"",d:"Pasta APOIO › PESQUISA IMAGENS. Também aparece no estudo “Fotos de Luiz Bering no palco”",s:"Liberado",k:"g",s2:"<span class=\"lib\">Liberado</span> pelo Bebeto",lb:"Fotógrafo <span class=\"lib\">liberado</span>",g:Array.from({length:18},(_,k)=>"lb"+pad(k+1))},
