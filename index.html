@@ -283,6 +283,22 @@ main img:not(.logo),.wrap img:not(.logo){cursor:zoom-in}button img{cursor:pointe
 .cd-dl{display:inline-flex;gap:6px;align-items:center;font-size:12px;font-weight:500;color:var(--ink);border:1px solid var(--line);padding:4px 10px;text-decoration:none;white-space:nowrap}.cd-dl:hover{border-color:var(--am);color:var(--am)}.cd-dl span{color:var(--soft);font-weight:400}.cd-dl.ext{border-style:dashed}
 .cd-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}.cd-res{font-size:13px;font-weight:600;margin-right:6px}.cd-dls{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
 .cd-obs{font-size:13px;color:var(--soft);margin:6px 0;line-height:1.5}.cd-obs b{color:var(--ink);font-weight:600}
+/* palco */
+.pl-fig{position:relative;margin:14px 0 0}.pl-fig img{display:block;width:100%;border:1px solid var(--line)}
+.pl-fig .st{position:absolute;top:2.5%;left:50%;transform:translateX(-50%);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:rgba(16,35,63,.8);padding:2px 10px;border-radius:999px;white-space:nowrap}
+.pl-br{position:relative;height:58px;margin-top:6px}
+.pl-br>div{position:absolute;top:0;height:100%;border-top:3px solid var(--am);text-align:center;padding-top:6px;line-height:1.2}
+.pl-br>div::before,.pl-br>div::after{content:"";position:absolute;top:-3px;width:3px;height:12px;background:var(--am)}.pl-br>div::before{left:0}.pl-br>div::after{right:0}
+.pl-br b{display:block;font:400 22px Chunk,"Arial Black",sans-serif;color:var(--am);letter-spacing:.02em}.pl-br span{font-size:12px;color:var(--soft)}
+.pl-br .c{border-color:var(--ci)}.pl-br .c::before,.pl-br .c::after{background:var(--ci)}.pl-br .c b{color:var(--ci);font-size:16px}
+.pl-g{display:grid;gap:0}.pl-g>div{text-align:center;padding:6px 4px;line-height:1.25;border-left:1px solid var(--line)}.pl-g>div:first-child{border-left:0}
+.pl-g b{display:block;font-size:14px}.pl-g span{display:block;font-size:12px;color:var(--soft)}.pl-g em{display:block;font-style:normal;font-size:13px;font-weight:600;color:var(--am)}
+.pl-top{grid-template-columns:6688fr 1760fr 6688fr;margin-top:14px}.pl-top>div{border:0;border-bottom:3px solid var(--am);font:400 18px Chunk,"Arial Black",sans-serif;color:var(--am);padding:0 0 4px}.pl-top>.c{border-color:var(--ci);color:var(--ci);font-size:13px}
+.pl-five{grid-template-columns:3080fr 3608fr 1760fr 3608fr 3080fr}
+.pl-sub{display:grid;grid-template-columns:4928fr 7680fr;gap:24px;margin-top:18px;align-items:start}.pl-sub h4{margin:0 0 6px;font-size:14px}
+.pl-ex{display:grid;gap:18px;margin-top:14px}.pl-ex>div{background:var(--card);padding:16px;display:grid;grid-template-columns:2.4fr 1fr;grid-auto-rows:min-content;gap:10px 22px}.pl-ex>div>*{grid-column:2}.pl-ex>div>img{grid-column:1;grid-row:1/span 5}.pl-ex .tags{margin:0}
+.pl-ex h4{margin:0;font-size:18px}.pl-ex p{margin:0;font-size:14px}.pl-ex img{display:block;width:100%;border:1px solid var(--line)}.pl-ex .tags{display:flex;flex-wrap:wrap;gap:6px}
+@media(max-width:900px){.pl-sub,.pl-ex>div{grid-template-columns:1fr}.pl-ex>div>*,.pl-ex>div>img{grid-column:1;grid-row:auto}.pl-br b{font-size:13px}.pl-br .c b{font-size:9px}.pl-br span,.pl-five span{display:none}.pl-br{height:30px}.pl-top>div{font-size:13px}.pl-top>.c{font-size:8px}.pl-g b{font-size:12px}.pl-g span,.pl-g em{font-size:10px}}
 .cd-fig{margin:8px 0 0}.cd-fig figcaption{font-size:12px;color:var(--soft);margin-top:4px}
 .cd-pms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 28px;margin-top:20px}.cd-pm h4,.cd-sw h4,.cd-h{font-size:15px;font-weight:600;margin:0 0 8px}.cd-h{margin:26px 0 6px}.cd-pm h4 i{font-style:normal;color:var(--am);margin-right:8px}
 .cd-pmimg{background:repeating-conic-gradient(rgba(255,255,255,.06) 0 25%,transparent 0 50%) 0 0/16px 16px;border:1px solid var(--line)}.cd-pmimg img{display:block;width:100%}
@@ -307,13 +323,56 @@ main img:not(.logo),.wrap img:not(.logo){cursor:zoom-in}button img{cursor:pointe
   <p class="lead">Caderno de criação visual Festival do Brasil</p>
  </div>
 </header>
-<nav aria-label="Seções"><a href="#escopo">Escopo</a><a href="#interludios">Roteiro</a><a href="#artistas">Artistas e fotógrafos</a><a href="#pesquisa">Pesquisa de imagens</a><a href="#campanha">Material da campanha</a><a href="#personagens">Brasil profundo</a><a href="#equipe">Equipe</a><a href="#telas">Telas e kit</a><a href="#idv">Identidade visual</a><a href="#estudos">Estudos soltos</a><a href="#decidir">Falta decidir</a></nav>
+<nav aria-label="Seções"><a href="#palco">Palco</a><a href="#escopo">Escopo</a><a href="#interludios">Roteiro</a><a href="#artistas">Artistas e fotógrafos</a><a href="#pesquisa">Pesquisa de imagens</a><a href="#campanha">Material da campanha</a><a href="#personagens">Brasil profundo</a><a href="#equipe">Equipe</a><a href="#telas">Telas e kit</a><a href="#idv">Identidade visual</a><a href="#estudos">Estudos soltos</a><a href="#decidir">Falta decidir</a></nav>
 <main id="solo" class="band" hidden></main>
 <div class="band" style="padding-block:20px">
  <div class="wrap facts">
   <div><b>8 + M</b><span>interlúdios + manifesto</span></div><div><b>2 + 3 MIN</b><span>patrocínio + interlúdio</span></div><div><b>8</b><span>vídeos de patrocínio</span></div><div><b>14H–0H30</b><span>05 JAN 2027</span></div><div><b>5 + 4</b><span>telas + estrelas</span></div><div><b>30/12</b><span>tudo pronto</span></div>
  </div>
 </div>
+
+<section class="band" id="palco">
+ <div class="wrap">
+  <h2><span class="ic i-xad"></span>O palco: onde entra cada imagem</h2>
+  <p class="rule">Visto da plateia, o Palco 1 fica à esquerda e o Palco 2 à direita, com a tela 03 no centro, entre os dois. Os dois palcos são iguais.</p>
+  <h3>O palco inteiro</h3>
+  <div class="pl-fig"><img src="img/palco_telas_numeradas.jpg" alt="Render frontal do palco com as telas 01 a 05 e as estrelas 06 a 09 numeradas" loading="lazy"><span class="st">Estrelas 06 a 09 · na fachada</span></div>
+  <div class="pl-br">
+   <div style="left:12.19%;width:33.49%"><b>Palco 1</b><span>01 frente · 02 fundo</span></div>
+   <div class="c" style="left:45.68%;width:8.7%"><b>Centro</b><span>03 frente</span></div>
+   <div style="left:54.38%;width:33.48%"><b>Palco 2</b><span>04 fundo · 05 frente</span></div>
+  </div>
+  <p class="small">Render do palco na versão ajustada (02/12), do caderno do Caio. Imagem meramente ilustrativa. As torres de delay (10 a 13) ficam na plateia.</p>
+  <h3>Pixel map oficial, tela por tela</h3>
+  <p class="small">É neste arquivo que se cria: 15.136 × 1.936 px, com as cinco telas lado a lado. Resoluções do pixel map reduzido (88 px por módulo), o mesmo do After e do Premiere. PNG e tabelas de feed em <a href="#telas">Telas e kit</a>.</p>
+  <div class="pl-g pl-top"><div>Palco 1</div><div class="c">Centro</div><div>Palco 2</div></div>
+  <div class="cd-pmimg"><img src="cad/img/pm/telas.webp" alt="Pixel map oficial das telas 01 a 05" loading="lazy"></div>
+  <div class="pl-g pl-five">
+   <div><b>Tela 01</b><span>frente · Palco 1</span><em>3.080 × 1.936</em><span>x 0</span></div>
+   <div><b>Tela 02</b><span>fundo · Palco 1</span><em>3.608 × 1.848</em><span>x 3.080</span></div>
+   <div><b>Tela 03</b><span>frente · centro</span><em>1.760 × 1.936</em><span>x 6.688</span></div>
+   <div><b>Tela 04</b><span>fundo · Palco 2</span><em>3.608 × 1.848</em><span>x 8.448</span></div>
+   <div><b>Tela 05</b><span>frente · Palco 2</span><em>3.080 × 1.936</em><span>x 12.056</span></div>
+  </div>
+  <div class="pl-sub">
+   <div><h4>Estrelas 06 a 09 · 4.928 × 1.232 px</h4><div class="cd-pmimg"><img src="cad/img/pm/estrelas.webp" alt="Pixel map das estrelas 06 a 09" loading="lazy"></div>
+    <div class="pl-g" style="grid-template-columns:repeat(4,1fr)"><div><b>06</b><em>1.232²</em></div><div><b>07</b><em>1.232²</em></div><div><b>08</b><em>1.232²</em></div><div><b>09</b><em>1.232²</em></div></div></div>
+   <div><h4>Torres de delay 10 a 13 · 7.680 × 1.080 px · na plateia</h4><div class="cd-pmimg"><img src="cad/img/pm/torres.jpg" alt="Pixel map das torres de delay 10 a 13" loading="lazy"></div>
+    <div class="pl-g" style="grid-template-columns:repeat(4,1fr)"><div><b>10</b><em>1.920 × 1.080</em></div><div><b>11</b><em>1.920 × 1.080</em></div><div><b>12</b><em>1.920 × 1.080</em></div><div><b>13</b><em>1.920 × 1.080</em></div></div></div>
+  </div>
+  <h3>Como as telas funcionam</h3>
+  <div class="pl-ex">
+   <div><h4>Tela única</h4><div class="tags"><span class="tag y">Interlúdios e manifesto</span></div>
+    <img src="img/palco_ex_tela_unica.jpg" alt="Exemplo: uma imagem atravessando as cinco telas" loading="lazy">
+    <p>Os dois palcos viram uma tela só. Crie no arquivo inteiro de 15.136 × 1.936: a imagem atravessa as telas 01 a 05, com as estrelas e as torres de delay junto.</p>
+    <p class="small">No arquivo as telas estão coladas, no palco não: há vão entre elas. Não deixe rosto nem texto na divisa. Exemplo ilustrativo, com uma imagem de referência do interlúdio 05.</p></div>
+   <div><h4>Cada palco com conteúdo próprio</h4><div class="tags"><span class="tag y">Shows</span><span class="tag r">A confirmar</span></div>
+    <img src="img/palco_ex_por_palco.jpg" alt="Exemplo: Palco 1 com o logo do Festival e Palco 2 com Jão e Liniker" loading="lazy">
+    <p>Cada palco usa as suas telas: Palco 1 nas telas 01 e 02 (x 0 a 6.688), Palco 2 nas telas 04 e 05 (x 8.448 a 15.136). O palco da vez fica com o show; o outro, com a chamada da próxima atração, a programação ou um loop da IDV enquanto a banda troca.</p>
+    <p class="small">Exemplo ilustrativo: 17h05, Arranjo Pop (Jão e Liniker) no Palco 2 e o logo do Festival no Palco 1. O que a tela 03 mostra nos shows e o uso das telas nos shows ainda estão a confirmar.</p></div>
+  </div>
+ </div>
+</section>
 
 <section class="band alt" id="escopo">
  <div class="wrap">
