@@ -1,0 +1,2594 @@
+{
+  "date": "2026-12-08",
+  "description": "Pesquisa visual da lista do Batman",
+  "artists": [
+    {
+      "name": "Álvaro Franca",
+      "original_name": "Álvaro Franca",
+      "role": "Designer gráfico e de tipos; cria arte com máquina de escrever.",
+      "slug": "alvaro_franca",
+      "works": [
+        {
+          "url": "https://www.ignant.com/wp-content/uploads/2014/10/Álvaro_Franca_Typewritten_Portrait_01-360x509.jpeg",
+          "source": "https://www.ignant.com/2014/10/17/typewritten-portraits-by-alvaro-franca/",
+          "title": "Typewritten Portraits · retrato 1",
+          "credit": "Álvaro Franca · reprodução publicada pela IGNANT",
+          "artist": "Álvaro Franca",
+          "asset": "pesq_alvaro_franca_01",
+          "dimensions": [
+            360,
+            509
+          ],
+          "sha256": "22c20e7ec0d2241a7c24a87fc25a56e05557ab6fc3070aff14ea8b6a335361a2",
+          "local_image": "img/pesq_alvaro_franca_01.jpg",
+          "local_thumb": "img/pesq_alvaro_franca_01_t.jpg"
+        },
+        {
+          "url": "https://www.ignant.com/wp-content/uploads/2014/10/Álvaro_Franca_Typewritten_Portrait_03-360x509.jpeg",
+          "source": "https://www.ignant.com/2014/10/17/typewritten-portraits-by-alvaro-franca/",
+          "title": "Typewritten Portraits · retrato 2",
+          "credit": "Álvaro Franca · reprodução publicada pela IGNANT",
+          "artist": "Álvaro Franca",
+          "asset": "pesq_alvaro_franca_02",
+          "dimensions": [
+            360,
+            509
+          ],
+          "sha256": "21b1186ab55d07a09558feaa257c25c027c7078a16c3ccf223ba598c82658701",
+          "local_image": "img/pesq_alvaro_franca_02.jpg",
+          "local_thumb": "img/pesq_alvaro_franca_02_t.jpg"
+        },
+        {
+          "url": "https://www.ignant.com/wp-content/uploads/2014/10/Álvaro_Franca_Typewritten_Portrait_05-360x509.jpeg",
+          "source": "https://www.ignant.com/2014/10/17/typewritten-portraits-by-alvaro-franca/",
+          "title": "Typewritten Portraits · retrato 3",
+          "credit": "Álvaro Franca · reprodução publicada pela IGNANT",
+          "artist": "Álvaro Franca",
+          "asset": "pesq_alvaro_franca_03",
+          "dimensions": [
+            360,
+            509
+          ],
+          "sha256": "3e72d981884f4714271314392430658aabdd9d1932cf00ac98d1e700c0da3659",
+          "local_image": "img/pesq_alvaro_franca_03.jpg",
+          "local_thumb": "img/pesq_alvaro_franca_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Belisario Franca",
+      "original_name": "Belisario Franca",
+      "role": "Cineasta e documentarista.",
+      "slug": "belisario_franca",
+      "works": []
+    },
+    {
+      "name": "Christiane Jatahy",
+      "original_name": "Christiane Jatahy",
+      "role": "Dramaturga, diretora de teatro e cineasta.",
+      "slug": "christiane_jatahy",
+      "works": [
+        {
+          "url": "https://christianejatahy.com/wp-content/uploads/2024/01/hamlet-12-01-24-simon-gosselin-1-70.jpeg",
+          "source": "https://christianejatahy.com/pt/category/teatro/",
+          "title": "Hamlet · 2024",
+          "credit": "Christiane Jatahy · registro de espetáculo · créditos fotográficos no portfólio oficial",
+          "artist": "Christiane Jatahy",
+          "asset": "pesq_christiane_jatahy_01",
+          "dimensions": [
+            1280,
+            854
+          ],
+          "sha256": "2a47abf35ec5a8146cde7540aa7138b025944a38d24fe75f78ccfc29ada0c36a",
+          "local_image": "img/pesq_christiane_jatahy_01.jpg",
+          "local_thumb": "img/pesq_christiane_jatahy_01_t.jpg"
+        },
+        {
+          "url": "https://christianejatahy.com/wp-content/uploads/2022/05/depoisdosilencio-galpereira-photothomaswalgrave.jpg",
+          "source": "https://christianejatahy.com/pt/category/teatro/",
+          "title": "Depois do silêncio · 2022",
+          "credit": "Christiane Jatahy · registro de espetáculo · créditos fotográficos no portfólio oficial",
+          "artist": "Christiane Jatahy",
+          "asset": "pesq_christiane_jatahy_02",
+          "dimensions": [
+            1280,
+            720
+          ],
+          "sha256": "6d2c67657c3e15c604c340d4010f721c33e683b1071238e00c573fbe37b4790e",
+          "local_image": "img/pesq_christiane_jatahy_02.jpg",
+          "local_thumb": "img/pesq_christiane_jatahy_02_t.jpg"
+        },
+        {
+          "url": "https://christianejatahy.com/wp-content/uploads/2022/04/o-agora-que-demora2.jpg",
+          "source": "https://christianejatahy.com/pt/category/teatro/",
+          "title": "O agora que demora · 2019",
+          "credit": "Christiane Jatahy · registro de espetáculo · créditos fotográficos no portfólio oficial",
+          "artist": "Christiane Jatahy",
+          "asset": "pesq_christiane_jatahy_03",
+          "dimensions": [
+            1000,
+            300
+          ],
+          "sha256": "3ad0a5b532b5e30fa10dfc8bc309f711320bb3b2fee41a3bea5f8acbb376c7b4",
+          "local_image": "img/pesq_christiane_jatahy_03.jpg",
+          "local_thumb": "img/pesq_christiane_jatahy_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Tiago Sant’Anna",
+      "original_name": "Tiago Sant’Anna",
+      "role": "Artista visual; trabalha com pintura, fotografia e performance.",
+      "slug": "tiago_santanna",
+      "works": []
+    },
+    {
+      "name": "Rafa Diniz",
+      "original_name": "Rafa Diniz",
+      "role": "Artista de computação; cria com imagem, som e sistemas generativos.",
+      "slug": "rafa_diniz",
+      "works": [
+        {
+          "url": "https://rafaddiniz.com/wp-content/uploads/2025/04/works2.png?w=724",
+          "source": "https://rafaddiniz.com/works/",
+          "title": "Game Art",
+          "credit": "Rafa Diniz · portfólio oficial",
+          "artist": "Rafa Diniz",
+          "asset": "pesq_rafa_diniz_01",
+          "dimensions": [
+            723,
+            1023
+          ],
+          "sha256": "f799c1c6af40b5ecc3f16f23cfe38a3bae2498918df8de4850dd6759abc25424",
+          "local_image": "img/pesq_rafa_diniz_01.jpg",
+          "local_thumb": "img/pesq_rafa_diniz_01_t.jpg"
+        },
+        {
+          "url": "https://rafaddiniz.com/wp-content/uploads/2025/04/works1.png?w=724",
+          "source": "https://rafaddiniz.com/works/",
+          "title": "Mixed Environments",
+          "credit": "Rafa Diniz · portfólio oficial",
+          "artist": "Rafa Diniz",
+          "asset": "pesq_rafa_diniz_02",
+          "dimensions": [
+            723,
+            1023
+          ],
+          "sha256": "631f7bf790d3b959448ea48491458ba39b4cd7af361ca541d92a44fb84ca7447",
+          "local_image": "img/pesq_rafa_diniz_02.jpg",
+          "local_thumb": "img/pesq_rafa_diniz_02_t.jpg"
+        },
+        {
+          "url": "https://rafaddiniz.com/wp-content/uploads/2025/04/works3.png?w=724",
+          "source": "https://rafaddiniz.com/works/",
+          "title": "Sound Image",
+          "credit": "Rafa Diniz · portfólio oficial",
+          "artist": "Rafa Diniz",
+          "asset": "pesq_rafa_diniz_03",
+          "dimensions": [
+            723,
+            1023
+          ],
+          "sha256": "7c3e3ab8902ac41bd708a5bcb7bbc8523a753c8edb424166565f02a61d3b7d15",
+          "local_image": "img/pesq_rafa_diniz_03.jpg",
+          "local_thumb": "img/pesq_rafa_diniz_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Deivyson Teixeira",
+      "original_name": "Deivison Teixeira",
+      "role": "Fotógrafo e fotojornalista.",
+      "slug": "deivyson_teixeira",
+      "works": [
+        {
+          "title": "Emerso · fotografia 1",
+          "source": "https://terradaluzeditorial.com.br/acessiveis/verbo_ver_20200716_web_V1.pdf#page=17",
+          "credit": "Deivyson Teixeira · catálogo Verbo Ver, páginas 30–31",
+          "artist": "Deivyson Teixeira",
+          "asset": "pesq_deivyson_teixeira_01",
+          "dimensions": [
+            372,
+            250
+          ],
+          "sha256": "05f3b6780bbd233996106afad3e6ce662ddf15ec22417316d90f0e20fd62916b",
+          "local_image": "img/pesq_deivyson_teixeira_01.jpg",
+          "local_thumb": "img/pesq_deivyson_teixeira_01_t.jpg"
+        },
+        {
+          "title": "Emerso · fotografia 2",
+          "source": "https://terradaluzeditorial.com.br/acessiveis/verbo_ver_20200716_web_V1.pdf#page=17",
+          "credit": "Deivyson Teixeira · catálogo Verbo Ver, páginas 30–31",
+          "artist": "Deivyson Teixeira",
+          "asset": "pesq_deivyson_teixeira_02",
+          "dimensions": [
+            373,
+            251
+          ],
+          "sha256": "a3adaa094140b605bb033c986dc7adb1f07bb57bb0ce2c10a359918c2204ffd3",
+          "local_image": "img/pesq_deivyson_teixeira_02.jpg",
+          "local_thumb": "img/pesq_deivyson_teixeira_02_t.jpg"
+        },
+        {
+          "title": "Emerso · fotografia 3",
+          "source": "https://terradaluzeditorial.com.br/acessiveis/verbo_ver_20200716_web_V1.pdf#page=17",
+          "credit": "Deivyson Teixeira · catálogo Verbo Ver, páginas 30–31",
+          "artist": "Deivyson Teixeira",
+          "asset": "pesq_deivyson_teixeira_03",
+          "dimensions": [
+            372,
+            250
+          ],
+          "sha256": "4dd407807936c96a14ba4d24c10ace513ba34bae7108e32f7609c22f6bdc29b0",
+          "local_image": "img/pesq_deivyson_teixeira_03.jpg",
+          "local_thumb": "img/pesq_deivyson_teixeira_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Ronaldo Fraga",
+      "original_name": "Ronaldo Fraga",
+      "role": "Estilista, desenhista e figurinista.",
+      "slug": "ronaldo_fraga",
+      "works": [
+        {
+          "url": "https://spfw.com.br/wp-content/smush-webp/2025/10/ronaldo_fraga_lb_n60_001-769x1024.jpg.webp",
+          "source": "https://spfw.com.br/desfile/ronaldo-fraga/",
+          "title": "SPFW N60 · look 1",
+          "credit": "Ronaldo Fraga · Foto: Zé Takahashi / @agfotosite · SPFW",
+          "artist": "Ronaldo Fraga",
+          "asset": "pesq_ronaldo_fraga_01",
+          "dimensions": [
+            769,
+            1024
+          ],
+          "sha256": "99ead76eb8e31d628037005d2eabda4ae009ee3d193af00ee238c969c7b93757",
+          "local_image": "img/pesq_ronaldo_fraga_01.jpg",
+          "local_thumb": "img/pesq_ronaldo_fraga_01_t.jpg"
+        },
+        {
+          "url": "https://spfw.com.br/wp-content/smush-webp/2025/10/ronaldo_fraga_lb_n60_002-769x1024.jpg.webp",
+          "source": "https://spfw.com.br/desfile/ronaldo-fraga/",
+          "title": "SPFW N60 · look 2",
+          "credit": "Ronaldo Fraga · Foto: Zé Takahashi / @agfotosite · SPFW",
+          "artist": "Ronaldo Fraga",
+          "asset": "pesq_ronaldo_fraga_02",
+          "dimensions": [
+            769,
+            1024
+          ],
+          "sha256": "e93a40d09e608737065e5fc2c5cae5c2715395876e0447fcd082c592e31fecd0",
+          "local_image": "img/pesq_ronaldo_fraga_02.jpg",
+          "local_thumb": "img/pesq_ronaldo_fraga_02_t.jpg"
+        },
+        {
+          "url": "https://spfw.com.br/wp-content/smush-webp/2025/10/ronaldo_fraga_lb_n60_003-769x1024.jpg.webp",
+          "source": "https://spfw.com.br/desfile/ronaldo-fraga/",
+          "title": "SPFW N60 · look 3",
+          "credit": "Ronaldo Fraga · Foto: Zé Takahashi / @agfotosite · SPFW",
+          "artist": "Ronaldo Fraga",
+          "asset": "pesq_ronaldo_fraga_03",
+          "dimensions": [
+            769,
+            1024
+          ],
+          "sha256": "0d463d480e6889ca7ed603ee3c9c3270e66deb7148a7cefd59c9588fc93b3059",
+          "local_image": "img/pesq_ronaldo_fraga_03.jpg",
+          "local_thumb": "img/pesq_ronaldo_fraga_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Evandro Teixeira",
+      "original_name": "Evandro Teixeira",
+      "role": "Fotojornalista.",
+      "slug": "evandro_teixeira",
+      "works": [
+        {
+          "url": "https://testemunhaocular.ims.com.br/wp-content/uploads/2022/03/01a-1.jpg",
+          "source": "https://testemunhaocular.ims.com.br/fotografo-ims/evandro-teixeira/",
+          "title": "Tomada do Forte de Copacabana · 1964",
+          "credit": "Evandro Teixeira / Acervo IMS",
+          "artist": "Evandro Teixeira",
+          "asset": "pesq_evandro_teixeira_01",
+          "dimensions": [
+            1620,
+            1080
+          ],
+          "sha256": "f7883f077784f9264a846dbfdacd80e24bd591681826c8cc59920df9f2228afb",
+          "local_image": "img/pesq_evandro_teixeira_01.jpg",
+          "local_thumb": "img/pesq_evandro_teixeira_01_t.jpg"
+        },
+        {
+          "url": "https://testemunhaocular.ims.com.br/wp-content/uploads/2022/03/20a-QUEDA-1.jpg",
+          "source": "https://testemunhaocular.ims.com.br/fotografo-ims/evandro-teixeira/",
+          "title": "Caça ao estudante · 1968",
+          "credit": "Evandro Teixeira / Acervo IMS",
+          "artist": "Evandro Teixeira",
+          "asset": "pesq_evandro_teixeira_02",
+          "dimensions": [
+            1524,
+            1080
+          ],
+          "sha256": "8fa89583f8c023fc6321b792e96209da147cbd15ae6a2d4aa901842b8e2bf9d7",
+          "local_image": "img/pesq_evandro_teixeira_02.jpg",
+          "local_thumb": "img/pesq_evandro_teixeira_02_t.jpg"
+        },
+        {
+          "url": "https://testemunhaocular.ims.com.br/wp-content/uploads/2022/03/Evandro03-1.jpg",
+          "source": "https://testemunhaocular.ims.com.br/fotografo-ims/evandro-teixeira/",
+          "title": "Passeata dos Cem Mil · 1968",
+          "credit": "Evandro Teixeira / Acervo IMS",
+          "artist": "Evandro Teixeira",
+          "asset": "pesq_evandro_teixeira_03",
+          "dimensions": [
+            1984,
+            1080
+          ],
+          "sha256": "f57c3acf3755eb8f5c0784245b7df0299cad15fea2fa1ab94ac8c974d6c467f9",
+          "local_image": "img/pesq_evandro_teixeira_03.jpg",
+          "local_thumb": "img/pesq_evandro_teixeira_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Augusto de Campos",
+      "original_name": "Augusto de Campos",
+      "role": "Poeta, tradutor e artista da poesia concreta.",
+      "slug": "augusto_de_campos",
+      "works": [
+        {
+          "source": "https://revistas.usp.br/comueduc/pt_BR/article/download/103636/103986/",
+          "title": "Código · 1973",
+          "credit": "Augusto de Campos · reprodução em Comunicação & Educação, v. 20, n. 2, 2015, pp. 135–142",
+          "artist": "Augusto de Campos",
+          "asset": "pesq_augusto_de_campos_01",
+          "dimensions": [
+            477,
+            513
+          ],
+          "sha256": "56d19f3ea39f17a69ddd78c02e88cba981bd243ec1059b48d7d818d2699ed990",
+          "local_image": "img/pesq_augusto_de_campos_01.jpg",
+          "local_thumb": "img/pesq_augusto_de_campos_01_t.jpg"
+        },
+        {
+          "source": "https://revistas.usp.br/comueduc/pt_BR/article/download/103636/103986/",
+          "title": "O pulsar · 1975",
+          "credit": "Augusto de Campos · reprodução em Comunicação & Educação, v. 20, n. 2, 2015, pp. 135–142",
+          "artist": "Augusto de Campos",
+          "asset": "pesq_augusto_de_campos_02",
+          "dimensions": [
+            669,
+            500
+          ],
+          "sha256": "df2b6b27da9cb4cd6c90bb80568c4d402b69599c3a1d8a4d71026c5d77376978",
+          "local_image": "img/pesq_augusto_de_campos_02.jpg",
+          "local_thumb": "img/pesq_augusto_de_campos_02_t.jpg"
+        },
+        {
+          "source": "https://revistas.usp.br/comueduc/pt_BR/article/download/103636/103986/",
+          "title": "Pós-tudo · 1984",
+          "credit": "Augusto de Campos · reprodução em Comunicação & Educação, v. 20, n. 2, 2015, pp. 135–142",
+          "artist": "Augusto de Campos",
+          "asset": "pesq_augusto_de_campos_03",
+          "dimensions": [
+            481,
+            338
+          ],
+          "sha256": "eef009aa0b02d7bb62f56564277400c716473ff2650df5208e462190d00b52ed",
+          "local_image": "img/pesq_augusto_de_campos_03.jpg",
+          "local_thumb": "img/pesq_augusto_de_campos_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Arnaldo Antunes",
+      "original_name": "Arnaldo Antunes",
+      "role": "Poeta, músico e artista visual.",
+      "slug": "arnaldo_antunes",
+      "works": [
+        {
+          "artist": "Arnaldo Antunes",
+          "kind": "video",
+          "asset": "v_arnaldo_circulares",
+          "title": "Circulares · Palavra em Movimento",
+          "credit": "Arnaldo Antunes · vídeo fornecido na pasta Pesquisa Imagens / REFS_SITE",
+          "source": "img/v_arnaldo_circulares.mp4",
+          "local_video": "img/v_arnaldo_circulares.mp4",
+          "local_image": "img/v_arnaldo_circulares.jpg",
+          "local_thumb": "img/v_arnaldo_circulares_t.jpg",
+          "duration": "3:07",
+          "origin_file": "PESQUISA IMAGENS/REFS_SITE/C I R C U L A R E S - Arnaldo Antunes PalavraEmMovimento.mp4"
+        }
+      ]
+    },
+    {
+      "name": "Labô Young",
+      "original_name": "Labo Young",
+      "role": "Artista visual e stylist; cria com fibras e saberes amazônicos.",
+      "slug": "labo_young",
+      "works": [
+        {
+          "url": "https://ims.com.br/wp-content/uploads/2021/01/labo-young_obra01_1200x1800.jpg",
+          "source": "https://ims.com.br/convida/labo-young/",
+          "title": "IMS Convida · obra 1",
+          "credit": "Labô Young / IMS Convida · títulos individuais não informados na fonte",
+          "artist": "Labô Young",
+          "asset": "pesq_labo_young_01",
+          "dimensions": [
+            1200,
+            1800
+          ],
+          "sha256": "01b479c0dc36eb3fa05d0cabe3878ddbf97cd72651b61a689b19a2b28fc7db3d",
+          "local_image": "img/pesq_labo_young_01.jpg",
+          "local_thumb": "img/pesq_labo_young_01_t.jpg"
+        },
+        {
+          "url": "https://ims.com.br/wp-content/uploads/2021/01/labo-young_obra02_1200x1800.jpg",
+          "source": "https://ims.com.br/convida/labo-young/",
+          "title": "IMS Convida · obra 2",
+          "credit": "Labô Young / IMS Convida · títulos individuais não informados na fonte",
+          "artist": "Labô Young",
+          "asset": "pesq_labo_young_02",
+          "dimensions": [
+            1200,
+            1800
+          ],
+          "sha256": "8e8b61035d0cf07a6a3d1289144735cf0b7a75aa8789130751bfb7e0aab77358",
+          "local_image": "img/pesq_labo_young_02.jpg",
+          "local_thumb": "img/pesq_labo_young_02_t.jpg"
+        },
+        {
+          "url": "https://ims.com.br/wp-content/uploads/2021/01/labo-young_obra03_1200x1800.jpg",
+          "source": "https://ims.com.br/convida/labo-young/",
+          "title": "IMS Convida · obra 3",
+          "credit": "Labô Young / IMS Convida · títulos individuais não informados na fonte",
+          "artist": "Labô Young",
+          "asset": "pesq_labo_young_03",
+          "dimensions": [
+            1200,
+            1800
+          ],
+          "sha256": "fb7b8fd90e871acfcc8cc4cb4d7d3a796ed35d5e4d012e8e84e6c7863ee877f8",
+          "local_image": "img/pesq_labo_young_03.jpg",
+          "local_thumb": "img/pesq_labo_young_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Araquém Alcântara",
+      "original_name": "Araquém Alcântara",
+      "role": "Fotógrafo documental e de natureza.",
+      "slug": "araquem_alcantara",
+      "works": [
+        {
+          "url": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/05/29/675x450/1_-14y0133-jpg-01-66773478.jpg",
+          "source": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/06/7430939-araquem-de-alcantara-faz-cronica-visual-da-beleza-e-da-devastacao-do-brasil.html",
+          "title": "Igarapé Tumbira, Rio Negro · seca",
+          "credit": "Fotografias: Araquém Alcântara · reprodução: Correio Braziliense",
+          "artist": "Araquém Alcântara",
+          "asset": "pesq_araquem_alcantara_01",
+          "dimensions": [
+            675,
+            450
+          ],
+          "sha256": "47ef99bc4338c20a4404f1afbefcf180ee3de6eaf47f8875a96b187c0bc2e65a",
+          "local_image": "img/pesq_araquem_alcantara_01.jpg",
+          "local_thumb": "img/pesq_araquem_alcantara_01_t.jpg"
+        },
+        {
+          "url": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/05/29/675x450/1_bal040069-jpg-23-66773491.jpg",
+          "source": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/06/7430939-araquem-de-alcantara-faz-cronica-visual-da-beleza-e-da-devastacao-do-brasil.html",
+          "title": "Dona Inácia, Trancoso · 2008",
+          "credit": "Fotografias: Araquém Alcântara · reprodução: Correio Braziliense",
+          "artist": "Araquém Alcântara",
+          "asset": "pesq_araquem_alcantara_02",
+          "dimensions": [
+            675,
+            449
+          ],
+          "sha256": "179fe9cf519f759477475b06bc4d95ea7d117ccb539a68fe1e350b52e24c73ff",
+          "local_image": "img/pesq_araquem_alcantara_02.jpg",
+          "local_thumb": "img/pesq_araquem_alcantara_02_t.jpg"
+        },
+        {
+          "url": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/05/29/675x450/1_-aa29198-jpg-08-66773518.jpg",
+          "source": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/06/7430939-araquem-de-alcantara-faz-cronica-visual-da-beleza-e-da-devastacao-do-brasil.html",
+          "title": "Menina ribeirinha com bicho-preguiça, Barcelos · 2016",
+          "credit": "Fotografias: Araquém Alcântara · reprodução: Correio Braziliense",
+          "artist": "Araquém Alcântara",
+          "asset": "pesq_araquem_alcantara_03",
+          "dimensions": [
+            675,
+            450
+          ],
+          "sha256": "fe13d34b9bf4b0bef60c36230e62281992af2e925eff95ccb2ca32504e29f011",
+          "local_image": "img/pesq_araquem_alcantara_03.jpg",
+          "local_thumb": "img/pesq_araquem_alcantara_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Cao Guimarães",
+      "original_name": "Cao Guimarães",
+      "role": "Cineasta e artista visual.",
+      "slug": "cao_guimaraes",
+      "works": [
+        {
+          "url": "https://www.premiopipa.com/wp-content/uploads/2014/05/Gambiarras.jpg",
+          "source": "https://www.premiopipa.com/pag/cao-guimaraes/",
+          "title": "Gambiarras · 2001–2012",
+          "credit": "Cao Guimarães · créditos fotográficos e de acervo na fonte",
+          "artist": "Cao Guimarães",
+          "asset": "pesq_cao_guimaraes_01",
+          "dimensions": [
+            640,
+            427
+          ],
+          "sha256": "7931823ff5579410db9a12d7f3cca478e8e60bf2670578e3b072d4d519818282",
+          "local_image": "img/pesq_cao_guimaraes_01.jpg",
+          "local_thumb": "img/pesq_cao_guimaraes_01_t.jpg"
+        },
+        {
+          "url": "https://www.premiopipa.com/wp-content/uploads/2014/05/Limbo_05.jpg",
+          "source": "https://www.premiopipa.com/pag/cao-guimaraes/",
+          "title": "Limbo · 2011",
+          "credit": "Cao Guimarães · créditos fotográficos e de acervo na fonte",
+          "artist": "Cao Guimarães",
+          "asset": "pesq_cao_guimaraes_02",
+          "dimensions": [
+            640,
+            360
+          ],
+          "sha256": "67fd9912cafc49be59ec0c5d38f4629e5f3e0bd5fdbfeae17429cb53d9e2a754",
+          "local_image": "img/pesq_cao_guimaraes_02.jpg",
+          "local_thumb": "img/pesq_cao_guimaraes_02_t.jpg"
+        },
+        {
+          "url": "https://www.premiopipa.com/wp-content/uploads/2014/05/ExIsto.jpg",
+          "source": "https://www.premiopipa.com/pag/cao-guimaraes/",
+          "title": "Ex-Isto · 2010",
+          "credit": "Cao Guimarães · créditos fotográficos e de acervo na fonte",
+          "artist": "Cao Guimarães",
+          "asset": "pesq_cao_guimaraes_03",
+          "dimensions": [
+            640,
+            360
+          ],
+          "sha256": "f0e6fb8b6eac51b14c502f31ce4fac400dbdbd47f8a215d2416cee149d696a7c",
+          "local_image": "img/pesq_cao_guimaraes_03.jpg",
+          "local_thumb": "img/pesq_cao_guimaraes_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Celso Oliveira",
+      "original_name": "Celso Oliveira",
+      "role": "Fotógrafo documental.",
+      "slug": "celso_oliveira",
+      "works": [
+        {
+          "url": "https://cofoto.com.br/wp-content/uploads/2024/12/14.-CELSO-OLIVEIRA-SERTAO-DO-CARIRI-JUAZEIRO-DO-NORTE-CEARA-3-1024x738.jpg",
+          "source": "https://cofoto.com.br/",
+          "title": "Sertão do Cariri · Juazeiro do Norte · 1",
+          "credit": "Celso Oliveira · acervo Sertões do Ceará",
+          "artist": "Celso Oliveira",
+          "asset": "pesq_celso_oliveira_01",
+          "dimensions": [
+            1024,
+            738
+          ],
+          "sha256": "73742dea539163d46f4d3d8ce5786a1aaf7444592581069111f7b797a9b6462f",
+          "local_image": "img/pesq_celso_oliveira_01.jpg",
+          "local_thumb": "img/pesq_celso_oliveira_01_t.jpg"
+        },
+        {
+          "url": "https://cofoto.com.br/wp-content/uploads/2024/11/CELSO-OLIVEIRA-SERTAO-DE-CANINDE-CEARA-019-1024x738.jpg",
+          "source": "https://cofoto.com.br/",
+          "title": "Sertão de Canindé",
+          "credit": "Celso Oliveira · acervo Sertões do Ceará",
+          "artist": "Celso Oliveira",
+          "asset": "pesq_celso_oliveira_02",
+          "dimensions": [
+            1024,
+            738
+          ],
+          "sha256": "9aa62f0069fdbdb8ce34a6af9ea842ecd1cc3799c8e83abe0ed40818766b2b87",
+          "local_image": "img/pesq_celso_oliveira_02.jpg",
+          "local_thumb": "img/pesq_celso_oliveira_02_t.jpg"
+        },
+        {
+          "url": "https://cofoto.com.br/wp-content/uploads/2024/12/66.-CELSO-OLIVEIRA-SERTAO-DO-CARIRI-JUAZEIRO-DO-NORTE-CEARA7-1024x738.jpg",
+          "source": "https://cofoto.com.br/",
+          "title": "Sertão do Cariri · Juazeiro do Norte · 2",
+          "credit": "Celso Oliveira · acervo Sertões do Ceará",
+          "artist": "Celso Oliveira",
+          "asset": "pesq_celso_oliveira_03",
+          "dimensions": [
+            1024,
+            738
+          ],
+          "sha256": "238c52bddcfe686fa263c4396d843154baea719e9581275445f356271217fe3c",
+          "local_image": "img/pesq_celso_oliveira_03.jpg",
+          "local_thumb": "img/pesq_celso_oliveira_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Cildo Meireles",
+      "original_name": "Cildo Meireles",
+      "role": "Artista visual; cria objetos e instalações.",
+      "slug": "cildo_meireles",
+      "works": [
+        {
+          "asset": "pesq_cildo_desvio_01",
+          "artist": "Cildo Meireles",
+          "url": "https://www.inhotim.org.br/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2021/05/cildo-meireles_desvio-001_pedro_motta-1536x1028.png.webp",
+          "source": "https://www.inhotim.org.br/item-do-acervo/desvio-para-o-vermelho/",
+          "title": "Desvio para o vermelho I: Impregnação · 1967–1984",
+          "credit": "Cildo Meireles · Foto: Pedro Motta · Acervo Inhotim",
+          "local_image": "img/pesq_cildo_desvio_01.jpg",
+          "local_thumb": "img/pesq_cildo_desvio_01_t.jpg"
+        },
+        {
+          "asset": "pesq_cildo_desvio_02",
+          "artist": "Cildo Meireles",
+          "url": "https://www.inhotim.org.br/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2021/05/2007021-2-1-1536x1536.jpg.webp",
+          "source": "https://www.inhotim.org.br/item-do-acervo/desvio-para-o-vermelho/",
+          "title": "Desvio para o vermelho II: Entorno · 1967–1984",
+          "credit": "Cildo Meireles · Foto: Pedro Motta · Acervo Inhotim",
+          "local_image": "img/pesq_cildo_desvio_02.jpg",
+          "local_thumb": "img/pesq_cildo_desvio_02_t.jpg"
+        },
+        {
+          "asset": "pesq_cildo_desvio_03",
+          "artist": "Cildo Meireles",
+          "url": "https://www.inhotim.org.br/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2021/05/20070214_Cildo_Meireles_Desvio_vermelho_Pedro_Motta003_1-1-1536x1536.jpg.webp",
+          "source": "https://www.inhotim.org.br/item-do-acervo/desvio-para-o-vermelho/",
+          "title": "Desvio para o vermelho III: Desvio · 1967–1984",
+          "credit": "Cildo Meireles · Foto: Pedro Motta · Acervo Inhotim",
+          "local_image": "img/pesq_cildo_desvio_03.jpg",
+          "local_thumb": "img/pesq_cildo_desvio_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Dalton Paula",
+      "original_name": "Dalton de Paula",
+      "role": "Artista visual; trabalha com pintura e memória afro-brasileira.",
+      "slug": "dalton_paula",
+      "works": []
+    },
+    {
+      "name": "Eustáquio Neves",
+      "original_name": "Eustáquio Neves",
+      "role": "Fotógrafo e videoartista; desenvolve fotografia experimental.",
+      "slug": "eustaquio_neves",
+      "works": [
+        {
+          "url": "https://galeriavermelho.com.br/wp-content/uploads/2023/10/mg_3056.jpg",
+          "source": "https://galeriavermelho.com.br/artistas/eustaquio-neves/",
+          "title": "Sem título – série Sete , 2022 - 2023",
+          "credit": "Eustáquio Neves · créditos fotográficos e de acervo na fonte",
+          "artist": "Eustáquio Neves",
+          "asset": "pesq_eustaquio_neves_01",
+          "dimensions": [
+            536,
+            1080
+          ],
+          "sha256": "741203846704165bf05c4560be17a3a0374d9c3174b07d04c46e30ab11916e7f",
+          "local_image": "img/pesq_eustaquio_neves_01.jpg",
+          "local_thumb": "img/pesq_eustaquio_neves_01_t.jpg"
+        },
+        {
+          "url": "https://galeriavermelho.com.br/wp-content/uploads/2023/03/fotopintura-2.jpg",
+          "source": "https://galeriavermelho.com.br/artistas/eustaquio-neves/",
+          "title": "Sem título – série Fotopinturas , 2020",
+          "credit": "Eustáquio Neves · créditos fotográficos e de acervo na fonte",
+          "artist": "Eustáquio Neves",
+          "asset": "pesq_eustaquio_neves_02",
+          "dimensions": [
+            794,
+            1080
+          ],
+          "sha256": "a70f3ac074e1ebef794806cfc7d295172800236befa9560be6caf609e873c98b",
+          "local_image": "img/pesq_eustaquio_neves_02.jpg",
+          "local_thumb": "img/pesq_eustaquio_neves_02_t.jpg"
+        },
+        {
+          "url": "https://galeriavermelho.com.br/wp-content/uploads/2023/03/esboconav-2-1536x733.jpg",
+          "source": "https://galeriavermelho.com.br/artistas/eustaquio-neves/",
+          "title": "Aberto pela Aduana #01 , 2020",
+          "credit": "Eustáquio Neves · créditos fotográficos e de acervo na fonte",
+          "artist": "Eustáquio Neves",
+          "asset": "pesq_eustaquio_neves_03",
+          "dimensions": [
+            1536,
+            733
+          ],
+          "sha256": "786618325b1cdf6c320b15986730a29e3ab877b3727ec44f5be07525e48bc1b0",
+          "local_image": "img/pesq_eustaquio_neves_03.jpg",
+          "local_thumb": "img/pesq_eustaquio_neves_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Denilson Baniwa",
+      "original_name": "Denilson Baniwa",
+      "role": "Artista visual indígena; trabalha com pintura, performance e arte digital.",
+      "slug": "denilson_baniwa",
+      "works": []
+    },
+    {
+      "name": "Luiz Braga",
+      "original_name": "Luiz Braga",
+      "role": "Fotógrafo e artista visual.",
+      "slug": "luiz_braga",
+      "works": [
+        {
+          "url": "https://galerialeme.com/wp-content/uploads/2012/01/14387_moldura_amanhecer-no-rio-amazonas-2022-1024x699.webp",
+          "source": "https://galerialeme.com/artist/luiz-braga/",
+          "title": "Amanhecer no Rio Amazonas · 2022",
+          "credit": "Luiz Braga · Galeria Leme",
+          "artist": "Luiz Braga",
+          "asset": "pesq_luiz_braga_01",
+          "dimensions": [
+            1024,
+            699
+          ],
+          "sha256": "314fc7e613c08bc4a7b804121ec1df5d191ae912266428b4213e455bb4f00ea8",
+          "local_image": "img/pesq_luiz_braga_01.jpg",
+          "local_thumb": "img/pesq_luiz_braga_01_t.jpg"
+        },
+        {
+          "url": "https://galerialeme.com/wp-content/uploads/2012/01/homem-e-lampada-luiz-braga-1024x699.webp",
+          "source": "https://galerialeme.com/artist/luiz-braga/",
+          "title": "Homem e lâmpada açaí · 1990",
+          "credit": "Luiz Braga · Galeria Leme",
+          "artist": "Luiz Braga",
+          "asset": "pesq_luiz_braga_02",
+          "dimensions": [
+            1024,
+            699
+          ],
+          "sha256": "beec18dce310f06aef60df23d7ae350c6f1a73242f6cf4ae8ef4c2b4c1755f8b",
+          "local_image": "img/pesq_luiz_braga_02.jpg",
+          "local_thumb": "img/pesq_luiz_braga_02_t.jpg"
+        },
+        {
+          "url": "https://galerialeme.com/wp-content/uploads/2012/01/luiz-braga-barracao-laranja-1990-moldura-uniforme-1024x699.webp",
+          "source": "https://galerialeme.com/artist/luiz-braga/",
+          "title": "Barracão Laranja · 1990",
+          "credit": "Luiz Braga · Galeria Leme",
+          "artist": "Luiz Braga",
+          "asset": "pesq_luiz_braga_03",
+          "dimensions": [
+            1024,
+            699
+          ],
+          "sha256": "1f2d3c9f84ae2f6f5ee6065fb4b5a7b73edfac8a6b1441ac24349926d1693cfe",
+          "local_image": "img/pesq_luiz_braga_03.jpg",
+          "local_thumb": "img/pesq_luiz_braga_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Marcos Chaves",
+      "original_name": "Marcos Chaves",
+      "role": "Artista visual; trabalha com fotografia, objetos, vídeo e palavra.",
+      "slug": "marcos_chaves",
+      "works": [],
+      "selection_status": "Aguardar o Batman sugerir as obras."
+    },
+    {
+      "name": "Rafa Bqueer",
+      "original_name": "Rafa Bqueer",
+      "role": "Artista visual e performer.",
+      "slug": "rafa_bqueer",
+      "works": [
+        {
+          "url": "https://www.premiopipa.com/wp-content/uploads/2024/03/1-Rafael-Bqueer.jpg",
+          "source": "https://www.premiopipa.com/rafa-bqueer/",
+          "title": "Bandeira-manifesto Themônia · 2022",
+          "credit": "Rafa Bqueer · Foto: Piti Tomé · acervo e condições na fonte",
+          "artist": "Rafa Bqueer",
+          "asset": "pesq_rafa_bqueer_01",
+          "dimensions": [
+            1024,
+            764
+          ],
+          "sha256": "1aab73e65a7c97a5ed768d6c18ceb8ffd8c821b0537b646307bb0ac92f07ae9e",
+          "local_image": "img/pesq_rafa_bqueer_01.jpg",
+          "local_thumb": "img/pesq_rafa_bqueer_01_t.jpg"
+        },
+        {
+          "url": "https://www.premiopipa.com/wp-content/uploads/2024/03/4-Rafael-Bqueer.jpg",
+          "source": "https://www.premiopipa.com/rafa-bqueer/",
+          "title": "Maria Ruth (A Vendedora de Cheiro) · 2023",
+          "credit": "Rafa Bqueer · Foto: Paulo Evander Castro · acervo e condições na fonte",
+          "artist": "Rafa Bqueer",
+          "asset": "pesq_rafa_bqueer_02",
+          "dimensions": [
+            1024,
+            682
+          ],
+          "sha256": "c9623037a3e4117ca4415c7ae649d247f27b5e075ad26ad42b88c75cc34d26b7",
+          "local_image": "img/pesq_rafa_bqueer_02.jpg",
+          "local_thumb": "img/pesq_rafa_bqueer_02_t.jpg"
+        },
+        {
+          "url": "https://www.premiopipa.com/wp-content/uploads/2024/03/5-Rafael-Bqueer.jpg",
+          "source": "https://www.premiopipa.com/rafa-bqueer/",
+          "title": "Hierogritos · Themônias · 2021",
+          "credit": "Rafa Bqueer · Foto: Davi Pacheco · acervo e condições na fonte",
+          "artist": "Rafa Bqueer",
+          "asset": "pesq_rafa_bqueer_03",
+          "dimensions": [
+            1024,
+            619
+          ],
+          "sha256": "946738122df805ed0ae09554820947cb5bcb8215a7f7225220018a5b71e3fe82",
+          "local_image": "img/pesq_rafa_bqueer_03.jpg",
+          "local_thumb": "img/pesq_rafa_bqueer_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Rosângela Rennó",
+      "original_name": "Rosângela Rennó",
+      "role": "Artista visual; investiga fotografia, arquivo e memória.",
+      "slug": "rosangela_renno",
+      "works": [
+        {
+          "url": "https://galeriavermelho.com.br/wp-content/uploads/2024/09/maria_mutatismutandis_series.jpg",
+          "source": "https://galeriavermelho.com.br/artistas/rosangela-renno/",
+          "title": "Maria – da série Mutatis Mutandis , 2024",
+          "credit": "Rosângela Rennó · créditos fotográficos e de acervo na fonte",
+          "artist": "Rosângela Rennó",
+          "asset": "pesq_rosangela_renno_01",
+          "dimensions": [
+            701,
+            1080
+          ],
+          "sha256": "433a952fba14173c6ce3d319d241beb5899783438efb29a8db3c9da8028ab98c",
+          "local_image": "img/pesq_rosangela_renno_01.jpg",
+          "local_thumb": "img/pesq_rosangela_renno_01_t.jpg"
+        },
+        {
+          "url": "https://galeriavermelho.com.br/wp-content/uploads/2024/09/boy_from_mutatis_mutandis_series.jpg",
+          "source": "https://galeriavermelho.com.br/artistas/rosangela-renno/",
+          "title": "Menino – da série Mutatis Mutandis , 2024",
+          "credit": "Rosângela Rennó · créditos fotográficos e de acervo na fonte",
+          "artist": "Rosângela Rennó",
+          "asset": "pesq_rosangela_renno_02",
+          "dimensions": [
+            811,
+            1080
+          ],
+          "sha256": "6b0653f62713bffbdfe7887ea60b2ea0e1a45435944c13e6a623ce2f269b57be",
+          "local_image": "img/pesq_rosangela_renno_02.jpg",
+          "local_thumb": "img/pesq_rosangela_renno_02_t.jpg"
+        },
+        {
+          "url": "https://galeriavermelho.com.br/wp-content/uploads/2022/04/4_-_2009_sou_vasto----contenho_multidoes_da_serie_espelhos_pensantes_foto_filipe_berndt.jpg",
+          "source": "https://galeriavermelho.com.br/artistas/rosangela-renno/",
+          "title": "Sou vasto… contenho multidões, da série Espelhos pensantes , 1990 / 2021",
+          "credit": "Rosângela Rennó · créditos fotográficos e de acervo na fonte",
+          "artist": "Rosângela Rennó",
+          "asset": "pesq_rosangela_renno_03",
+          "dimensions": [
+            878,
+            1080
+          ],
+          "sha256": "c3247acfca1705a58dbdf7c2fde15076f73c2809943092eda4c21ba32973e7a0",
+          "local_image": "img/pesq_rosangela_renno_03.jpg",
+          "local_thumb": "img/pesq_rosangela_renno_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Samuel Macedo",
+      "original_name": "Samuel Macedo",
+      "role": "Fotógrafo.",
+      "slug": "samuel_macedo",
+      "works": []
+    },
+    {
+      "name": "Mestre Júlio",
+      "original_name": "Mestre Júlio",
+      "role": "Artista de retratos pintados e de colorização fotográfica.",
+      "slug": "mestre_julio",
+      "works": []
+    },
+    {
+      "name": "Uýra Sodoma",
+      "original_name": "Uýra Sodoma",
+      "role": "Artista visual e performer.",
+      "slug": "uyra_sodoma",
+      "works": [
+        {
+          "url": "https://www.premiopipa.com/wp-content/uploads/2022/04/Série-Elementar-A-Mata-Te-Se-Come-2019-Foto-Lisa-Hermes-2.jpg",
+          "source": "https://www.premiopipa.com/uyra/",
+          "title": "A Mata Te Se Come · Elementar · 2019",
+          "credit": "Uýra Sodoma · Foto: Lisa Hermes · acervo e condições na fonte",
+          "artist": "Uýra Sodoma",
+          "asset": "pesq_uyra_sodoma_01",
+          "dimensions": [
+            1024,
+            683
+          ],
+          "sha256": "08cc2766264517e0b866431776e1b467ec5727d6aafd6980b4042bbd66d5c440",
+          "local_image": "img/pesq_uyra_sodoma_01.jpg",
+          "local_thumb": "img/pesq_uyra_sodoma_01_t.jpg"
+        },
+        {
+          "url": "https://www.premiopipa.com/wp-content/uploads/2022/04/Foto-Ricardo-Oliveira-2018.-Série-Elementar-Rio-Negro-2.jpg",
+          "source": "https://www.premiopipa.com/uyra/",
+          "title": "Rio Negro · Elementar · 2018",
+          "credit": "Uýra Sodoma · Foto: Ricardo Oliveira · acervo e condições na fonte",
+          "artist": "Uýra Sodoma",
+          "asset": "pesq_uyra_sodoma_02",
+          "dimensions": [
+            683,
+            1024
+          ],
+          "sha256": "09360860e8bc8e49a527626ac7f9ba068f55b8ac3fe8a962239a63f0c74873b6",
+          "local_image": "img/pesq_uyra_sodoma_02.jpg",
+          "local_thumb": "img/pesq_uyra_sodoma_02_t.jpg"
+        },
+        {
+          "url": "https://www.premiopipa.com/wp-content/uploads/2022/04/Uýra-Espíritos-de-Tudo-Que-Vive-2019-Fotografia-Selma-Maia-2.jpg",
+          "source": "https://www.premiopipa.com/uyra/",
+          "title": "Espíritos de Tudo Que Vive · 2019",
+          "credit": "Uýra Sodoma · Foto: Selma Maia · acervo e condições na fonte",
+          "artist": "Uýra Sodoma",
+          "asset": "pesq_uyra_sodoma_03",
+          "dimensions": [
+            1024,
+            732
+          ],
+          "sha256": "e8c2b70123c0b16fc301eb5a8bb4414fc337109bedc3530dd4105c05d7e11122",
+          "local_image": "img/pesq_uyra_sodoma_03.jpg",
+          "local_thumb": "img/pesq_uyra_sodoma_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Rogério Reis",
+      "original_name": "Rogério Reis",
+      "role": "Fotógrafo e artista visual.",
+      "slug": "rogerio_reis",
+      "works": [
+        {
+          "url": "https://static.wixstatic.com/media/4658ce_03f5040283384a648a230ca75105b0bc.jpg",
+          "source": "https://www.rogerioreis.com.br/na-lona",
+          "title": "Na Lona · fotografia 1",
+          "credit": "Rogério Reis · série Na Lona · títulos individuais não informados no portfólio",
+          "artist": "Rogério Reis",
+          "asset": "pesq_rogerio_reis_01",
+          "dimensions": [
+            2897,
+            2894
+          ],
+          "sha256": "024fbecea48758460585a71d559df94bd7a303b49524a56e1064e8f1e0855deb",
+          "local_image": "img/pesq_rogerio_reis_01.jpg",
+          "local_thumb": "img/pesq_rogerio_reis_01_t.jpg"
+        },
+        {
+          "url": "https://static.wixstatic.com/media/4658ce_706076fbf72e47489b87d2fa054e591e.jpg",
+          "source": "https://www.rogerioreis.com.br/na-lona",
+          "title": "Na Lona · fotografia 2",
+          "credit": "Rogério Reis · série Na Lona · títulos individuais não informados no portfólio",
+          "artist": "Rogério Reis",
+          "asset": "pesq_rogerio_reis_02",
+          "dimensions": [
+            3000,
+            1500
+          ],
+          "sha256": "920f520a1129e4f1d3a73c5f7b1170b3b3e06840bd3561830f3e712b1bd94ba8",
+          "local_image": "img/pesq_rogerio_reis_02.jpg",
+          "local_thumb": "img/pesq_rogerio_reis_02_t.jpg"
+        },
+        {
+          "url": "https://static.wixstatic.com/media/4658ce_c4e7220f1d4c443e865a8e334a3d7df5.jpg",
+          "source": "https://www.rogerioreis.com.br/na-lona",
+          "title": "Na Lona · fotografia 3",
+          "credit": "Rogério Reis · série Na Lona · títulos individuais não informados no portfólio",
+          "artist": "Rogério Reis",
+          "asset": "pesq_rogerio_reis_03",
+          "dimensions": [
+            3000,
+            1500
+          ],
+          "sha256": "9eea1d5a334112bdfe3479bc7d987ce715789f4006dcbaaabc893c1a799c0f25",
+          "local_image": "img/pesq_rogerio_reis_03.jpg",
+          "local_thumb": "img/pesq_rogerio_reis_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Carlos Vergara",
+      "original_name": "Carlos Vergara",
+      "role": "Artista visual; trabalha com pintura, gravura e fotografia.",
+      "slug": "carlos_vergara",
+      "works": []
+    },
+    {
+      "name": "Vik Muniz",
+      "original_name": "Vik Muniz",
+      "role": "Artista visual; cria imagens com materiais diversos e as fotografa.",
+      "slug": "vik_muniz",
+      "works": [
+        {
+          "url": "https://www.xippas.com/media/2022/05/VM022_18.jpg",
+          "source": "https://www.xippas.com/artists/vik-muniz/",
+          "title": "Women on the Bank of the Seine, after Courbet, after Picasso · 2022",
+          "credit": "Vik Muniz · cortesia Xippas · créditos na fonte",
+          "artist": "Vik Muniz",
+          "asset": "pesq_vik_muniz_01",
+          "dimensions": [
+            2000,
+            1500
+          ],
+          "sha256": "c988ea25c35740a64b470190d3292e7897518352d365a1514c26d412b762a34e",
+          "local_image": "img/pesq_vik_muniz_01.jpg",
+          "local_thumb": "img/pesq_vik_muniz_01_t.jpg"
+        },
+        {
+          "url": "https://www.xippas.com/media/2022/05/VM022_9.jpg",
+          "source": "https://www.xippas.com/artists/vik-muniz/",
+          "title": "Circles and Planes · 2019",
+          "credit": "Vik Muniz · cortesia Xippas · créditos na fonte",
+          "artist": "Vik Muniz",
+          "asset": "pesq_vik_muniz_02",
+          "dimensions": [
+            2000,
+            2500
+          ],
+          "sha256": "eacabd5f3d7174ce2d7104c58476a2fccb13fe23f9615dbfdf7724db6866241a",
+          "local_image": "img/pesq_vik_muniz_02.jpg",
+          "local_thumb": "img/pesq_vik_muniz_02_t.jpg"
+        },
+        {
+          "url": "https://www.xippas.com/media/2021/12/image.jpg",
+          "source": "https://www.xippas.com/artists/vik-muniz/",
+          "title": "Interior, after Milton Avery · 2019",
+          "credit": "Vik Muniz · cortesia Xippas · créditos na fonte",
+          "artist": "Vik Muniz",
+          "asset": "pesq_vik_muniz_03",
+          "dimensions": [
+            750,
+            562
+          ],
+          "sha256": "9e6f30349b2c96d9909ca2e2e0352e7eec0400fb9131dc9acd0b7106cf5b793d",
+          "local_image": "img/pesq_vik_muniz_03.jpg",
+          "local_thumb": "img/pesq_vik_muniz_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Riam Fontenele",
+      "original_name": "Riam Fontenele",
+      "role": "Identificação em aberto. Possível Rian Fontenele, pintor, gravador e desenhista.",
+      "slug": "riam_fontenele",
+      "works": []
+    },
+    {
+      "name": "Luiz Zerbini",
+      "original_name": "Zerbini",
+      "role": "Artista visual; trabalha com pintura, gravura e instalação.",
+      "slug": "luiz_zerbini",
+      "works": [
+        {
+          "url": "https://fdag.com.br/app/uploads/2018/10/lz10395-gemini-1-560x400.jpg",
+          "source": "https://fdag.com.br/artistas/luiz-zerbini/obras/",
+          "title": "Gemini",
+          "credit": "Luiz Zerbini · Fortes D’Aloia & Gabriel · créditos na fonte",
+          "artist": "Luiz Zerbini",
+          "asset": "pesq_luiz_zerbini_01",
+          "dimensions": [
+            560,
+            400
+          ],
+          "sha256": "1a2ac2c518de94a7e8ad5031f67381ee9f013ba6e79816b0270e7af2952d94d7",
+          "local_image": "img/pesq_luiz_zerbini_01.jpg",
+          "local_thumb": "img/pesq_luiz_zerbini_01_t.jpg"
+        },
+        {
+          "url": "https://fdag.com.br/app/uploads/2018/10/lz10386-logo-love-iii-560x400.jpg",
+          "source": "https://fdag.com.br/artistas/luiz-zerbini/obras/",
+          "title": "Logo-Love III",
+          "credit": "Luiz Zerbini · Fortes D’Aloia & Gabriel · créditos na fonte",
+          "artist": "Luiz Zerbini",
+          "asset": "pesq_luiz_zerbini_02",
+          "dimensions": [
+            560,
+            400
+          ],
+          "sha256": "80373c06f27fbd793ff7417803aa23afcbc1733d6ccb5af307519c1e325852ec",
+          "local_image": "img/pesq_luiz_zerbini_02.jpg",
+          "local_thumb": "img/pesq_luiz_zerbini_02_t.jpg"
+        },
+        {
+          "url": "https://fdag.com.br/app/uploads/2018/10/lz10382-dito-popular-560x400.jpg",
+          "source": "https://fdag.com.br/artistas/luiz-zerbini/obras/",
+          "title": "Dito Popular",
+          "credit": "Luiz Zerbini · Fortes D’Aloia & Gabriel · créditos na fonte",
+          "artist": "Luiz Zerbini",
+          "asset": "pesq_luiz_zerbini_03",
+          "dimensions": [
+            560,
+            400
+          ],
+          "sha256": "22b6889e2bda7e65eca5c04cf31459f938b04d9c673160cd6aaba9626907e723",
+          "local_image": "img/pesq_luiz_zerbini_03.jpg",
+          "local_thumb": "img/pesq_luiz_zerbini_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Abdias Nascimento",
+      "original_name": "Abdias Nascimento",
+      "role": "Artista plástico, escritor, dramaturgo e ativista.",
+      "slug": "abdias_nascimento",
+      "works": []
+    },
+    {
+      "name": "Elisa Mendes",
+      "original_name": "Elisa Mendes",
+      "role": "Fotógrafa, artista visual e diretora de fotografia.",
+      "slug": "elisa_mendes",
+      "works": [
+        {
+          "url": "http://olhave.com.br/wp-content/uploads/2011/03/edd277092bd0a2aff6ae37eb1c57f068.jpg",
+          "source": "https://olhave.com.br/2011/03/elisa-mendes/",
+          "title": "Fotografia 1 · seleção Olhavê",
+          "credit": "Elisa Mendes · títulos individuais não informados na fonte",
+          "artist": "Elisa Mendes",
+          "asset": "pesq_elisa_mendes_01",
+          "dimensions": [
+            1024,
+            683
+          ],
+          "sha256": "1c4850baaf0f3a86e6519966314bf9d180b5dca5c0dbe2f06f6b88230710b8dc",
+          "local_image": "img/pesq_elisa_mendes_01.jpg",
+          "local_thumb": "img/pesq_elisa_mendes_01_t.jpg"
+        },
+        {
+          "url": "http://olhave.com.br/wp-content/uploads/2011/03/47ca6f64aeffade2818227bee6cd5cb1.jpg",
+          "source": "https://olhave.com.br/2011/03/elisa-mendes/",
+          "title": "Fotografia 2 · seleção Olhavê",
+          "credit": "Elisa Mendes · títulos individuais não informados na fonte",
+          "artist": "Elisa Mendes",
+          "asset": "pesq_elisa_mendes_02",
+          "dimensions": [
+            1024,
+            683
+          ],
+          "sha256": "357212b174e7b23e2b6757af4a350aebe0c30a729afabf4fe1736fff6bcf8796",
+          "local_image": "img/pesq_elisa_mendes_02.jpg",
+          "local_thumb": "img/pesq_elisa_mendes_02_t.jpg"
+        },
+        {
+          "url": "http://olhave.com.br/wp-content/uploads/2011/03/ad47f13e96946ac412e5be75a45924ad.jpg",
+          "source": "https://olhave.com.br/2011/03/elisa-mendes/",
+          "title": "Fotografia 3 · seleção Olhavê",
+          "credit": "Elisa Mendes · títulos individuais não informados na fonte",
+          "artist": "Elisa Mendes",
+          "asset": "pesq_elisa_mendes_03",
+          "dimensions": [
+            1024,
+            683
+          ],
+          "sha256": "8643318a0b1eb97f521eb62d56d4323eeacb334a9b1c04194820e240368b1af2",
+          "local_image": "img/pesq_elisa_mendes_03.jpg",
+          "local_thumb": "img/pesq_elisa_mendes_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Hal Wildson",
+      "original_name": "Hal Wildson",
+      "role": "Artista visual; trabalha com colagem, pintura e arte digital.",
+      "slug": "hal_wildson",
+      "works": []
+    },
+    {
+      "name": "Luiz Antonio Simas",
+      "original_name": "Luiz Antonio Simas",
+      "role": "Historiador, escritor e professor.",
+      "slug": "luiz_antonio_simas",
+      "works": [
+        {
+          "url": "https://luizantoniosimas.com.br/wp-content/uploads/2026/02/astresestrelasdoceu.jpg",
+          "source": "https://luizantoniosimas.com.br/livros/",
+          "title": "As três estrelas do céu: Cordel para Cosme e Damião · capa",
+          "credit": "Texto: Luiz Antonio Simas · créditos de ilustração e projeto gráfico na fonte",
+          "artist": "Luiz Antonio Simas",
+          "asset": "pesq_luiz_antonio_simas_01",
+          "dimensions": [
+            805,
+            1080
+          ],
+          "sha256": "8a7606fd08827ee18e6faf94094a16281697f0f165757d18746a4e84d26b66de",
+          "local_image": "img/pesq_luiz_antonio_simas_01.jpg",
+          "local_thumb": "img/pesq_luiz_antonio_simas_01_t.jpg"
+        },
+        {
+          "url": "https://luizantoniosimas.com.br/wp-content/uploads/2026/02/As-sete-encruzilhadas-da-cidade.jpg",
+          "source": "https://luizantoniosimas.com.br/livros/as-sete-encruzilhadas-da-cidade/",
+          "title": "As sete encruzilhadas da cidade · capa",
+          "credit": "Texto: Luiz Antonio Simas · créditos de ilustração e projeto gráfico na fonte",
+          "artist": "Luiz Antonio Simas",
+          "asset": "pesq_luiz_antonio_simas_02",
+          "dimensions": [
+            330,
+            522
+          ],
+          "sha256": "c66610b42f95faca8789e9fa56b8cef1166fb8433bda0dcd015107f820d02ce0",
+          "local_image": "img/pesq_luiz_antonio_simas_02.jpg",
+          "local_thumb": "img/pesq_luiz_antonio_simas_02_t.jpg"
+        },
+        {
+          "url": "https://luizantoniosimas.com.br/wp-content/uploads/2026/02/Sete-cordeis-brasileiros-740x1024.jpg",
+          "source": "https://luizantoniosimas.com.br/livros/sete-cordeis-brasileiros/",
+          "title": "7 Cordéis Brasileiros · capa",
+          "credit": "Texto: Luiz Antonio Simas · créditos de ilustração e projeto gráfico na fonte",
+          "artist": "Luiz Antonio Simas",
+          "asset": "pesq_luiz_antonio_simas_03",
+          "dimensions": [
+            740,
+            1024
+          ],
+          "sha256": "40e99735f32d8a39ff16ce6a2bdd48ced6f4af2950725d748589b13551e423ae",
+          "local_image": "img/pesq_luiz_antonio_simas_03.jpg",
+          "local_thumb": "img/pesq_luiz_antonio_simas_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Ernesto Neto",
+      "original_name": "Ernesto Neto",
+      "role": "Artista visual; cria esculturas e instalações imersivas.",
+      "slug": "ernesto_neto",
+      "works": [
+        {
+          "url": "https://fdag.com.br/app/uploads/2016/11/en-nosso-barco-tambor-terra-ph-bruno-lopes-ddh-1-560x400.jpg",
+          "source": "https://fdag.com.br/artistas/ernesto-neto/obras/",
+          "title": "Nosso Barco Tambor Terra",
+          "credit": "Ernesto Neto · Fortes D’Aloia & Gabriel · créditos na fonte",
+          "artist": "Ernesto Neto",
+          "asset": "pesq_ernesto_neto_01",
+          "dimensions": [
+            560,
+            400
+          ],
+          "sha256": "8c03ecaf73cfa74d09809159025daa8cd9221cdc500d7d35b2a256533b0e5ab7",
+          "local_image": "img/pesq_ernesto_neto_01.jpg",
+          "local_thumb": "img/pesq_ernesto_neto_01_t.jpg"
+        },
+        {
+          "url": "https://fdag.com.br/app/uploads/2016/11/en-gaiamothertree-final-2-560x400.jpg",
+          "source": "https://fdag.com.br/artistas/ernesto-neto/obras/",
+          "title": "GaiaMotherTree",
+          "credit": "Ernesto Neto · Fortes D’Aloia & Gabriel · créditos na fonte",
+          "artist": "Ernesto Neto",
+          "asset": "pesq_ernesto_neto_02",
+          "dimensions": [
+            560,
+            400
+          ],
+          "sha256": "39e39bef5727038054776011c16ec7d5c2c857fd0bdf694b07fbeebcea182bb1",
+          "local_image": "img/pesq_ernesto_neto_02.jpg",
+          "local_thumb": "img/pesq_ernesto_neto_02_t.jpg"
+        },
+        {
+          "url": "https://fdag.com.br/app/uploads/2016/11/en01730-ernesto-neto-vorebatu-ritimun-ph-paulo-schettino-ddm-1-560x400.jpg",
+          "source": "https://fdag.com.br/artistas/ernesto-neto/obras/",
+          "title": "Vorebatu Ritimun",
+          "credit": "Ernesto Neto · Fortes D’Aloia & Gabriel · créditos na fonte",
+          "artist": "Ernesto Neto",
+          "asset": "pesq_ernesto_neto_03",
+          "dimensions": [
+            560,
+            400
+          ],
+          "sha256": "b204665158598d7681585bbdcfb137c43bb8519c5babed582a31601c72942713",
+          "local_image": "img/pesq_ernesto_neto_03.jpg",
+          "local_thumb": "img/pesq_ernesto_neto_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kuenan Mayu",
+      "original_name": "Kuenan Mayu",
+      "role": "Artista visual indígena; pinta com pigmentos naturais.",
+      "slug": "kuenan_mayu",
+      "works": [
+        {
+          "url": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/davidnolangallery/images/view/adf4279e15aa820c3ad1369313fcb13dj/davidnolangallery-kuenan-mayu-negu-aru-nama-dream-path-from-the-enchantment-series-2026.jpg",
+          "source": "https://www.davidnolangallery.com/exhibitions/302-riverlines-chico-da-silva-joseca-yanomami-three-generations-of-amazonian-indigenous-artists/",
+          "title": "Ãnegü arü nama (Dream Path) · 2026",
+          "credit": "Kuenan Mayu · pigmentos naturais sobre tururi · David Nolan Gallery",
+          "artist": "Kuenan Mayu",
+          "asset": "pesq_kuenan_mayu_01",
+          "dimensions": [
+            600,
+            480
+          ],
+          "sha256": "0078663a36edffe3c24c4624f72cac3f223bc6d306ed3de5d0c64930e30db321",
+          "local_image": "img/pesq_kuenan_mayu_01.jpg",
+          "local_thumb": "img/pesq_kuenan_mayu_01_t.jpg"
+        },
+        {
+          "url": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/davidnolangallery/images/view/876bfeb381fcc3f3f20f6bea1e3022b0j/davidnolangallery-kuenan-mayu-bo-o-wem-spiritual-food-2026.jpg",
+          "source": "https://www.davidnolangallery.com/exhibitions/302-riverlines-chico-da-silva-joseca-yanomami-three-generations-of-amazonian-indigenous-artists/",
+          "title": "Bo’o Üwemü (Spiritual Food) · 2026",
+          "credit": "Kuenan Mayu · pigmentos naturais sobre tururi · David Nolan Gallery",
+          "artist": "Kuenan Mayu",
+          "asset": "pesq_kuenan_mayu_02",
+          "dimensions": [
+            600,
+            480
+          ],
+          "sha256": "c2fa76983f6aed85f74e0e8c683f54c27d7028d98b54f0a5aeadc5a7ccf6fb85",
+          "local_image": "img/pesq_kuenan_mayu_02.jpg",
+          "local_thumb": "img/pesq_kuenan_mayu_02_t.jpg"
+        },
+        {
+          "url": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/davidnolangallery/images/view/f9e556a58c39b700c2187c85d03e3c9cj/davidnolangallery-kuenan-mayu-bo-o-caterpillar-from-the-enchantment-series-2026.jpg",
+          "source": "https://www.davidnolangallery.com/exhibitions/302-riverlines-chico-da-silva-joseca-yanomami-three-generations-of-amazonian-indigenous-artists/",
+          "title": "Bo’O (Caterpillar) · 2026",
+          "credit": "Kuenan Mayu · pigmentos naturais sobre tururi · David Nolan Gallery",
+          "artist": "Kuenan Mayu",
+          "asset": "pesq_kuenan_mayu_03",
+          "dimensions": [
+            600,
+            750
+          ],
+          "sha256": "9f361d9942f47809fb3fc5d083163ee7ea4db655c7dc09c917405b89f4d8be9d",
+          "local_image": "img/pesq_kuenan_mayu_03.jpg",
+          "local_thumb": "img/pesq_kuenan_mayu_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Mayara Ferrão",
+      "original_name": "Mayara Ferrão",
+      "role": "Artista visual; trabalha com fotografia, arquivo e criação com IA.",
+      "slug": "mayara_ferrao",
+      "works": [
+        {
+          "url": "https://www.vervegaleria.com/wp-content/uploads/2025/03/PHOTO-2024-08-19-12-28-44-768x1075.jpg",
+          "source": "https://www.vervegaleria.com/artistas/mayara-ferrao/",
+          "title": "Álbum dos Desesquecimentos · imagem 1",
+          "credit": "Mayara Ferrão / Verve Galeria · imagens criadas com inteligência artificial",
+          "artist": "Mayara Ferrão",
+          "asset": "pesq_mayara_ferrao_01",
+          "dimensions": [
+            768,
+            1075
+          ],
+          "sha256": "1d4e99e2b08de091c46cfd9ab771407038146a55e5161a62103b58f67aa95c66",
+          "local_image": "img/pesq_mayara_ferrao_01.jpg",
+          "local_thumb": "img/pesq_mayara_ferrao_01_t.jpg"
+        },
+        {
+          "url": "https://www.vervegaleria.com/wp-content/uploads/2025/03/PHOTO-2024-08-19-12-28-45-768x1153.jpg",
+          "source": "https://www.vervegaleria.com/artistas/mayara-ferrao/",
+          "title": "Álbum dos Desesquecimentos · imagem 2",
+          "credit": "Mayara Ferrão / Verve Galeria · imagens criadas com inteligência artificial",
+          "artist": "Mayara Ferrão",
+          "asset": "pesq_mayara_ferrao_02",
+          "dimensions": [
+            768,
+            1153
+          ],
+          "sha256": "955636621e5e8e5041669fc0979410ee30305fb19bd703f43a1748abc33c678a",
+          "local_image": "img/pesq_mayara_ferrao_02.jpg",
+          "local_thumb": "img/pesq_mayara_ferrao_02_t.jpg"
+        },
+        {
+          "url": "https://www.vervegaleria.com/wp-content/uploads/2025/03/Serie-Album-dos-Desequecimentos-5.jpg",
+          "source": "https://www.vervegaleria.com/artistas/mayara-ferrao/",
+          "title": "Álbum dos Desesquecimentos · imagem 3",
+          "credit": "Mayara Ferrão / Verve Galeria · imagens criadas com inteligência artificial",
+          "artist": "Mayara Ferrão",
+          "asset": "pesq_mayara_ferrao_03",
+          "dimensions": [
+            314,
+            439
+          ],
+          "sha256": "3a61c8653d7592d8ff586fc429572eb7ad26fcc8beb8eaffac81190fc41461e7",
+          "local_image": "img/pesq_mayara_ferrao_03.jpg",
+          "local_thumb": "img/pesq_mayara_ferrao_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Chico Albuquerque",
+      "original_name": "Chico Albuquerque",
+      "role": "Fotógrafo; atua com retratos, ensaios e publicidade.",
+      "slug": "chico_albuquerque",
+      "works": [
+        {
+          "url": "https://ims.com.br/wp-content/uploads/2017/06/acv_imgcapa_1412355318-1920x2416.jpg",
+          "source": "https://ims.com.br/titular-colecao/chico-albuquerque/",
+          "title": "Fotografia publicitária · 1",
+          "credit": "Chico Albuquerque / Acervo IMS",
+          "artist": "Chico Albuquerque",
+          "asset": "pesq_chico_albuquerque_01",
+          "dimensions": [
+            1920,
+            2416
+          ],
+          "sha256": "70dd1b3278060c222c0802180b3d473a361756c99fac466acf027af6b756dd6c",
+          "local_image": "img/pesq_chico_albuquerque_01.jpg",
+          "local_thumb": "img/pesq_chico_albuquerque_01_t.jpg"
+        },
+        {
+          "url": "https://ims.com.br/wp-content/uploads/2017/06/acv_imgcapa_1412355315-1920x2412.jpg",
+          "source": "https://ims.com.br/titular-colecao/chico-albuquerque/",
+          "title": "Fotografia publicitária · 2",
+          "credit": "Chico Albuquerque / Acervo IMS",
+          "artist": "Chico Albuquerque",
+          "asset": "pesq_chico_albuquerque_02",
+          "dimensions": [
+            1920,
+            2412
+          ],
+          "sha256": "de07ab717589b898b6d3eb38f90312dd02d7ff3ca95f060bc76021f1561213f6",
+          "local_image": "img/pesq_chico_albuquerque_02.jpg",
+          "local_thumb": "img/pesq_chico_albuquerque_02_t.jpg"
+        },
+        {
+          "url": "https://ims.com.br/wp-content/uploads/2017/06/acv_imgcapa_1412355311-1920x2467.jpg",
+          "source": "https://ims.com.br/titular-colecao/chico-albuquerque/",
+          "title": "Fotografia publicitária · 3",
+          "credit": "Chico Albuquerque / Acervo IMS",
+          "artist": "Chico Albuquerque",
+          "asset": "pesq_chico_albuquerque_03",
+          "dimensions": [
+            1920,
+            2467
+          ],
+          "sha256": "ba21371512c57d97179a0b4ebf9dac3317ef8df0f6e9ce99339de685af12f61f",
+          "local_image": "img/pesq_chico_albuquerque_03.jpg",
+          "local_thumb": "img/pesq_chico_albuquerque_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Refik Anadol",
+      "original_name": "Refik Anadol",
+      "role": "Artista de mídia; cria instalações e imagens com dados e IA.",
+      "slug": "refik_anadol",
+      "works": [
+        {
+          "url": "https://refikanadol.com/wp-content/uploads/2022/12/MoMA_Thumb-900x900.jpg",
+          "source": "https://refikanadol.com/works/",
+          "title": "Unsupervised",
+          "credit": "Refik Anadol Studio · site oficial",
+          "artist": "Refik Anadol",
+          "asset": "pesq_refik_anadol_01",
+          "dimensions": [
+            900,
+            900
+          ],
+          "sha256": "c784c5245bfe5d5d65805e8bd940d5574f98b703d3a61c85b0a9aa7b4a66dac1",
+          "local_image": "img/pesq_refik_anadol_01.jpg",
+          "local_thumb": "img/pesq_refik_anadol_01_t.jpg"
+        },
+        {
+          "url": "https://refikanadol.com/wp-content/uploads/2023/03/CB-900x900.jpg",
+          "source": "https://refikanadol.com/works/",
+          "title": "Living Architecture: Casa Batlló",
+          "credit": "Refik Anadol Studio · site oficial",
+          "artist": "Refik Anadol",
+          "asset": "pesq_refik_anadol_02",
+          "dimensions": [
+            900,
+            900
+          ],
+          "sha256": "ca9546a3ea2a2bd9ecd6e5b89bf74a1d5383d2bc8bedcd87bf5a7390c0f26230",
+          "local_image": "img/pesq_refik_anadol_02.jpg",
+          "local_thumb": "img/pesq_refik_anadol_02_t.jpg"
+        },
+        {
+          "url": "https://refikanadol.com/wp-content/uploads/2023/10/sp-1069x900.jpg",
+          "source": "https://refikanadol.com/works/",
+          "title": "Machine Hallucinations: Sphere",
+          "credit": "Refik Anadol Studio · site oficial",
+          "artist": "Refik Anadol",
+          "asset": "pesq_refik_anadol_03",
+          "dimensions": [
+            1069,
+            900
+          ],
+          "sha256": "26dddbc2e091fa2bdf8e164d589a45a0ae728e912eaebe82f777cf73fb41a4e3",
+          "local_image": "img/pesq_refik_anadol_03.jpg",
+          "local_thumb": "img/pesq_refik_anadol_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Jarbas Lopes",
+      "original_name": "Jarbas Lopes",
+      "role": "Artista visual; trabalha com escultura, instalação e materiais cotidianos.",
+      "slug": "jarbas_lopes",
+      "works": [
+        {
+          "url": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/galerialuisastrina/images/view/6db079c90a8f0d096f42b4d9736d358dj/luisastrina-jarbas-lopes-sem-t-tulo-untitled-2026.jpg",
+          "source": "https://www.luisastrina.com.br/exhibitions/294-jarbas-lopes-nome-ar/",
+          "title": "Sem título · madeira, algodão e ferragens · 2026",
+          "credit": "Jarbas Lopes · créditos fotográficos e de acervo na fonte",
+          "artist": "Jarbas Lopes",
+          "asset": "pesq_jarbas_lopes_01",
+          "dimensions": [
+            600,
+            400
+          ],
+          "sha256": "fb43de723f968ba9730d012434fd05894ec1467d7df0754cd194b76fddfbb0c3",
+          "local_image": "img/pesq_jarbas_lopes_01.jpg",
+          "local_thumb": "img/pesq_jarbas_lopes_01_t.jpg"
+        },
+        {
+          "url": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/galerialuisastrina/images/view/3aee00b16b6936634eb0b24b7fec065bj/luisastrina-jarbas-lopes-sem-t-tulo-untitled-2026.jpg",
+          "source": "https://www.luisastrina.com.br/exhibitions/294-jarbas-lopes-nome-ar/",
+          "title": "Sem título · pigmento sobre madeira · 2026",
+          "credit": "Jarbas Lopes · créditos fotográficos e de acervo na fonte",
+          "artist": "Jarbas Lopes",
+          "asset": "pesq_jarbas_lopes_02",
+          "dimensions": [
+            600,
+            900
+          ],
+          "sha256": "483ef1e85f8233895c435f42c3badd8f599e887b414116ab232e537d3c56dbfa",
+          "local_image": "img/pesq_jarbas_lopes_02.jpg",
+          "local_thumb": "img/pesq_jarbas_lopes_02_t.jpg"
+        },
+        {
+          "url": "https://static-assets.artlogic.net/w_600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/galerialuisastrina/images/view/95115cf40605bb1bcc8300864175de5bj/luisastrina-jarbas-lopes-sem-t-tulo-untitled-2026.jpg",
+          "source": "https://www.luisastrina.com.br/exhibitions/294-jarbas-lopes-nome-ar/",
+          "title": "Sem título · madeira e materiais diversos · 2026",
+          "credit": "Jarbas Lopes · créditos fotográficos e de acervo na fonte",
+          "artist": "Jarbas Lopes",
+          "asset": "pesq_jarbas_lopes_03",
+          "dimensions": [
+            600,
+            400
+          ],
+          "sha256": "91681db84bad337a019ca49b82fa64be808bde2d86ef74f7399d2bca3aaa029e",
+          "local_image": "img/pesq_jarbas_lopes_03.jpg",
+          "local_thumb": "img/pesq_jarbas_lopes_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Mauricio Valladares",
+      "original_name": "Mauricio Valladares",
+      "role": "Fotógrafo, jornalista, radialista e DJ.",
+      "slug": "mauricio_valladares",
+      "works": [
+        {
+          "url": "https://www.lurixs.com/artistas/img/gd/mauricio_valladares_lurixs_lac_mv1555_1444258203.jpg",
+          "source": "https://www.lurixs.com/artist/mauricio-valladares",
+          "title": "Rio de Janeiro, dezembro de 1976",
+          "credit": "Mauricio Valladares · LURIXS",
+          "artist": "Mauricio Valladares",
+          "asset": "pesq_mauricio_valladares_01",
+          "dimensions": [
+            526,
+            650
+          ],
+          "sha256": "db7f4c144fdc84006c9265762ca23aa30ad92f8f1462fd7edfe2274bd48676a7",
+          "local_image": "img/pesq_mauricio_valladares_01.jpg",
+          "local_thumb": "img/pesq_mauricio_valladares_01_t.jpg"
+        },
+        {
+          "url": "https://www.lurixs.com/artistas/img/gd/mauricio_valladares_lurixs_lac_mv1553_1444257679.jpg",
+          "source": "https://www.lurixs.com/artist/mauricio-valladares",
+          "title": "Barca, Rio de Janeiro · novembro de 1979",
+          "credit": "Mauricio Valladares · LURIXS",
+          "artist": "Mauricio Valladares",
+          "asset": "pesq_mauricio_valladares_02",
+          "dimensions": [
+            650,
+            483
+          ],
+          "sha256": "ab0fcffac754d04ebeea7016f1e0e80a0d465e966984803b198ab90a516c8982",
+          "local_image": "img/pesq_mauricio_valladares_02.jpg",
+          "local_thumb": "img/pesq_mauricio_valladares_02_t.jpg"
+        },
+        {
+          "url": "https://www.lurixs.com/artistas/img/gd/mauricio_valladares_lurixs_lac_mv1552_1444257417.jpg",
+          "source": "https://www.lurixs.com/artist/mauricio-valladares",
+          "title": "Mãe e filha, Rio de Janeiro · Carnaval de 1978",
+          "credit": "Mauricio Valladares · LURIXS",
+          "artist": "Mauricio Valladares",
+          "asset": "pesq_mauricio_valladares_03",
+          "dimensions": [
+            650,
+            527
+          ],
+          "sha256": "4cce2a32b8b125da6ae795101a2849ddaddb54e3c7ab0d2ccd3e847bc31af5e9",
+          "local_image": "img/pesq_mauricio_valladares_03.jpg",
+          "local_thumb": "img/pesq_mauricio_valladares_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Raul Mourão",
+      "original_name": "Raul Mourão",
+      "role": "Artista visual; trabalha com escultura, desenho, instalação e vídeo.",
+      "slug": "raul_mourao",
+      "works": [
+        {
+          "url": "https://www.premiopipa.com/wp-content/uploads/2012/06/11-Surdo-mudo-1999.jpg",
+          "source": "https://www.premiopipa.com/pag/raul-mourao/",
+          "title": "“Surdo-mudo” (1999)",
+          "credit": "Raul Mourão · créditos fotográficos e de acervo na fonte",
+          "artist": "Raul Mourão",
+          "asset": "pesq_raul_mourao_01",
+          "dimensions": [
+            385,
+            480
+          ],
+          "sha256": "b4ce5747602db5c2ff46f59e32c4d8bb94941d78ea45abe3c14f10bd9f2a78a1",
+          "local_image": "img/pesq_raul_mourao_01.jpg",
+          "local_thumb": "img/pesq_raul_mourao_01_t.jpg"
+        },
+        {
+          "url": "https://www.premiopipa.com/wp-content/uploads/2012/06/10-outra-coisa-2001.jpg",
+          "source": "https://www.premiopipa.com/pag/raul-mourao/",
+          "title": "“outra coisa” (2001)",
+          "credit": "Raul Mourão · créditos fotográficos e de acervo na fonte",
+          "artist": "Raul Mourão",
+          "asset": "pesq_raul_mourao_02",
+          "dimensions": [
+            640,
+            472
+          ],
+          "sha256": "0b3f25dca2f188b97ef2ba85fa0b7f212efad4660c4f9602bf411e8ea98c848b",
+          "local_image": "img/pesq_raul_mourao_02.jpg",
+          "local_thumb": "img/pesq_raul_mourao_02_t.jpg"
+        },
+        {
+          "url": "https://www.premiopipa.com/wp-content/uploads/2012/06/01-Balanc¦ºo-Mare¦ü-I-Para-Bela-e-Lia-2011.jpg",
+          "source": "https://www.premiopipa.com/pag/raul-mourao/",
+          "title": "“Balanço Maré I”, (Para Bela e Lia), (2011)",
+          "credit": "Raul Mourão · créditos fotográficos e de acervo na fonte",
+          "artist": "Raul Mourão",
+          "asset": "pesq_raul_mourao_03",
+          "dimensions": [
+            320,
+            480
+          ],
+          "sha256": "914a21e0d801e87d089adcd221f6c6e3513e1f46926d6deea813de9b6db08e54",
+          "local_image": "img/pesq_raul_mourao_03.jpg",
+          "local_thumb": "img/pesq_raul_mourao_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Cabelo",
+      "original_name": "Cabelo",
+      "role": "Artista visual, poeta e músico.",
+      "slug": "cabelo",
+      "works": [
+        {
+          "url": "https://www.premiopipa.com/wp-content/uploads/2019/03/2019_Cabelo_PIPA_Humusica_01.jpg",
+          "source": "https://www.premiopipa.com/cabelo/",
+          "title": "Kosmsk8s · Humúsica · 2012",
+          "credit": "Cabelo · Foto: Wilton Montenegro · acervo e condições na fonte",
+          "artist": "Cabelo",
+          "asset": "pesq_cabelo_01",
+          "dimensions": [
+            1024,
+            683
+          ],
+          "sha256": "f945366facae5a991ab5fba3e9f8c6caea6aaebfcee15d1b6d389f926c78f4de",
+          "local_image": "img/pesq_cabelo_01.jpg",
+          "local_thumb": "img/pesq_cabelo_01_t.jpg"
+        },
+        {
+          "url": "https://www.premiopipa.com/wp-content/uploads/2019/03/2019_Cabelo_PIPA_CapaAntiGravidade_00.jpg",
+          "source": "https://www.premiopipa.com/cabelo/",
+          "title": "Capa Anti-Gravidade · 1999",
+          "credit": "Cabelo · Foto: Rodrigo Lopes · acervo e condições na fonte",
+          "artist": "Cabelo",
+          "asset": "pesq_cabelo_02",
+          "dimensions": [
+            702,
+            1024
+          ],
+          "sha256": "84e9e9c6b7bbcfc361fab1023ea38df30de8649baadedf6b1dc54605c95747c7",
+          "local_image": "img/pesq_cabelo_02.jpg",
+          "local_thumb": "img/pesq_cabelo_02_t.jpg"
+        },
+        {
+          "url": "https://www.premiopipa.com/wp-content/uploads/2019/03/2019_Cabelo_PIPA_BigBangVioleta_00.png",
+          "source": "https://www.premiopipa.com/cabelo/",
+          "title": "Big Bang Violeta · 2005 · registro de vídeo",
+          "credit": "Cabelo · créditos fotográficos e de acervo na fonte",
+          "artist": "Cabelo",
+          "asset": "pesq_cabelo_03",
+          "dimensions": [
+            1024,
+            702
+          ],
+          "sha256": "a1dc198997242b92ca70420799bf78048b28ed31ab980ad5b51f1be55ac7df6d",
+          "local_image": "img/pesq_cabelo_03.jpg",
+          "local_thumb": "img/pesq_cabelo_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Walter Carvalho",
+      "original_name": "Walter Carvalho",
+      "role": "Diretor de fotografia e cineasta.",
+      "slug": "walter_carvalho",
+      "works": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/pt/2/29/Central_do_Brasil_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "source": "https://pt.wikipedia.org/wiki/Central_do_Brasil_(filme)",
+          "title": "Central do Brasil (filme) · cartaz",
+          "credit": "Direção de fotografia: Walter Carvalho · créditos da imagem na fonte",
+          "artist": "Walter Carvalho",
+          "asset": "pesq_walter_carvalho_01",
+          "dimensions": [
+            247,
+            381
+          ],
+          "sha256": "0350ccb3d32600b256780b2b7e650c10f14ccc5445b7b48fa4622e1913733028",
+          "local_image": "img/pesq_walter_carvalho_01.jpg",
+          "local_thumb": "img/pesq_walter_carvalho_01_t.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/pt/3/30/Lavoura_Arcaica_Poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "source": "https://pt.wikipedia.org/wiki/Lavoura_Arcaica",
+          "title": "Lavoura Arcaica · cartaz",
+          "credit": "Direção de fotografia: Walter Carvalho · créditos da imagem na fonte",
+          "artist": "Walter Carvalho",
+          "asset": "pesq_walter_carvalho_02",
+          "dimensions": [
+            342,
+            500
+          ],
+          "sha256": "8cfd5b730458f97ae6c941fd17d4a978dc531911977eaf2a510af39e709c9f30",
+          "local_image": "img/pesq_walter_carvalho_02.jpg",
+          "local_thumb": "img/pesq_walter_carvalho_02_t.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/pt/b/b5/AbrilDespeda%C3%A7ado.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "source": "https://pt.wikipedia.org/wiki/Abril_Despedaçado_(filme)",
+          "title": "Abril Despedaçado (filme) · cartaz",
+          "credit": "Direção de fotografia: Walter Carvalho · créditos da imagem na fonte",
+          "artist": "Walter Carvalho",
+          "asset": "pesq_walter_carvalho_03",
+          "dimensions": [
+            339,
+            500
+          ],
+          "sha256": "f0d151045cf7859c81633ef35a447e0045e5efe8a0c32200e8ed7bbebe2a4ca9",
+          "local_image": "img/pesq_walter_carvalho_03.jpg",
+          "local_thumb": "img/pesq_walter_carvalho_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Fernanda Montenegro",
+      "original_name": "Fernanda Montenegro",
+      "role": "Atriz de teatro, cinema e televisão.",
+      "slug": "fernanda_montenegro",
+      "works": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/pt/2/29/Central_do_Brasil_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "source": "https://pt.wikipedia.org/wiki/Central_do_Brasil_(filme)",
+          "title": "Central do Brasil (filme) · cartaz",
+          "credit": "Referência de atuação: Fernanda Montenegro · créditos da imagem na fonte",
+          "artist": "Fernanda Montenegro",
+          "asset": "pesq_fernanda_montenegro_01",
+          "dimensions": [
+            247,
+            381
+          ],
+          "sha256": "0350ccb3d32600b256780b2b7e650c10f14ccc5445b7b48fa4622e1913733028",
+          "local_image": "img/pesq_fernanda_montenegro_01.jpg",
+          "local_thumb": "img/pesq_fernanda_montenegro_01_t.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/pt/8/86/O_Outro_Lado_da_Rua.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "source": "https://pt.wikipedia.org/wiki/O_Outro_Lado_da_Rua",
+          "title": "O Outro Lado da Rua · cartaz",
+          "credit": "Referência de atuação: Fernanda Montenegro · créditos da imagem na fonte",
+          "artist": "Fernanda Montenegro",
+          "asset": "pesq_fernanda_montenegro_02",
+          "dimensions": [
+            252,
+            380
+          ],
+          "sha256": "afde9b2d0d2240602a4d9252879cdc721028e09ea1bc2d0e5b1bf54237106a19",
+          "local_image": "img/pesq_fernanda_montenegro_02.jpg",
+          "local_thumb": "img/pesq_fernanda_montenegro_02_t.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/pt/1/12/A_Vida_Invis%C3%ADvel_de_Eur%C3%ADdice_Gusm%C3%A3o2.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+          "source": "https://pt.wikipedia.org/wiki/A_Vida_Invisível_(2019)",
+          "title": "A Vida Invisível (2019) · cartaz",
+          "credit": "Referência de atuação: Fernanda Montenegro · créditos da imagem na fonte",
+          "artist": "Fernanda Montenegro",
+          "asset": "pesq_fernanda_montenegro_03",
+          "dimensions": [
+            340,
+            500
+          ],
+          "sha256": "a5a047fac56e80d87f7e9e1abad26f01fcd01cc6f32684078dda32816fd61eca",
+          "local_image": "img/pesq_fernanda_montenegro_03.jpg",
+          "local_thumb": "img/pesq_fernanda_montenegro_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Glauber Rocha",
+      "original_name": "Glauber Rocha",
+      "role": "Cineasta, roteirista e escritor.",
+      "slug": "glauber_rocha",
+      "works": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/pt/0/09/Poster_Deus_e_o_Diabo_na_Terra_do_Sol.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+          "source": "https://pt.wikipedia.org/wiki/Deus_e_o_Diabo_na_Terra_do_Sol",
+          "title": "Deus e o Diabo na Terra do Sol · cartaz",
+          "credit": "Direção: Glauber Rocha · créditos da imagem na fonte",
+          "artist": "Glauber Rocha",
+          "asset": "pesq_glauber_rocha_01",
+          "dimensions": [
+            315,
+            473
+          ],
+          "sha256": "7caec58d9c8f85cbda26206d3ad390a0c08eadd87443d075f63dd01807979546",
+          "local_image": "img/pesq_glauber_rocha_01.jpg",
+          "local_thumb": "img/pesq_glauber_rocha_01_t.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/pt/e/e8/Terra_em_Transe_cartaz.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+          "source": "https://pt.wikipedia.org/wiki/Terra_em_Transe",
+          "title": "Terra em Transe · cartaz",
+          "credit": "Direção: Glauber Rocha · créditos da imagem na fonte",
+          "artist": "Glauber Rocha",
+          "asset": "pesq_glauber_rocha_02",
+          "dimensions": [
+            308,
+            432
+          ],
+          "sha256": "eb3b6d0fb9e0e4921a3e8a65a7635dde797790a11d286471f6eebd43c51d484e",
+          "local_image": "img/pesq_glauber_rocha_02.jpg",
+          "local_thumb": "img/pesq_glauber_rocha_02_t.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/pt/3/3f/O_Drag%C3%A3o_da_Maldade_Contra_o_Santo_Guerreiro.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+          "source": "https://pt.wikipedia.org/wiki/O_Dragão_da_Maldade_contra_o_Santo_Guerreiro",
+          "title": "O Dragão da Maldade contra o Santo Guerreiro · cartaz",
+          "credit": "Direção: Glauber Rocha · créditos da imagem na fonte",
+          "artist": "Glauber Rocha",
+          "asset": "pesq_glauber_rocha_03",
+          "dimensions": [
+            302,
+            427
+          ],
+          "sha256": "61104678e7c52b5adbd4a294515e030153d07320275ffa9595d42f0a7e888c7a",
+          "local_image": "img/pesq_glauber_rocha_03.jpg",
+          "local_thumb": "img/pesq_glauber_rocha_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Dona Onete",
+      "original_name": "Dona Onete",
+      "role": "Cantora e compositora de carimbó.",
+      "slug": "dona_onete",
+      "works": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/d8/36/e6/d836e675-eacf-8695-6be3-48856691aafb/Dona_Onete_Banzeiro_0742832735292.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/br/album/banzeiro/1122830762?uo=4",
+          "title": "Banzeiro · capa do álbum",
+          "credit": "Dona Onete · ℗ 2016 Na Music [dist. Tratore]",
+          "artist": "Dona Onete",
+          "asset": "pesq_dona_onete_01",
+          "dimensions": [
+            600,
+            600
+          ],
+          "sha256": "5120770a7ae65b0dfa935be13063a97467e3aaf9a56f0be0ac9d663336f56e6e",
+          "local_image": "img/pesq_dona_onete_01.jpg",
+          "local_thumb": "img/pesq_dona_onete_01_t.jpg"
+        },
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/77/df/fc/77dffc12-5e68-2520-5dfe-b4fa9bd633b7/7890961619556_Dona_Onete_Feitico_Caboclo.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/br/album/feiti%C3%A7o-caboclo/719322117?uo=4",
+          "title": "Feitiço Caboclo · capa do álbum",
+          "credit": "Dona Onete · ℗ 2013 Na Music [dist. Tratore]",
+          "artist": "Dona Onete",
+          "asset": "pesq_dona_onete_02",
+          "dimensions": [
+            600,
+            600
+          ],
+          "sha256": "e89e3a49d61540104ca3b2a4948acad6e4ffca91901e6fc8c9191e99f3a9f029",
+          "local_image": "img/pesq_dona_onete_02.jpg",
+          "local_thumb": "img/pesq_dona_onete_02_t.jpg"
+        },
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/b5/dc/71b5dc07-461e-c98c-df55-0e453f7c6af4/7898658570142.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/br/album/rebujo/1462721927?uo=4",
+          "title": "Rebujo · capa do álbum",
+          "credit": "Dona Onete · ℗ 2019 AmpliDiversão",
+          "artist": "Dona Onete",
+          "asset": "pesq_dona_onete_03",
+          "dimensions": [
+            600,
+            600
+          ],
+          "sha256": "b36409d86c5d65d78dcf1ddf50379fadd93f208a897c5f58f3c8842288cb0509",
+          "local_image": "img/pesq_dona_onete_03.jpg",
+          "local_thumb": "img/pesq_dona_onete_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Eduardo Coutinho",
+      "original_name": "Eduardo Coutinho",
+      "role": "Cineasta e documentarista.",
+      "slug": "eduardo_coutinho",
+      "works": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/pt/9/9c/Cabra-marcado-para-morrer-poster03.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+          "source": "https://pt.wikipedia.org/wiki/Cabra_Marcado_para_Morrer",
+          "title": "Cabra Marcado para Morrer · cartaz",
+          "credit": "Direção: Eduardo Coutinho · créditos da imagem na fonte",
+          "artist": "Eduardo Coutinho",
+          "asset": "pesq_eduardo_coutinho_01",
+          "dimensions": [
+            340,
+            490
+          ],
+          "sha256": "8754ab475953f93de3818755777a1c6f93377a66beab2eae83423d8311d6b315",
+          "local_image": "img/pesq_eduardo_coutinho_01.jpg",
+          "local_thumb": "img/pesq_eduardo_coutinho_01_t.jpg"
+        },
+        {
+          "title": "Santo Forte · 1999 · cartaz",
+          "source": "https://ensinosociologia.fflch.usp.br/sites/ensinosociologia.fflch.usp.br/files/RD%20-%20Marcus%20Repa_site.pdf",
+          "credit": "Direção: Eduardo Coutinho · cartaz de divulgação reproduzido pela USP",
+          "artist": "Eduardo Coutinho",
+          "asset": "pesq_eduardo_coutinho_02",
+          "dimensions": [
+            291,
+            400
+          ],
+          "sha256": "68aaedf5cfd59b77559254dbac7693eea67deb028dd67f234c1c836915fb2ab8",
+          "local_image": "img/pesq_eduardo_coutinho_02.jpg",
+          "local_thumb": "img/pesq_eduardo_coutinho_02_t.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/pt/3/30/Edif%C3%ADcio_Master.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=original",
+          "source": "https://pt.wikipedia.org/wiki/Edifício_Master",
+          "title": "Edifício Master · cartaz",
+          "credit": "Direção: Eduardo Coutinho · créditos da imagem na fonte",
+          "artist": "Eduardo Coutinho",
+          "asset": "pesq_eduardo_coutinho_03",
+          "dimensions": [
+            289,
+            428
+          ],
+          "sha256": "6a44590f3cd4e3cd3505ed932897dde9fed366e1c2ce0cfc4172d3d49eca0877",
+          "local_image": "img/pesq_eduardo_coutinho_03.jpg",
+          "local_thumb": "img/pesq_eduardo_coutinho_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Bea Machado",
+      "original_name": "Bea Machado",
+      "role": "Fotógrafa.",
+      "slug": "bea_machado",
+      "works": []
+    },
+    {
+      "name": "Cazuza",
+      "original_name": "Cazuza",
+      "role": "Cantor, compositor e poeta.",
+      "slug": "cazuza",
+      "works": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4c/5d/60/4c5d60e3-065c-d1eb-c3e1-3e1fc2f3ed5a/06UMGIM51789.rgb.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/br/album/ideologia/1442274659?uo=4",
+          "title": "Ideologia · capa do álbum",
+          "credit": "Cazuza · ℗ 2011 Universal Music Ltda",
+          "artist": "Cazuza",
+          "asset": "pesq_cazuza_01",
+          "dimensions": [
+            600,
+            595
+          ],
+          "sha256": "1a4b8299fe563c1d96cb51fc05da39d639e5618febe085e49bb279859e84e47d",
+          "local_image": "img/pesq_cazuza_01.jpg",
+          "local_thumb": "img/pesq_cazuza_01_t.jpg"
+        },
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/64/93/4a64932a-f81d-508e-e3b9-f1a78e0f179f/7891430418229.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/br/album/exagerado/677125719?uo=4",
+          "title": "Exagerado · capa do álbum",
+          "credit": "Cazuza · ℗ 1985 Som Livre",
+          "artist": "Cazuza",
+          "asset": "pesq_cazuza_02",
+          "dimensions": [
+            600,
+            600
+          ],
+          "sha256": "a08f9465c8b6e4ddbb90d33f919d7d6b891ce7ef51e8fa8f754663188fda52e2",
+          "local_image": "img/pesq_cazuza_02.jpg",
+          "local_thumb": "img/pesq_cazuza_02_t.jpg"
+        },
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/7e/d8/08/7ed8083d-817c-95d2-fed6-5847439560dd/00602527831466.rgb.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/br/album/burguesia/1442438739?uo=4",
+          "title": "Burguesia · capa do álbum",
+          "credit": "Cazuza · ℗ 1989 Universal Music Ltda",
+          "artist": "Cazuza",
+          "asset": "pesq_cazuza_03",
+          "dimensions": [
+            600,
+            595
+          ],
+          "sha256": "09d48a3d67a1dfeca4972985c1560fd73e0dbf57f4792342b51863c86a0a648e",
+          "local_image": "img/pesq_cazuza_03.jpg",
+          "local_thumb": "img/pesq_cazuza_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Almir Mavignier",
+      "original_name": "Almir Mavignier",
+      "role": "Artista visual e designer gráfico; trabalha com arte concreta e óptica.",
+      "slug": "almir_mavignier",
+      "works": [
+        {
+          "url": "https://www.mavignier.com/uploads/1/2/1/5/121583071/b0013909_1.jpg",
+          "source": "https://www.mavignier.com/permutationen.html",
+          "title": "Permutation I · quadrat",
+          "credit": "Almir Mavignier · acervo oficial",
+          "artist": "Almir Mavignier",
+          "asset": "pesq_almir_mavignier_01",
+          "dimensions": [
+            606,
+            800
+          ],
+          "sha256": "1909ed93eeb1f8d89d8425f2ef97faf2cfcff6cb163b4eaf7894237b2aa79bfd",
+          "local_image": "img/pesq_almir_mavignier_01.jpg",
+          "local_thumb": "img/pesq_almir_mavignier_01_t.jpg"
+        },
+        {
+          "url": "https://www.mavignier.com/uploads/1/2/1/5/121583071/edited/b0013919_1.jpg",
+          "source": "https://www.mavignier.com/permutationen.html",
+          "title": "Permutation II · horizontal",
+          "credit": "Almir Mavignier · acervo oficial",
+          "artist": "Almir Mavignier",
+          "asset": "pesq_almir_mavignier_02",
+          "dimensions": [
+            800,
+            607
+          ],
+          "sha256": "e9084d2f73add0c50ce3f31f749d2435048bda6936beb94199417bb4b5c1a38c",
+          "local_image": "img/pesq_almir_mavignier_02.jpg",
+          "local_thumb": "img/pesq_almir_mavignier_02_t.jpg"
+        },
+        {
+          "url": "https://www.mavignier.com/uploads/1/2/1/5/121583071/b0013912_1.jpg",
+          "source": "https://www.mavignier.com/permutationen.html",
+          "title": "Permutation III · vertikal",
+          "credit": "Almir Mavignier · acervo oficial",
+          "artist": "Almir Mavignier",
+          "asset": "pesq_almir_mavignier_03",
+          "dimensions": [
+            606,
+            800
+          ],
+          "sha256": "1c653c47cad150b96682100825dd5f03ec276476cc4385dc3e703adef9151e3a",
+          "local_image": "img/pesq_almir_mavignier_03.jpg",
+          "local_thumb": "img/pesq_almir_mavignier_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Aloísio Magalhães",
+      "original_name": "Aloísio Magalhães",
+      "role": "Designer gráfico e artista plástico.",
+      "slug": "aloisio_magalhaes",
+      "works": [
+        {
+          "url": "https://www.itaucultural.org.br/ocupacao/wp-content/uploads/2014/07/pg70-1024x712.jpg",
+          "source": "https://www.itaucultural.org.br/ocupacao/aloisio-magalhaes/cartemas/",
+          "title": "Cartema · série brasileira · 1972 · 1",
+          "credit": "Aloísio Magalhães · reprodução do original / Ocupação Itaú Cultural",
+          "artist": "Aloísio Magalhães",
+          "asset": "pesq_aloisio_magalhaes_01",
+          "dimensions": [
+            1024,
+            712
+          ],
+          "sha256": "087b1720818a13f5b20380af3a97432bd4840ed43a9efde69d1afe1bb8c28e5e",
+          "local_image": "img/pesq_aloisio_magalhaes_01.jpg",
+          "local_thumb": "img/pesq_aloisio_magalhaes_01_t.jpg"
+        },
+        {
+          "url": "https://www.itaucultural.org.br/ocupacao/wp-content/uploads/2014/07/pg72a-1024x707.jpg",
+          "source": "https://www.itaucultural.org.br/ocupacao/aloisio-magalhaes/cartemas/",
+          "title": "Cartema · série brasileira · 1972 · 2",
+          "credit": "Aloísio Magalhães · reprodução do original / Ocupação Itaú Cultural",
+          "artist": "Aloísio Magalhães",
+          "asset": "pesq_aloisio_magalhaes_02",
+          "dimensions": [
+            1024,
+            707
+          ],
+          "sha256": "4879a5332331a83e6a64fdc9b887d64d9091e89c2ea7054da4f5dafe2e0b5021",
+          "local_image": "img/pesq_aloisio_magalhaes_02.jpg",
+          "local_thumb": "img/pesq_aloisio_magalhaes_02_t.jpg"
+        },
+        {
+          "url": "https://www.itaucultural.org.br/ocupacao/wp-content/uploads/2014/07/pg72b-1024x716.jpg",
+          "source": "https://www.itaucultural.org.br/ocupacao/aloisio-magalhaes/cartemas/",
+          "title": "Cartema · série brasileira · 1972 · 3",
+          "credit": "Aloísio Magalhães · reprodução do original / Ocupação Itaú Cultural",
+          "artist": "Aloísio Magalhães",
+          "asset": "pesq_aloisio_magalhaes_03",
+          "dimensions": [
+            1024,
+            716
+          ],
+          "sha256": "b806d3a85dbe81f7c37fbc38c12fee7b21e6bb046dab7a1e47ddcd3d5e9dc113",
+          "local_image": "img/pesq_aloisio_magalhaes_03.jpg",
+          "local_thumb": "img/pesq_aloisio_magalhaes_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Athos Bulcão",
+      "original_name": "Athos Bulcão",
+      "role": "Artista visual; integra azulejaria, pintura e arquitetura.",
+      "slug": "athos_bulcao",
+      "works": [
+        {
+          "url": "https://fundathos.org.br/images/galerias/86/Igrejinha 01.1.jpg",
+          "source": "https://fundathos.org.br/abreGaleria.php?idgal=86",
+          "title": "Painel da Igrejinha Nossa Senhora de Fátima · 1957",
+          "credit": "Athos Bulcão · Foto: Ricardo Padue / Fundação Athos Bulcão",
+          "artist": "Athos Bulcão",
+          "asset": "pesq_athos_bulcao_01",
+          "dimensions": [
+            396,
+            600
+          ],
+          "sha256": "614e68be461312bfb8070b8e935a6459e25c703b03ffcba2b5767455209dee51",
+          "local_image": "img/pesq_athos_bulcao_01.jpg",
+          "local_thumb": "img/pesq_athos_bulcao_01_t.jpg"
+        },
+        {
+          "url": "https://fundathos.org.br/images/galerias/112/Painel de azulejos, Hospital da Lagoa, Rio de Janeiro 2.jpg",
+          "source": "https://fundathos.org.br/abreGaleria.php?idgal=112",
+          "title": "Painel do Hospital da Lagoa · 1955",
+          "credit": "Athos Bulcão · Foto: Tuca Reinés / Fundação Athos Bulcão",
+          "artist": "Athos Bulcão",
+          "asset": "pesq_athos_bulcao_02",
+          "dimensions": [
+            736,
+            600
+          ],
+          "sha256": "d32cfb7e8216265f25ce4d1f2c21bdca3b941a379272f78ae624b25ac3940c5d",
+          "local_image": "img/pesq_athos_bulcao_02.jpg",
+          "local_thumb": "img/pesq_athos_bulcao_02_t.jpg"
+        },
+        {
+          "url": "https://fundathos.org.br/images/galerias/126/Detalhe Painel Azulejos Pal_cio Itamaraty Anexo I DGAP 8_ Andar Bras_lia Arq Oscar Niemeyer (Fot2.jpg",
+          "source": "https://fundathos.org.br/abreGaleria.php?idgal=126",
+          "title": "Painel do Itamaraty, Anexo I · 1968",
+          "credit": "Athos Bulcão · Foto: Edgard César Filho / Fundação Athos Bulcão",
+          "artist": "Athos Bulcão",
+          "asset": "pesq_athos_bulcao_03",
+          "dimensions": [
+            400,
+            600
+          ],
+          "sha256": "a596b332a22c88d6f3361542837add79be168dace6e4e156cfd15ca0c3d54440",
+          "local_image": "img/pesq_athos_bulcao_03.jpg",
+          "local_thumb": "img/pesq_athos_bulcao_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Oscar Niemeyer",
+      "original_name": "Niemeyer",
+      "role": "Arquiteto.",
+      "slug": "oscar_niemeyer",
+      "works": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Congresso_do_Brasil.jpg/1280px-Congresso_do_Brasil.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "source": "https://pt.wikipedia.org/wiki/Palácio_do_Congresso_Nacional",
+          "title": "Palácio do Congresso Nacional",
+          "credit": "Projeto arquitetônico: Niemeyer · créditos da imagem na fonte",
+          "artist": "Niemeyer",
+          "asset": "pesq_niemeyer_01",
+          "dimensions": [
+            1280,
+            820
+          ],
+          "sha256": "97bff1e8eb4c7208ff35885e848093d60c12077745e789d5fa0b17fb0855ed1f",
+          "local_image": "img/pesq_niemeyer_01.jpg",
+          "local_thumb": "img/pesq_niemeyer_01_t.jpg"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Homologa%C3%A7%C3%A3o_do_tombamento_de_obras_do_Niemeyer_%2834321040524%29.jpg/1280px-Homologa%C3%A7%C3%A3o_do_tombamento_de_obras_do_Niemeyer_%2834321040524%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "source": "https://pt.wikipedia.org/wiki/Palácio_da_Alvorada",
+          "title": "Palácio da Alvorada",
+          "credit": "Projeto arquitetônico: Niemeyer · créditos da imagem na fonte",
+          "artist": "Niemeyer",
+          "asset": "pesq_niemeyer_02",
+          "dimensions": [
+            1280,
+            853
+          ],
+          "sha256": "971332896d9fff0838245ee64e1d4fbe0ab265d61fef73849ba54d39b1782bbb",
+          "local_image": "img/pesq_niemeyer_02.jpg",
+          "local_thumb": "img/pesq_niemeyer_02_t.jpg"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Contemporary_Art_Museum_in_Niteroi_City_4.jpg/1280px-Contemporary_Art_Museum_in_Niteroi_City_4.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "source": "https://pt.wikipedia.org/wiki/Museu_de_Arte_Contemporânea_de_Niterói",
+          "title": "Museu de Arte Contemporânea de Niterói",
+          "credit": "Projeto arquitetônico: Niemeyer · créditos da imagem na fonte",
+          "artist": "Niemeyer",
+          "asset": "pesq_niemeyer_03",
+          "dimensions": [
+            1280,
+            854
+          ],
+          "sha256": "b5d37c0fa370992d8c694a575f0c0cc510b6966cd2a4655b917909df867d815c",
+          "local_image": "img/pesq_niemeyer_03.jpg",
+          "local_thumb": "img/pesq_niemeyer_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Roberto Burle Marx",
+      "original_name": "Burle Marx",
+      "role": "Paisagista e artista plástico.",
+      "slug": "roberto_burle_marx",
+      "works": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Rio-Aterro-Flamengo-Gloria.jpg/1280px-Rio-Aterro-Flamengo-Gloria.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "source": "https://pt.wikipedia.org/wiki/Aterro_do_Flamengo",
+          "title": "Aterro do Flamengo",
+          "credit": "Projeto paisagístico: Burle Marx · créditos da imagem na fonte",
+          "artist": "Burle Marx",
+          "asset": "pesq_burle_marx_01",
+          "dimensions": [
+            1280,
+            876
+          ],
+          "sha256": "75f30a5173abe0532160be750dbe3cec2a4c1652c4dcdbc682bf6af23c12aaeb",
+          "local_image": "img/pesq_burle_marx_01.jpg",
+          "local_thumb": "img/pesq_burle_marx_01_t.jpg"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/S%C3%ADtio_Roberto_Burle_Marx_08.jpg/1280px-S%C3%ADtio_Roberto_Burle_Marx_08.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "source": "https://pt.wikipedia.org/wiki/Sítio_Roberto_Burle_Marx",
+          "title": "Sítio Roberto Burle Marx",
+          "credit": "Projeto paisagístico: Burle Marx · créditos da imagem na fonte",
+          "artist": "Burle Marx",
+          "asset": "pesq_burle_marx_02",
+          "dimensions": [
+            1280,
+            853
+          ],
+          "sha256": "5f4249468b8123c2ac6d861eb8ea31a978634642c2d1358f421b0890a5e60eda",
+          "local_image": "img/pesq_burle_marx_02.jpg",
+          "local_thumb": "img/pesq_burle_marx_02_t.jpg"
+        },
+        {
+          "url": "https://algomais.com/wp-content/uploads/2022/12/Praca-Casa-Forte_.jpg",
+          "source": "https://algomais.com/5-fotos-das-pracas-de-burle-marx-no-recife-antigamente-2/",
+          "title": "Praça de Casa Forte · registro histórico",
+          "credit": "Projeto paisagístico: Roberto Burle Marx · reprodução: Revista Algomais · crédito fotográfico na fonte",
+          "artist": "Burle Marx",
+          "asset": "pesq_burle_marx_03",
+          "dimensions": [
+            1280,
+            787
+          ],
+          "sha256": "599c828849e75c8fdd0b1cfa15eb24f9928fb258bcb7d19f4c1d045930522262",
+          "local_image": "img/pesq_burle_marx_03.jpg",
+          "local_thumb": "img/pesq_burle_marx_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Alberto Pitta",
+      "original_name": "Alberto Pitta",
+      "role": "Artista visual e designer têxtil; cria estampas afro-baianas.",
+      "slug": "alberto_pitta",
+      "works": [
+        {
+          "url": "https://paulodarzegaleria.com.br/wp-content/uploads/2023/01/17-alberto-pitta-jpg.jpg",
+          "source": "https://paulodarzegaleria.com.br/exposicoes/alberto-pitta/",
+          "title": "Obra 1 · exposição na Paulo Darzé",
+          "credit": "Alberto Pitta · Paulo Darzé Galeria · títulos individuais a conferir",
+          "artist": "Alberto Pitta",
+          "asset": "pesq_alberto_pitta_01",
+          "dimensions": [
+            3084,
+            4452
+          ],
+          "sha256": "d09191ba1dacf1d0634ee9d0c28573f9b49a9017d202c263d7d17ccd4b5f16ee",
+          "local_image": "img/pesq_alberto_pitta_01.jpg",
+          "local_thumb": "img/pesq_alberto_pitta_01_t.jpg"
+        },
+        {
+          "url": "https://paulodarzegaleria.com.br/wp-content/uploads/2023/01/19-alberto-pitta-jpg.jpg",
+          "source": "https://paulodarzegaleria.com.br/exposicoes/alberto-pitta/",
+          "title": "Obra 2 · exposição na Paulo Darzé",
+          "credit": "Alberto Pitta · Paulo Darzé Galeria · títulos individuais a conferir",
+          "artist": "Alberto Pitta",
+          "asset": "pesq_alberto_pitta_02",
+          "dimensions": [
+            3102,
+            3288
+          ],
+          "sha256": "b21baf2f03eed8a07f2bdf53ba9595a3c470c0cbf32e0226ee923823c554443f",
+          "local_image": "img/pesq_alberto_pitta_02.jpg",
+          "local_thumb": "img/pesq_alberto_pitta_02_t.jpg"
+        },
+        {
+          "url": "https://paulodarzegaleria.com.br/wp-content/uploads/2023/01/23-alberto-pitta-jpg.jpg",
+          "source": "https://paulodarzegaleria.com.br/exposicoes/alberto-pitta/",
+          "title": "Obra 3 · exposição na Paulo Darzé",
+          "credit": "Alberto Pitta · Paulo Darzé Galeria · títulos individuais a conferir",
+          "artist": "Alberto Pitta",
+          "asset": "pesq_alberto_pitta_03",
+          "dimensions": [
+            3300,
+            4560
+          ],
+          "sha256": "703dbfdef24c7b073ff2122c548f8f50b322d63d646d0d429d76e18868b49a17",
+          "local_image": "img/pesq_alberto_pitta_03.jpg",
+          "local_thumb": "img/pesq_alberto_pitta_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Jarbas Oliveira",
+      "original_name": "Jarbas Oliveira",
+      "role": "Fotógrafo e fotojornalista.",
+      "slug": "jarbas_oliveira",
+      "works": [
+        {
+          "url": "https://www.ce.gov.br/wp-content/uploads/2023/10/Expo-1.jpg",
+          "source": "https://www.ce.gov.br/2023/10/24/cegas-comemora-30-anos-com-a-exposicao-legado-dos-mestres/",
+          "title": "Legado dos Mestres · fotografia 1",
+          "credit": "Jarbas Oliveira · divulgação da exposição Legado dos Mestres",
+          "artist": "Jarbas Oliveira",
+          "asset": "pesq_jarbas_oliveira_01",
+          "dimensions": [
+            933,
+            1600
+          ],
+          "sha256": "56cd6b0868e56ca7c3beb5614120579aa5c452f346f2b0119dbe752d37c98283",
+          "local_image": "img/pesq_jarbas_oliveira_01.jpg",
+          "local_thumb": "img/pesq_jarbas_oliveira_01_t.jpg"
+        },
+        {
+          "url": "https://www.ceara.gov.br/wp-content/uploads/2023/10/Expoo-2.jpg",
+          "source": "https://www.ce.gov.br/2023/10/24/cegas-comemora-30-anos-com-a-exposicao-legado-dos-mestres/",
+          "title": "Legado dos Mestres · fotografia 2",
+          "credit": "Jarbas Oliveira · divulgação da exposição Legado dos Mestres",
+          "artist": "Jarbas Oliveira",
+          "asset": "pesq_jarbas_oliveira_02",
+          "dimensions": [
+            933,
+            1600
+          ],
+          "sha256": "522e4c91691523d2574754e7dc8d79ec99b4933fc98a67913df78225f938421e",
+          "local_image": "img/pesq_jarbas_oliveira_02.jpg",
+          "local_thumb": "img/pesq_jarbas_oliveira_02_t.jpg"
+        },
+        {
+          "url": "https://www.fwa.org.br/wp-content/uploads/elementor/thumbs/legado-dos-mestres-4-p6ej1ymxq5e34oq85fdvfllft9qn8q14zx1jjdw02a.jpg",
+          "source": "https://www.fwa.org.br/o-destino-dos-mestres/",
+          "title": "Legado dos Mestres · fotografia 3",
+          "credit": "Jarbas Oliveira · reprodução: Fundação Waldemar Alcântara",
+          "artist": "Jarbas Oliveira",
+          "asset": "pesq_jarbas_oliveira_03",
+          "dimensions": [
+            767,
+            501
+          ],
+          "sha256": "981ea43e5008e77f5ead5e85ad248b4459074a32af29ea4fe17f34f4c4e5a65a",
+          "local_image": "img/pesq_jarbas_oliveira_03.jpg",
+          "local_thumb": "img/pesq_jarbas_oliveira_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "TIBICO Brasil",
+      "original_name": "TIBICO Brasil",
+      "role": "Fotógrafo, cineasta e produtor audiovisual.",
+      "slug": "tibico_brasil",
+      "works": [
+        {
+          "url": "https://fotic.com.br/img.php?i=ZQtn+Jg1AUCJyhHG1nqpudxFlxcUvWqiFq7f4Gy7LA/ofvnPiy1KLdMIYG+zoHq6",
+          "source": "https://fotic.com.br/tibicobrasil/album_view/40eeba36a52291238d1e0",
+          "title": "Canoa Veloz · fotografia 1",
+          "credit": "Tibico Brasil · galeria Canoa Veloz / Fotic",
+          "artist": "TIBICO Brasil",
+          "asset": "pesq_tibico_brasil_01",
+          "dimensions": [
+            1024,
+            813
+          ],
+          "sha256": "dbe2c0a06fdcaad188077190bc395ab0870d2e634ea651a348d2460784fc96cf",
+          "local_image": "img/pesq_tibico_brasil_01.jpg",
+          "local_thumb": "img/pesq_tibico_brasil_01_t.jpg"
+        },
+        {
+          "url": "https://fotic.com.br/img.php?i=Rgp4C7r6OIwUsr7QMXiluw6zAfMaBmCNjV4l6YJQay2N3QBD4zJowHep4qsRzxnU",
+          "source": "https://fotic.com.br/tibicobrasil/album_view/40eeba36a52291238d1e0",
+          "title": "Canoa Veloz · fotografia 2",
+          "credit": "Tibico Brasil · galeria Canoa Veloz / Fotic",
+          "artist": "TIBICO Brasil",
+          "asset": "pesq_tibico_brasil_02",
+          "dimensions": [
+            1024,
+            683
+          ],
+          "sha256": "f97fc19ccf432ef30afb251a98405b834bae927c2cead7883d4db3628596e72d",
+          "local_image": "img/pesq_tibico_brasil_02.jpg",
+          "local_thumb": "img/pesq_tibico_brasil_02_t.jpg"
+        },
+        {
+          "url": "https://fotic.com.br/img.php?i=HgW8besNpfBSbfUw95GfG8VpigCre6V5n8cWBQgc2vMsEUQJ/FT58yv9XzztPqGP",
+          "source": "https://fotic.com.br/tibicobrasil/album_view/40eeba36a52291238d1e0",
+          "title": "Canoa Veloz · fotografia 3",
+          "credit": "Tibico Brasil · galeria Canoa Veloz / Fotic",
+          "artist": "TIBICO Brasil",
+          "asset": "pesq_tibico_brasil_03",
+          "dimensions": [
+            1024,
+            682
+          ],
+          "sha256": "b837617d1ddb60885ca6de2512861ae1ef1cd6f078c7fe8095393f81afab4e88",
+          "local_image": "img/pesq_tibico_brasil_03.jpg",
+          "local_thumb": "img/pesq_tibico_brasil_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Paulo Desana",
+      "original_name": "Paulo Desana",
+      "role": "Fotógrafo e artista audiovisual indígena.",
+      "slug": "paulo_desana",
+      "works": [
+        {
+          "url": "https://www.obrasdarte.com/wp-content/uploads/2021/04/Paulo_Desana_Manoel_Lima_2_H.60.jpg",
+          "source": "https://www.obrasdarte.com/fotografo-indigena-revelacao-paulo-desana-participa-de-exposicao-online/",
+          "title": "Manoel Lima · Pamürimasa",
+          "credit": "Paulo Desana · série Pamürimasa (Os Espíritos da Transformação)",
+          "artist": "Paulo Desana",
+          "asset": "pesq_paulo_desana_01",
+          "dimensions": [
+            1200,
+            674
+          ],
+          "sha256": "070e0ae19d1839da51a0abd047e3bb1f7923a5dd00c7fff6ac1010433faa531c",
+          "local_image": "img/pesq_paulo_desana_01.jpg",
+          "local_thumb": "img/pesq_paulo_desana_01_t.jpg"
+        },
+        {
+          "url": "https://www.obrasdarte.com/wp-content/uploads/2021/05/Paulo_Desana_Carmem_Figueiredo_Alves_L.100.jpg",
+          "source": "https://www.obrasdarte.com/fotografo-indigena-revelacao-paulo-desana-participa-de-exposicao-online/",
+          "title": "Carmem Figueiredo Alves · Pamürimasa",
+          "credit": "Paulo Desana · série Pamürimasa (Os Espíritos da Transformação)",
+          "artist": "Paulo Desana",
+          "asset": "pesq_paulo_desana_02",
+          "dimensions": [
+            674,
+            1200
+          ],
+          "sha256": "36c248f85b0c8217b8d594ac52ca715552e729b14ffbd94d73ea4740ecc7d1b5",
+          "local_image": "img/pesq_paulo_desana_02.jpg",
+          "local_thumb": "img/pesq_paulo_desana_02_t.jpg"
+        },
+        {
+          "url": "https://www.obrasdarte.com/wp-content/uploads/2021/05/Paulo_Desana_Herculino_H.60.jpg",
+          "source": "https://www.obrasdarte.com/fotografo-indigena-revelacao-paulo-desana-participa-de-exposicao-online/",
+          "title": "Herculino · Pamürimasa",
+          "credit": "Paulo Desana · série Pamürimasa (Os Espíritos da Transformação)",
+          "artist": "Paulo Desana",
+          "asset": "pesq_paulo_desana_03",
+          "dimensions": [
+            674,
+            1200
+          ],
+          "sha256": "dac35470d393b750aae31e9c4742fc4973323345d63220c6c6e50bb44a4dca54",
+          "local_image": "img/pesq_paulo_desana_03.jpg",
+          "local_thumb": "img/pesq_paulo_desana_03_t.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Lia de Itamaracá",
+      "original_name": "Lia de Itamaracá",
+      "role": "Cantora, compositora e mestra da ciranda.",
+      "slug": "lia_de_itamaraca",
+      "works": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1c/16/3f/1c163f5f-161f-434c-8160-2cc0dc143c8f/cover.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/br/album/ciranda-sem-fim/1484544582?uo=4",
+          "title": "Ciranda Sem Fim · capa do álbum",
+          "credit": "Lia de Itamaracá · ℗ 2019 Somax",
+          "artist": "Lia de Itamaracá",
+          "asset": "pesq_lia_de_itamaraca_01",
+          "dimensions": [
+            600,
+            600
+          ],
+          "sha256": "faaa5d0758c929fc386cacd36a96a31ad87f9c20e5dfad4e9b748b1c6af54f77",
+          "local_image": "img/pesq_lia_de_itamaraca_01.jpg",
+          "local_thumb": "img/pesq_lia_de_itamaraca_01_t.jpg"
+        },
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/59/80/21/mzi.ehkpclia.jpg/600x600bb.jpg",
+          "source": "https://music.apple.com/br/album/eu-sou-lia/387005293?uo=4",
+          "title": "Eu Sou Lia · capa do álbum",
+          "credit": "Lia de Itamaracá · ℗ 2000, Arion",
+          "artist": "Lia de Itamaracá",
+          "asset": "pesq_lia_de_itamaraca_02",
+          "dimensions": [
+            600,
+            600
+          ],
+          "sha256": "03ba3f7c3d0b73a80b90ef041d858793119dedb6fe3544c57cfd69f04cb610c4",
+          "local_image": "img/pesq_lia_de_itamaraca_02.jpg",
+          "local_thumb": "img/pesq_lia_de_itamaraca_02_t.jpg"
+        },
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/32/80/ef/3280ef8c-df49-0558-38dd-e462b0a98eb4/5063072604878.png/600x600bb.jpg",
+          "source": "https://music.apple.com/br/album/ciranda-de-ritmos/1655208395?uo=4",
+          "title": "Ciranda de Ritmos · capa do álbum",
+          "credit": "Lia de Itamaracá · ℗ 2022 Boia Fria Produções",
+          "artist": "Lia de Itamaracá",
+          "asset": "pesq_lia_de_itamaraca_03",
+          "dimensions": [
+            600,
+            600
+          ],
+          "sha256": "d26f06fb8479d234c9c52ae37ede1f8cbe294c37075a0087cc4f9536b0ee342b",
+          "local_image": "img/pesq_lia_de_itamaraca_03.jpg",
+          "local_thumb": "img/pesq_lia_de_itamaraca_03_t.jpg"
+        }
+      ]
+    }
+  ],
+  "new_references": 142,
+  "researched_artists": 48,
+  "existing_artists": 10,
+  "pending_identification": "Riam Fontenele; possível Rian Fontenele, sem confirmação",
+  "usage_status": "Referências de pesquisa; autorizações não inferidas da disponibilidade pública.",
+  "pending_selection": [
+    "Marcos Chaves · aguardar o Batman sugerir as obras."
+  ],
+  "interlude_only": [
+    "Tom Zé",
+    "Toni Bellotto"
+  ],
+  "publication_status": "Versão autorizada para publicação pela Tati em 08/12/2026."
+}

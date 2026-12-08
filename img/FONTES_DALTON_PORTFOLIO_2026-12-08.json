@@ -1,0 +1,62 @@
+[
+  {
+    "file": "/private/tmp/dp_zeferina_2018.jpg",
+    "img": "dp_zeferina_2018",
+    "title": "Zeferina",
+    "year": 2018,
+    "credit": "Paulo Rezende",
+    "page": 3,
+    "width": 536,
+    "height": 732
+  },
+  {
+    "file": "/private/tmp/dp_tereza_benguela_2024.jpg",
+    "img": "dp_tereza_benguela_2024",
+    "title": "Tereza de Benguela",
+    "year": 2024,
+    "credit": "Paulo Rezende",
+    "page": 6,
+    "width": 709,
+    "height": 1063
+  },
+  {
+    "file": "/private/tmp/dp_na_agotime_2024.jpg",
+    "img": "dp_na_agotime_2024",
+    "title": "Nã Agotimé",
+    "year": 2024,
+    "credit": "Paulo Rezende",
+    "page": 8,
+    "width": 709,
+    "height": 1063
+  },
+  {
+    "file": "/private/tmp/dp_chico_rei_2024.jpg",
+    "img": "dp_chico_rei_2024",
+    "title": "Chico Rei",
+    "year": 2024,
+    "credit": "Paulo Rezende",
+    "page": 10,
+    "width": 709,
+    "height": 1063
+  },
+  {
+    "file": "/private/tmp/dp_rainha_nzinga_2024.jpg",
+    "img": "dp_rainha_nzinga_2024",
+    "title": "Rainha Nzinga",
+    "year": 2024,
+    "credit": "Paulo Rezende",
+    "page": 13,
+    "width": 709,
+    "height": 1063
+  },
+  {
+    "file": "/private/tmp/dp_dandara_2020.jpg",
+    "img": "dp_dandara_2020",
+    "title": "Dandara",
+    "year": 2020,
+    "credit": "Joerg Lohse",
+    "page": 20,
+    "width": 563,
+    "height": 744
+  }
+]
