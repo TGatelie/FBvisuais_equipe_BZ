@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-08",
+  "source": "Fotos fornecidas pela Tati neste chat; identidades e correspondências confirmadas por ela.",
+  "layout": "Miniaturas circulares de 72 px. Originais preservados; enquadramento feito apenas no CSS.",
+  "photos": [
+    {
+      "name": "Letícia Pantoja",
+      "foto": "equipe_leticia_pantoja.png",
+      "fotoRecorte": {
+        "x": 89,
+        "y": 46,
+        "d": 240,
+        "w": 402,
+        "h": 380
+      }
+    },
+    {
+      "name": "Grazzi",
+      "foto": "equipe_grazzi.png",
+      "fotoRecorte": {
+        "x": 72,
+        "y": 24,
+        "d": 240,
+        "w": 402,
+        "h": 366
+      }
+    },
+    {
+      "name": "Caio",
+      "foto": "equipe_caio.png",
+      "fotoRecorte": {
+        "x": 39,
+        "y": 38,
+        "d": 240,
+        "w": 312,
+        "h": 388
+      }
+    },
+    {
+      "name": "Duda",
+      "foto": "equipe_duda.png",
+      "fotoRecorte": {
+        "x": 75,
+        "y": 24,
+        "d": 240,
+        "w": 416,
+        "h": 384
+      }
+    },
+    {
+      "name": "João",
+      "foto": "equipe_joao.png",
+      "fotoRecorte": {
+        "x": 61,
+        "y": 50,
+        "d": 240,
+        "w": 402,
+        "h": 398
+      }
+    },
+    {
+      "name": "Sarah Ahab",
+      "foto": "equipe_sarah_ahab.png",
+      "fotoRecorte": {
+        "x": 73,
+        "y": 50,
+        "d": 240,
+        "w": 394,
+        "h": 400
+      }
+    },
+    {
+      "name": "Nado",
+      "foto": "equipe_nado.png",
+      "fotoRecorte": {
+        "x": 81,
+        "y": 66,
+        "d": 240,
+        "w": 384,
+        "h": 412
+      }
+    },
+    {
+      "name": "Bebeto",
+      "foto": "equipe_bebeto.png",
+      "fotoRecorte": {
+        "x": 121,
+        "y": 42,
+        "d": 240,
+        "w": 476,
+        "h": 382
+      }
+    },
+    {
+      "name": "Camila",
+      "foto": "equipe_camila.png",
+      "fotoRecorte": {
+        "x": 79,
+        "y": 56,
+        "d": 240,
+        "w": 368,
+        "h": 398
+      }
+    },
+    {
+      "name": "B Leite",
+      "foto": "equipe_b_leite.png",
+      "fotoRecorte": {
+        "x": 44,
+        "y": 41,
+        "d": 240,
+        "w": 332,
+        "h": 384
+      }
+    },
+    {
+      "name": "Batman Zavareze",
+      "foto": "equipe_batman.png",
+      "fotoRecorte": {
+        "x": 115,
+        "y": 64,
+        "d": 240,
+        "w": 434,
+        "h": 388
+      }
+    },
+    {
+      "name": "Mila",
+      "foto": "equipe_mila.png",
+      "fotoRecorte": {
+        "x": 59,
+        "y": 58,
+        "d": 240,
+        "w": 354,
+        "h": 396
+      }
+    },
+    {
+      "name": "Tatiane",
+      "foto": "equipe_tatiane.png",
+      "fotoRecorte": {
+        "x": 98,
+        "y": 103,
+        "d": 240,
+        "w": 462,
+        "h": 440
+      }
+    },
+    {
+      "name": "Pedro",
+      "foto": "equipe_pedro.png",
+      "fotoRecorte": {
+        "x": 65,
+        "y": 36,
+        "d": 240,
+        "w": 388,
+        "h": 384
+      }
+    },
+    {
+      "name": "Warley Alves",
+      "foto": "equipe_warley_alves.png",
+      "fotoRecorte": {
+        "x": 96,
+        "y": 54,
+        "d": 240,
+        "w": 430,
+        "h": 394
+      }
+    },
+    {
+      "name": "Juliana Borges",
+      "foto": "equipe_juliana_borges.png",
+      "fotoRecorte": {
+        "x": 52,
+        "y": 86,
+        "d": 304,
+        "w": 396,
+        "h": 446
+      }
+    },
+    {
+      "name": "Rodrigo da Conceição",
+      "foto": "equipe_rodrigo_conceicao.png",
+      "fotoRecorte": {
+        "x": 179,
+        "y": 50,
+        "d": 240,
+        "w": 596,
+        "h": 392
+      }
+    },
+    {
+      "name": "Chico Abreu",
+      "foto": "equipe_chico_abreu.png",
+      "fotoRecorte": {
+        "x": 33,
+        "y": 38,
+        "d": 240,
+        "w": 300,
+        "h": 294
+      }
+    }
+  ],
+  "missing_named_photos": [
+    "Bodão",
+    "Bela",
+    "Taís",
+    "Álvaro Franca"
+  ],
+  "pending_slots": [
+    "Assistente de fotografia 1",
+    "Assistente de fotografia 2",
+    "Artista visual · nome 2"
+  ]
+}
