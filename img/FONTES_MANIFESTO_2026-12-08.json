@@ -1,0 +1,508 @@
+{
+  "date": "2026-12-08",
+  "total": 71,
+  "images": 69,
+  "pending": [
+    "Marcos Chaves",
+    "Riam Fontenele"
+  ],
+  "artists": [
+    {
+      "name": "Luiz Bering",
+      "asset": "lb01",
+      "batman": false,
+      "source": null,
+      "pending": null
+    },
+    {
+      "name": "Thiago Santos",
+      "asset": "ts01",
+      "batman": false,
+      "source": null,
+      "pending": null
+    },
+    {
+      "name": "Bea Machado",
+      "asset": "bm01",
+      "batman": true,
+      "source": null,
+      "pending": null
+    },
+    {
+      "name": "Samuel Macedo",
+      "asset": "sm06",
+      "batman": true,
+      "source": null,
+      "pending": null
+    },
+    {
+      "name": "Marilu Cruz",
+      "asset": "mc01",
+      "batman": false,
+      "source": null,
+      "pending": null
+    },
+    {
+      "name": "Marcela Bonfim",
+      "asset": "mb03",
+      "batman": false,
+      "source": null,
+      "pending": null
+    },
+    {
+      "name": "PV Dias",
+      "asset": "pv01",
+      "batman": false,
+      "source": null,
+      "pending": null
+    },
+    {
+      "name": "Denilson Baniwa",
+      "asset": "db01",
+      "batman": true,
+      "source": null,
+      "pending": null
+    },
+    {
+      "name": "Daiara Tukano",
+      "asset": "dt01",
+      "batman": false,
+      "source": null,
+      "pending": null
+    },
+    {
+      "name": "Tiago Santana",
+      "asset": "tsa01",
+      "batman": true,
+      "source": null,
+      "pending": null
+    },
+    {
+      "name": "Manuela Navas",
+      "asset": "mnv01",
+      "batman": false,
+      "source": null,
+      "pending": null
+    },
+    {
+      "name": "Mari Be",
+      "asset": "mbe01",
+      "batman": false,
+      "source": null,
+      "pending": null
+    },
+    {
+      "name": "Helen Salomão",
+      "asset": "hs01",
+      "batman": false,
+      "source": null,
+      "pending": null
+    },
+    {
+      "name": "Miguel Salvatore",
+      "asset": "msa01",
+      "batman": false,
+      "source": null,
+      "pending": null
+    },
+    {
+      "name": "Yan Carpenter",
+      "asset": "yc13",
+      "batman": false,
+      "source": null,
+      "pending": null
+    },
+    {
+      "name": "Dalton de Paula",
+      "asset": "dp_zeferina_2018",
+      "batman": true,
+      "source": null,
+      "pending": null
+    },
+    {
+      "name": "Álvaro Franca",
+      "asset": "pesq_alvaro_franca_01",
+      "batman": true,
+      "source": "https://www.ignant.com/2014/10/17/typewritten-portraits-by-alvaro-franca/",
+      "pending": null
+    },
+    {
+      "name": "Belisario Franca",
+      "asset": "v_dancas_brasileiras",
+      "batman": true,
+      "source": "https://www.giros.com.br/naoficcao/dancas-brasileiras/",
+      "pending": null
+    },
+    {
+      "name": "Christiane Jatahy",
+      "asset": "pesq_christiane_jatahy_01",
+      "batman": true,
+      "source": "https://christianejatahy.com/pt/category/teatro/",
+      "pending": null
+    },
+    {
+      "name": "Rafa Diniz",
+      "asset": "pesq_rafa_diniz_01",
+      "batman": true,
+      "source": "https://rafaddiniz.com/works/",
+      "pending": null
+    },
+    {
+      "name": "Deivyson Teixeira",
+      "asset": "pesq_deivyson_teixeira_01",
+      "batman": true,
+      "source": "https://terradaluzeditorial.com.br/acessiveis/verbo_ver_20200716_web_V1.pdf#page=17",
+      "pending": null
+    },
+    {
+      "name": "Ronaldo Fraga",
+      "asset": "pesq_ronaldo_fraga_01",
+      "batman": true,
+      "source": "https://spfw.com.br/desfile/ronaldo-fraga/",
+      "pending": null
+    },
+    {
+      "name": "Evandro Teixeira",
+      "asset": "pesq_evandro_teixeira_01",
+      "batman": true,
+      "source": "https://testemunhaocular.ims.com.br/fotografo-ims/evandro-teixeira/",
+      "pending": null
+    },
+    {
+      "name": "Augusto de Campos",
+      "asset": "pesq_augusto_de_campos_01",
+      "batman": true,
+      "source": "https://revistas.usp.br/comueduc/pt_BR/article/download/103636/103986/",
+      "pending": null
+    },
+    {
+      "name": "Arnaldo Antunes",
+      "asset": "v_arnaldo_circulares",
+      "batman": true,
+      "source": "img/v_arnaldo_circulares.mp4",
+      "pending": null
+    },
+    {
+      "name": "Labô Young",
+      "asset": "pesq_labo_young_01",
+      "batman": true,
+      "source": "https://ims.com.br/convida/labo-young/",
+      "pending": null
+    },
+    {
+      "name": "Araquém Alcântara",
+      "asset": "pesq_araquem_alcantara_01",
+      "batman": true,
+      "source": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/06/7430939-araquem-de-alcantara-faz-cronica-visual-da-beleza-e-da-devastacao-do-brasil.html",
+      "pending": null
+    },
+    {
+      "name": "Cao Guimarães",
+      "asset": "pesq_cao_guimaraes_01",
+      "batman": true,
+      "source": "https://www.premiopipa.com/pag/cao-guimaraes/",
+      "pending": null
+    },
+    {
+      "name": "Celso Oliveira",
+      "asset": "pesq_celso_oliveira_01",
+      "batman": true,
+      "source": "https://cofoto.com.br/",
+      "pending": null
+    },
+    {
+      "name": "Cildo Meireles",
+      "asset": "pesq_cildo_desvio_01",
+      "batman": true,
+      "source": "https://www.inhotim.org.br/item-do-acervo/desvio-para-o-vermelho/",
+      "pending": null
+    },
+    {
+      "name": "Eustáquio Neves",
+      "asset": "pesq_eustaquio_neves_01",
+      "batman": true,
+      "source": "https://galeriavermelho.com.br/artistas/eustaquio-neves/",
+      "pending": null
+    },
+    {
+      "name": "Luiz Braga",
+      "asset": "pesq_luiz_braga_01",
+      "batman": true,
+      "source": "https://galerialeme.com/artist/luiz-braga/",
+      "pending": null
+    },
+    {
+      "name": "Marcos Chaves",
+      "asset": null,
+      "batman": true,
+      "source": null,
+      "pending": "Aguardar o Batman sugerir as obras."
+    },
+    {
+      "name": "Rafa Bqueer",
+      "asset": "pesq_rafa_bqueer_01",
+      "batman": true,
+      "source": "https://www.premiopipa.com/rafa-bqueer/",
+      "pending": null
+    },
+    {
+      "name": "Rosângela Rennó",
+      "asset": "pesq_rosangela_renno_01",
+      "batman": true,
+      "source": "https://galeriavermelho.com.br/artistas/rosangela-renno/",
+      "pending": null
+    },
+    {
+      "name": "Mestre Júlio",
+      "asset": "manifesto_mestre_julio",
+      "batman": true,
+      "source": "https://mestrejuliosantos.com.br/",
+      "pending": null
+    },
+    {
+      "name": "Uýra Sodoma",
+      "asset": "pesq_uyra_sodoma_01",
+      "batman": true,
+      "source": "https://www.premiopipa.com/uyra/",
+      "pending": null
+    },
+    {
+      "name": "Rogério Reis",
+      "asset": "pesq_rogerio_reis_01",
+      "batman": true,
+      "source": "https://www.rogerioreis.com.br/na-lona",
+      "pending": null
+    },
+    {
+      "name": "Carlos Vergara",
+      "asset": "br_poder_vergara",
+      "batman": true,
+      "source": null,
+      "pending": null
+    },
+    {
+      "name": "Vik Muniz",
+      "asset": "pesq_vik_muniz_01",
+      "batman": true,
+      "source": "https://www.xippas.com/artists/vik-muniz/",
+      "pending": null
+    },
+    {
+      "name": "Riam Fontenele",
+      "asset": null,
+      "batman": true,
+      "source": null,
+      "pending": "Identificação a confirmar; obra ainda não selecionada."
+    },
+    {
+      "name": "Luiz Zerbini",
+      "asset": "pesq_luiz_zerbini_01",
+      "batman": true,
+      "source": "https://fdag.com.br/artistas/luiz-zerbini/obras/",
+      "pending": null
+    },
+    {
+      "name": "Abdias Nascimento",
+      "asset": "p_abdias_obra_masp",
+      "batman": true,
+      "source": null,
+      "pending": null
+    },
+    {
+      "name": "Elisa Mendes",
+      "asset": "pesq_elisa_mendes_01",
+      "batman": true,
+      "source": "https://olhave.com.br/2011/03/elisa-mendes/",
+      "pending": null
+    },
+    {
+      "name": "Hal Wildson",
+      "asset": "br_reutopia_hal",
+      "batman": true,
+      "source": null,
+      "pending": null
+    },
+    {
+      "name": "Luiz Antonio Simas",
+      "asset": "pesq_luiz_antonio_simas_01",
+      "batman": true,
+      "source": "https://luizantoniosimas.com.br/livros/",
+      "pending": null
+    },
+    {
+      "name": "Ernesto Neto",
+      "asset": "pesq_ernesto_neto_01",
+      "batman": true,
+      "source": "https://fdag.com.br/artistas/ernesto-neto/obras/",
+      "pending": null
+    },
+    {
+      "name": "Kuenan Mayu",
+      "asset": "pesq_kuenan_mayu_01",
+      "batman": true,
+      "source": "https://www.davidnolangallery.com/exhibitions/302-riverlines-chico-da-silva-joseca-yanomami-three-generations-of-amazonian-indigenous-artists/",
+      "pending": null
+    },
+    {
+      "name": "Mayara Ferrão",
+      "asset": "pesq_mayara_ferrao_01",
+      "batman": true,
+      "source": "https://www.vervegaleria.com/artistas/mayara-ferrao/",
+      "pending": null
+    },
+    {
+      "name": "Chico Albuquerque",
+      "asset": "pesq_chico_albuquerque_01",
+      "batman": true,
+      "source": "https://ims.com.br/titular-colecao/chico-albuquerque/",
+      "pending": null
+    },
+    {
+      "name": "Refik Anadol",
+      "asset": "pesq_refik_anadol_01",
+      "batman": true,
+      "source": "https://refikanadol.com/works/",
+      "pending": null
+    },
+    {
+      "name": "Jarbas Lopes",
+      "asset": "pesq_jarbas_lopes_01",
+      "batman": true,
+      "source": "https://www.luisastrina.com.br/exhibitions/294-jarbas-lopes-nome-ar/",
+      "pending": null
+    },
+    {
+      "name": "Mauricio Valladares",
+      "asset": "pesq_mauricio_valladares_01",
+      "batman": true,
+      "source": "https://www.lurixs.com/artist/mauricio-valladares",
+      "pending": null
+    },
+    {
+      "name": "Raul Mourão",
+      "asset": "pesq_raul_mourao_01",
+      "batman": true,
+      "source": "https://www.premiopipa.com/pag/raul-mourao/",
+      "pending": null
+    },
+    {
+      "name": "Cabelo",
+      "asset": "pesq_cabelo_01",
+      "batman": true,
+      "source": "https://www.premiopipa.com/cabelo/",
+      "pending": null
+    },
+    {
+      "name": "Walter Carvalho",
+      "asset": "pesq_walter_carvalho_01",
+      "batman": true,
+      "source": "https://pt.wikipedia.org/wiki/Central_do_Brasil_(filme)",
+      "pending": null
+    },
+    {
+      "name": "Fernanda Montenegro",
+      "asset": "pesq_fernanda_montenegro_01",
+      "batman": true,
+      "source": "https://pt.wikipedia.org/wiki/Central_do_Brasil_(filme)",
+      "pending": null
+    },
+    {
+      "name": "Glauber Rocha",
+      "asset": "pesq_glauber_rocha_01",
+      "batman": true,
+      "source": "https://pt.wikipedia.org/wiki/Deus_e_o_Diabo_na_Terra_do_Sol",
+      "pending": null
+    },
+    {
+      "name": "Dona Onete",
+      "asset": "pesq_dona_onete_01",
+      "batman": true,
+      "source": "https://music.apple.com/br/album/banzeiro/1122830762?uo=4",
+      "pending": null
+    },
+    {
+      "name": "Eduardo Coutinho",
+      "asset": "pesq_eduardo_coutinho_01",
+      "batman": true,
+      "source": "https://pt.wikipedia.org/wiki/Cabra_Marcado_para_Morrer",
+      "pending": null
+    },
+    {
+      "name": "Cazuza",
+      "asset": "pesq_cazuza_01",
+      "batman": true,
+      "source": "https://music.apple.com/br/album/ideologia/1442274659?uo=4",
+      "pending": null
+    },
+    {
+      "name": "Almir Mavignier",
+      "asset": "pesq_almir_mavignier_01",
+      "batman": true,
+      "source": "https://www.mavignier.com/permutationen.html",
+      "pending": null
+    },
+    {
+      "name": "Aloísio Magalhães",
+      "asset": "pesq_aloisio_magalhaes_01",
+      "batman": true,
+      "source": "https://www.itaucultural.org.br/ocupacao/aloisio-magalhaes/cartemas/",
+      "pending": null
+    },
+    {
+      "name": "Athos Bulcão",
+      "asset": "pesq_athos_bulcao_01",
+      "batman": true,
+      "source": "https://fundathos.org.br/abreGaleria.php?idgal=86",
+      "pending": null
+    },
+    {
+      "name": "Oscar Niemeyer",
+      "asset": "pesq_niemeyer_01",
+      "batman": true,
+      "source": "https://pt.wikipedia.org/wiki/Palácio_do_Congresso_Nacional",
+      "pending": null
+    },
+    {
+      "name": "Roberto Burle Marx",
+      "asset": "pesq_burle_marx_01",
+      "batman": true,
+      "source": "https://pt.wikipedia.org/wiki/Aterro_do_Flamengo",
+      "pending": null
+    },
+    {
+      "name": "Alberto Pitta",
+      "asset": "pesq_alberto_pitta_01",
+      "batman": true,
+      "source": "https://paulodarzegaleria.com.br/exposicoes/alberto-pitta/",
+      "pending": null
+    },
+    {
+      "name": "Jarbas Oliveira",
+      "asset": "pesq_jarbas_oliveira_01",
+      "batman": true,
+      "source": "https://www.ce.gov.br/2023/10/24/cegas-comemora-30-anos-com-a-exposicao-legado-dos-mestres/",
+      "pending": null
+    },
+    {
+      "name": "TIBICO Brasil",
+      "asset": "pesq_tibico_brasil_01",
+      "batman": true,
+      "source": "https://fotic.com.br/tibicobrasil/album_view/40eeba36a52291238d1e0",
+      "pending": null
+    },
+    {
+      "name": "Paulo Desana",
+      "asset": "pesq_paulo_desana_01",
+      "batman": true,
+      "source": "https://www.obrasdarte.com/fotografo-indigena-revelacao-paulo-desana-participa-de-exposicao-online/",
+      "pending": null
+    },
+    {
+      "name": "Lia de Itamaracá",
+      "asset": "pesq_lia_de_itamaraca_01",
+      "batman": true,
+      "source": "https://music.apple.com/br/album/ciranda-sem-fim/1484544582?uo=4",
+      "pending": null
+    }
+  ]
+}
