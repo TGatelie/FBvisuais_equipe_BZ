@@ -1,0 +1,839 @@
+{
+  "titulo": "Interlúdio 3 · Pérola Negra · Personalidades sugeridas pelo Batman",
+  "quantidade": 27,
+  "retratos": [
+    {
+      "name": "Flávia Oliveira",
+      "image_or_page": "https://ogimg.infoglobo.com.br/in/24466941-0fc-781/FT1086A/88389510_especial-racismoespecial-sobre-racismo-no-GLOBO-Flavia-Oliveira.jpg",
+      "reference": "[O Globo](https://oglobo.globo.com/brasil/morreu-porque-era-filho-da-empregada-24466947)",
+      "links": [
+        [
+          "Imagem",
+          "https://ogimg.infoglobo.com.br/in/24466941-0fc-781/FT1086A/88389510_especial-racismoespecial-sobre-racismo-no-GLOBO-Flavia-Oliveira.jpg"
+        ],
+        [
+          "O Globo",
+          "https://oglobo.globo.com/brasil/morreu-porque-era-filho-da-empregada-24466947"
+        ]
+      ],
+      "is_page": false,
+      "slug": "flavia_oliveira",
+      "image_url": "https://ogimg.infoglobo.com.br/in/24466941-0fc-781/FT1086A/88389510_especial-racismoespecial-sobre-racismo-no-GLOBO-Flavia-Oliveira.jpg",
+      "content_type": "image/jpeg",
+      "dimensions": [
+        1086,
+        652
+      ],
+      "raw_sha256": "7f59e10804855d107fdd4408c42e56866ee05ff1ba88d3880638cd0b495944ce",
+      "image_format": "JPEG",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/flavia_oliveira.jpeg",
+      "local_original": "originais/flavia_oliveira.jpeg",
+      "local_web": "flavia_oliveira.jpg",
+      "source_page": "https://oglobo.globo.com/brasil/morreu-porque-era-filho-da-empregada-24466947",
+      "credit": "Crédito fotográfico a confirmar",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Milton Santos",
+      "image_or_page": "https://www.portaltela.com/s.01k8r8f7wx8pm/2026/05/1_milton-santos-100-anos-geografo-negro-teorizou-sobre-desigualdades03-66511085.jpg",
+      "reference": "Portal Tela",
+      "links": [
+        [
+          "Imagem",
+          "https://www.portaltela.com/s.01k8r8f7wx8pm/2026/05/1_milton-santos-100-anos-geografo-negro-teorizou-sobre-desigualdades03-66511085.jpg"
+        ]
+      ],
+      "is_page": false,
+      "slug": "milton_santos",
+      "image_url": "https://www.portaltela.com/s.01k8r8f7wx8pm/2026/05/1_milton-santos-100-anos-geografo-negro-teorizou-sobre-desigualdades03-66511085.jpg",
+      "content_type": "image/jpeg",
+      "dimensions": [
+        796,
+        448
+      ],
+      "raw_sha256": "f9209d2ab24cc7db62a1b620edbcb5922f02c84452920d3875ec1bf5b1ed968a",
+      "image_format": "JPEG",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/milton_santos.jpeg",
+      "local_original": "originais/milton_santos.jpeg",
+      "local_web": "milton_santos.jpg",
+      "source_page": "https://www.portaltela.com/s.01k8r8f7wx8pm/2026/05/1_milton-santos-100-anos-geografo-negro-teorizou-sobre-desigualdades03-66511085.jpg",
+      "credit": "Crédito fotográfico a confirmar",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Mãe Bernadete",
+      "image_or_page": "https://www.socioambiental.org/noticias-socioambientais/mae-bernadete-pacifico-e-assassinada-e-movimento-quilombola-cobra-por",
+      "reference": "Instituto Socioambiental",
+      "links": [
+        [
+          "Página com fotografia",
+          "https://www.socioambiental.org/noticias-socioambientais/mae-bernadete-pacifico-e-assassinada-e-movimento-quilombola-cobra-por"
+        ]
+      ],
+      "is_page": true,
+      "slug": "mae_bernadete",
+      "status": "downloaded",
+      "image_url": "https://i0.wp.com/almapreta.com.br/images/2025/03/Provas-no-caso-Mae-Bernadete-sao-validadas-e-STF-mantem-condenacao-por-posse-ilegal-de-armas.jpg?fit=1040%2C780&ssl=1",
+      "source_page": "https://almapreta.com.br/sessao/cotidiano/conaq-critica-soltura-de-acusado-de-envolvimento-na-morte-de-mae-bernadete/",
+      "credit": "Henrique Duarte / Instituto Socioambiental",
+      "dimensions": [
+        1040,
+        780
+      ],
+      "raw_file": "/private/tmp/fb_personalidades3/raw/mae_bernadete.jpeg",
+      "raw_sha256": "9df8cc64c1f26b857c29e5e64bda728817f42d7edd698c7a3921adf3b5fe4505",
+      "local_original": "originais/mae_bernadete.jpeg",
+      "local_web": "mae_bernadete.jpg",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Zumbi dos Palmares",
+      "image_or_page": "https://vanderloubet.com.br/deputado/storage/2018/11/foto-2018-11-20-zumbi-palmares.jpg",
+      "reference": "[Sesc — Herói sem rosto](https://portal.sescsp.org.br/online/artigo/9580_HEROI%2BSEM%2BROSTO). Atribuição da obra a conferir. Não é fotografia histórica.",
+      "links": [
+        [
+          "Representação artística",
+          "https://vanderloubet.com.br/deputado/storage/2018/11/foto-2018-11-20-zumbi-palmares.jpg"
+        ],
+        [
+          "Sesc — Herói sem rosto",
+          "https://portal.sescsp.org.br/online/artigo/9580_HEROI%2BSEM%2BROSTO"
+        ]
+      ],
+      "is_page": false,
+      "slug": "zumbi_dos_palmares",
+      "status": "downloaded",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Ant%C3%B4nio_Parreiras_-_Zumbi.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ant%C3%B4nio_Parreiras_-_Zumbi.jpg",
+      "credit": "Antônio Parreiras · Zumbi (1927) · Museu Antônio Parreiras",
+      "dimensions": [
+        713,
+        960
+      ],
+      "raw_file": "/private/tmp/fb_personalidades3/raw/zumbi_dos_palmares.jpeg",
+      "raw_sha256": "c7e38bc7f5bd3cd4e5491d38fea53fb2817246787a1556c89ba5e072e4592955",
+      "fallback_from": "https://vanderloubet.com.br/deputado/storage/2018/11/foto-2018-11-20-zumbi-palmares.jpg",
+      "local_original": "originais/zumbi_dos_palmares.jpeg",
+      "local_web": "zumbi_dos_palmares.jpg",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Zózimo Bulbul",
+      "image_or_page": "https://oglobo.globo.com/cultura/filmes/cinema-negro-do-brasil-destaque-no-festival-de-roterda-com-filmes-sem-estereotipos-23406802",
+      "reference": "O Globo. Nome a confirmar com a curadoria.",
+      "links": [
+        [
+          "Frame de Alma no Olho / reportagem",
+          "https://oglobo.globo.com/cultura/filmes/cinema-negro-do-brasil-destaque-no-festival-de-roterda-com-filmes-sem-estereotipos-23406802"
+        ]
+      ],
+      "is_page": true,
+      "slug": "zozimo_bulbul",
+      "page_title": "\n           Cinema negro do Brasil é destaque no Festival de Roterdã com filmes sem estereótipos - Jornal O Globo\n          ",
+      "og_candidates": [
+        "https://ogimg.infoglobo.com.br/in/23406797-fc6-e19/FT1086A/760/80811948_SCCena-de-Alma-no-olho-filme-na-mostra-Soul-in-the-eye-no-Festival-de-Roterda.jpg",
+        "https://ogimg.infoglobo.com.br/in/23406797-fc6-e19/FT631A/80811948_SCCena-de-Alma-no-olho-filme-na-mostra-Soul-in-the-eye-no-Festival-de-Roterda.jpg"
+      ],
+      "image_url": "https://ogimg.infoglobo.com.br/in/23406797-fc6-e19/FT1086A/760/80811948_SCCena-de-Alma-no-olho-filme-na-mostra-Soul-in-the-eye-no-Festival-de-Roterda.jpg",
+      "content_type": "image/jpeg",
+      "dimensions": [
+        1265,
+        760
+      ],
+      "raw_sha256": "3c97465ae0f3b0a3274ffd5e94ea6875d8ca562b206ed43d8da00a192842b429",
+      "image_format": "JPEG",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/zozimo_bulbul.jpeg",
+      "local_original": "originais/zozimo_bulbul.jpeg",
+      "local_web": "zozimo_bulbul.jpg",
+      "source_page": "https://oglobo.globo.com/cultura/filmes/cinema-negro-do-brasil-destaque-no-festival-de-roterda-com-filmes-sem-estereotipos-23406802",
+      "credit": "Frame de Alma no Olho, de Zózimo Bulbul · Divulgação / O Globo",
+      "provisional": true,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Milton Gonçalves",
+      "image_or_page": "https://conteudo.imguol.com.br/c/entretenimento/66/2022/06/03/o-ator-milton-goncalves-em-2017-1654290004844_v2_750x1000.jpg",
+      "reference": "[UOL Ecoa](https://www.uol.com.br/ecoa/amp-stories/5-destaques-da-carreira-de-milton-goncalves-para-a-representatividade-negra/)",
+      "links": [
+        [
+          "Imagem",
+          "https://conteudo.imguol.com.br/c/entretenimento/66/2022/06/03/o-ator-milton-goncalves-em-2017-1654290004844_v2_750x1000.jpg"
+        ],
+        [
+          "UOL Ecoa",
+          "https://www.uol.com.br/ecoa/amp-stories/5-destaques-da-carreira-de-milton-goncalves-para-a-representatividade-negra/"
+        ]
+      ],
+      "is_page": false,
+      "slug": "milton_goncalves",
+      "image_url": "https://conteudo.imguol.com.br/c/entretenimento/66/2022/06/03/o-ator-milton-goncalves-em-2017-1654290004844_v2_750x1000.jpg",
+      "content_type": "image/jpeg",
+      "dimensions": [
+        750,
+        1000
+      ],
+      "raw_sha256": "d9d0e093cc49e6fa959bc622be3b71818698c479ec75374b18709bff77e6e2a4",
+      "image_format": "JPEG",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/milton_goncalves.jpeg",
+      "local_original": "originais/milton_goncalves.jpeg",
+      "local_web": "milton_goncalves.jpg",
+      "source_page": "https://www.uol.com.br/ecoa/amp-stories/5-destaques-da-carreira-de-milton-goncalves-para-a-representatividade-negra/",
+      "credit": "Crédito fotográfico a confirmar",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Antônio Pitanga",
+      "image_or_page": "https://cultura.uol.com.br/upload/tvcultura/entretenimento/happens_big/20251022145615_antoniopitanga-1-.jpg",
+      "reference": "[TV Cultura](https://cultura.uol.com.br/entretenimento/noticias/2025/10/22/15018_roda-viva-recebe-ator-e-diretor-antonio-pitanga-nesta-segunda-feira-27.html). Nome a confirmar com a curadoria.",
+      "links": [
+        [
+          "Imagem",
+          "https://cultura.uol.com.br/upload/tvcultura/entretenimento/happens_big/20251022145615_antoniopitanga-1-.jpg"
+        ],
+        [
+          "TV Cultura",
+          "https://cultura.uol.com.br/entretenimento/noticias/2025/10/22/15018_roda-viva-recebe-ator-e-diretor-antonio-pitanga-nesta-segunda-feira-27.html"
+        ]
+      ],
+      "is_page": false,
+      "slug": "antonio_pitanga",
+      "image_url": "https://cultura.uol.com.br/upload/tvcultura/entretenimento/happens_big/20251022145615_antoniopitanga-1-.jpg",
+      "content_type": "image/jpeg",
+      "dimensions": [
+        766,
+        514
+      ],
+      "raw_sha256": "638d3b8155bd53cc2c2a095b757de3a1bbd1bfd964e9e78918b77d56f86daee3",
+      "image_format": "JPEG",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/antonio_pitanga.jpeg",
+      "local_original": "originais/antonio_pitanga.jpeg",
+      "local_web": "antonio_pitanga.jpg",
+      "source_page": "https://cultura.uol.com.br/entretenimento/noticias/2025/10/22/15018_roda-viva-recebe-ator-e-diretor-antonio-pitanga-nesta-segunda-feira-27.html",
+      "credit": "Crédito fotográfico a confirmar",
+      "provisional": true,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Zezé Motta",
+      "image_or_page": "https://f.i.uol.com.br/fotografia/2025/10/17/176070943968f24b3fce678_1760709439_3x2_rt.jpg",
+      "reference": "[Folha de S.Paulo](https://www1.folha.uol.com.br/ilustrada/2025/10/brasil-nao-se-acostumou-a-ver-mulher-negra-em-papel-de-destaque-diz-zeze-motta.shtml)",
+      "links": [
+        [
+          "Imagem",
+          "https://f.i.uol.com.br/fotografia/2025/10/17/176070943968f24b3fce678_1760709439_3x2_rt.jpg"
+        ],
+        [
+          "Folha de S.Paulo",
+          "https://www1.folha.uol.com.br/ilustrada/2025/10/brasil-nao-se-acostumou-a-ver-mulher-negra-em-papel-de-destaque-diz-zeze-motta.shtml"
+        ]
+      ],
+      "is_page": false,
+      "slug": "zeze_motta",
+      "image_url": "https://f.i.uol.com.br/fotografia/2025/10/17/176070943968f24b3fce678_1760709439_3x2_rt.jpg",
+      "content_type": "image/jpeg",
+      "dimensions": [
+        2400,
+        1600
+      ],
+      "raw_sha256": "97754a7a9d16e8667c2ebff5e11b36782a8f95ad2bcdd7a746ffac7d4a5cfb9c",
+      "image_format": "JPEG",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/zeze_motta.jpeg",
+      "local_original": "originais/zeze_motta.jpeg",
+      "local_web": "zeze_motta.jpg",
+      "source_page": "https://www1.folha.uol.com.br/ilustrada/2025/10/brasil-nao-se-acostumou-a-ver-mulher-negra-em-papel-de-destaque-diz-zeze-motta.shtml",
+      "credit": "Crédito fotográfico a confirmar",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Luiz Melodia",
+      "image_or_page": "https://www.opovo.com.br/_midias/jpg/2019/10/01/luiz_melodia__1995_sao_paulo____bob_wolfenson-10096988.jpg",
+      "reference": "O Povo — Bob Wolfenson, 1995 (crédito a conferir)",
+      "links": [
+        [
+          "Imagem",
+          "https://www.opovo.com.br/_midias/jpg/2019/10/01/luiz_melodia__1995_sao_paulo____bob_wolfenson-10096988.jpg"
+        ]
+      ],
+      "is_page": false,
+      "slug": "luiz_melodia",
+      "image_url": "https://www.opovo.com.br/_midias/jpg/2019/10/01/luiz_melodia__1995_sao_paulo____bob_wolfenson-10096988.jpg",
+      "content_type": "image/jpeg",
+      "dimensions": [
+        1140,
+        1478
+      ],
+      "raw_sha256": "daf138fa25d2df76851857dfa338afc28240485800897915561dad7bd90ccabb",
+      "image_format": "JPEG",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/luiz_melodia.jpeg",
+      "local_original": "originais/luiz_melodia.jpeg",
+      "local_web": "luiz_melodia.jpg",
+      "source_page": "https://www.opovo.com.br/_midias/jpg/2019/10/01/luiz_melodia__1995_sao_paulo____bob_wolfenson-10096988.jpg",
+      "credit": "Bob Wolfenson, 1995 · crédito indicado na pesquisa, a conferir",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Gilberto Gil",
+      "image_or_page": "https://s2.glbimg.com/oXzllC-fsU42YZwOlwPBoCLZI0E%3D/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/z/K/w7uG25R5Cj1qvnmuHr4Q/15189775.png",
+      "reference": "[Acervo oficial de imprensa](https://gilbertogil.com.br/press/)",
+      "links": [
+        [
+          "Imagem",
+          "https://s2.glbimg.com/oXzllC-fsU42YZwOlwPBoCLZI0E%3D/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/z/K/w7uG25R5Cj1qvnmuHr4Q/15189775.png"
+        ],
+        [
+          "Acervo oficial de imprensa",
+          "https://gilbertogil.com.br/press/"
+        ]
+      ],
+      "is_page": false,
+      "slug": "gilberto_gil",
+      "image_url": "https://s2.glbimg.com/oXzllC-fsU42YZwOlwPBoCLZI0E%3D/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/z/K/w7uG25R5Cj1qvnmuHr4Q/15189775.png",
+      "content_type": "image/webp",
+      "dimensions": [
+        886,
+        591
+      ],
+      "raw_sha256": "7f45ce9b506dd7b7105921b77a20e39b7dd9dd51c64bf5f8c4be7962f66c4347",
+      "image_format": "WEBP",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/gilberto_gil.webp",
+      "local_original": "originais/gilberto_gil.webp",
+      "local_web": "gilberto_gil.jpg",
+      "source_page": "https://gilbertogil.com.br/press/",
+      "credit": "Crédito fotográfico a confirmar",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Djavan",
+      "image_or_page": "https://extra.globo.com/famosos/noticia/2023/05/djavan-fala-sobre-mudanca-de-rotina-apos-descoberta-de-disturbio-neurologico.ghtml",
+      "reference": "Extra",
+      "links": [
+        [
+          "Página com fotografia",
+          "https://extra.globo.com/famosos/noticia/2023/05/djavan-fala-sobre-mudanca-de-rotina-apos-descoberta-de-disturbio-neurologico.ghtml"
+        ]
+      ],
+      "is_page": true,
+      "slug": "djavan",
+      "page_title": "Djavan fala sobre mudança de rotina após descoberta de distúrbio neurológico",
+      "og_candidates": [
+        "https://s2-extra.glbimg.com/LO3dz8JL50PmI7Xjl7sAycBllBg=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_1f551ea7087a47f39ead75f64041559a/internal_photos/bs/2023/b/d/9O2TwtRxWV7gQvvjNGgQ/64580473-cantor-djavan.jpg",
+        "https://s2-extra.glbimg.com/LO3dz8JL50PmI7Xjl7sAycBllBg=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_1f551ea7087a47f39ead75f64041559a/internal_photos/bs/2023/b/d/9O2TwtRxWV7gQvvjNGgQ/64580473-cantor-djavan.jpg",
+        "https://s2-extra.glbimg.com/LO3dz8JL50PmI7Xjl7sAycBllBg=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_1f551ea7087a47f39ead75f64041559a/internal_photos/bs/2023/b/d/9O2TwtRxWV7gQvvjNGgQ/64580473-cantor-djavan.jpg"
+      ],
+      "image_url": "https://s2-extra.glbimg.com/LO3dz8JL50PmI7Xjl7sAycBllBg=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_1f551ea7087a47f39ead75f64041559a/internal_photos/bs/2023/b/d/9O2TwtRxWV7gQvvjNGgQ/64580473-cantor-djavan.jpg",
+      "content_type": "image/webp",
+      "dimensions": [
+        1200,
+        1287
+      ],
+      "raw_sha256": "26131e9e5fb4d47b78687628b4f6d7aa5520b1c766232c29cf00420b30700b0f",
+      "image_format": "WEBP",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/djavan.webp",
+      "local_original": "originais/djavan.webp",
+      "local_web": "djavan.jpg",
+      "source_page": "https://extra.globo.com/famosos/noticia/2023/05/djavan-fala-sobre-mudanca-de-rotina-apos-descoberta-de-disturbio-neurologico.ghtml",
+      "credit": "Crédito fotográfico a confirmar",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Carlinhos Brown",
+      "image_or_page": "https://revistaquem.globo.com/entretenimento/musica/noticia/2023/04/carlinhos-brown-fala-de-participacao-em-nova-musica-do-attooxxa-sonoridade-unica.ghtml",
+      "reference": "Quem",
+      "links": [
+        [
+          "Página com fotografia",
+          "https://revistaquem.globo.com/entretenimento/musica/noticia/2023/04/carlinhos-brown-fala-de-participacao-em-nova-musica-do-attooxxa-sonoridade-unica.ghtml"
+        ]
+      ],
+      "is_page": true,
+      "slug": "carlinhos_brown",
+      "page_title": "Carlinhos Brown fala de participação em nova música do ÀTTØØXXÁ: 'Sonoridade única'",
+      "og_candidates": [
+        "https://s2-quem.glbimg.com/u1zWL0Q7tfu2fFo9pOkHpT10sYM=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2022/T/r/7feHK2SBmiSUKMs8Boug/2020-07-28-carlinhos-brown.jpeg",
+        "https://s2-quem.glbimg.com/s_rKPME-Kz1ww40-cfmlXsEjlhM=/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2022/T/r/7feHK2SBmiSUKMs8Boug/2020-07-28-carlinhos-brown.jpeg",
+        "https://s2-quem.glbimg.com/s_rKPME-Kz1ww40-cfmlXsEjlhM=/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2022/T/r/7feHK2SBmiSUKMs8Boug/2020-07-28-carlinhos-brown.jpeg"
+      ],
+      "image_url": "https://s2-quem.glbimg.com/u1zWL0Q7tfu2fFo9pOkHpT10sYM=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2022/T/r/7feHK2SBmiSUKMs8Boug/2020-07-28-carlinhos-brown.jpeg",
+      "content_type": "image/webp",
+      "dimensions": [
+        1200,
+        1106
+      ],
+      "raw_sha256": "f41f43d232f5aed8fa01f6ef7dccbe2ff9400e611b009b8b39d4f364a4e4f325",
+      "image_format": "WEBP",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/carlinhos_brown.webp",
+      "local_original": "originais/carlinhos_brown.webp",
+      "local_web": "carlinhos_brown.jpg",
+      "source_page": "https://revistaquem.globo.com/entretenimento/musica/noticia/2023/04/carlinhos-brown-fala-de-participacao-em-nova-musica-do-attooxxa-sonoridade-unica.ghtml",
+      "credit": "Crédito fotográfico a confirmar",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Margareth Menezes",
+      "image_or_page": "https://www.salvadorshow.com.br/images/noticias/21135/e8bbb4ac3ff9d647d792b197ab39bbda.webp",
+      "reference": "Salvador Show",
+      "links": [
+        [
+          "Imagem",
+          "https://www.salvadorshow.com.br/images/noticias/21135/e8bbb4ac3ff9d647d792b197ab39bbda.webp"
+        ]
+      ],
+      "is_page": false,
+      "slug": "margareth_menezes",
+      "page_title": "Salvadorshow — Fique por dentro de tudo que acontece em Salvador.",
+      "og_candidates": [
+        "https://jornalbox.com.br/uploads/salvadorshow/brand/e466bc7c03b8f7ba_1787794456.webp",
+        "https://jornalbox.com.br/uploads/salvadorshow/brand/e466bc7c03b8f7ba_1787794456.webp"
+      ],
+      "image_url": "https://www.mousonturm.de/images/2024_03_Margareth-Menezes-Jose-de-Holanda-2-scaled.jpg?w=1600",
+      "content_type": "image/webp",
+      "dimensions": [
+        1600,
+        1528
+      ],
+      "raw_sha256": "be64d37f9beaf62c9760704c42a6453ab8f97f42486f002495d579b32af2c389",
+      "image_format": "WEBP",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/margareth_menezes.jpeg",
+      "source_page": "https://www.mousonturm.de/en/programm/veranstaltungen/8026/konzert",
+      "credit": "José de Holanda",
+      "local_original": "originais/margareth_menezes.jpeg",
+      "local_web": "margareth_menezes.jpg",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Marielle Franco",
+      "image_or_page": "https://d21zrvtkxtd6ae.cloudfront.net/public/uploads/2019/09/18163231/marielle-franco.jpg",
+      "reference": "[Anistia Internacional](https://www.amnesty.it/brasile-inizia-il-processo-agli-autori-dellomicidio-di-marielle-franco-e-anderson-gomez/)",
+      "links": [
+        [
+          "Imagem",
+          "https://d21zrvtkxtd6ae.cloudfront.net/public/uploads/2019/09/18163231/marielle-franco.jpg"
+        ],
+        [
+          "Anistia Internacional",
+          "https://www.amnesty.it/brasile-inizia-il-processo-agli-autori-dellomicidio-di-marielle-franco-e-anderson-gomez/"
+        ]
+      ],
+      "is_page": false,
+      "slug": "marielle_franco",
+      "image_url": "https://d21zrvtkxtd6ae.cloudfront.net/public/uploads/2019/09/18163231/marielle-franco.jpg",
+      "content_type": "image/jpeg",
+      "dimensions": [
+        2000,
+        1333
+      ],
+      "raw_sha256": "6bc4a94370618301310c60d9845f1475def69edf46bf0df1854af3e3d6d61922",
+      "image_format": "JPEG",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/marielle_franco.jpeg",
+      "local_original": "originais/marielle_franco.jpeg",
+      "local_web": "marielle_franco.jpg",
+      "source_page": "https://www.amnesty.it/brasile-inizia-il-processo-agli-autori-dellomicidio-di-marielle-franco-e-anderson-gomez/",
+      "credit": "Crédito fotográfico a confirmar",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Alcione",
+      "image_or_page": "https://www.redbull.com/br-pt/galeria-rock-in-rio-daryan-dornelles",
+      "reference": "Red Bull — Daryan Dornelles",
+      "links": [
+        [
+          "Ensaio fotográfico",
+          "https://www.redbull.com/br-pt/galeria-rock-in-rio-daryan-dornelles"
+        ]
+      ],
+      "is_page": true,
+      "slug": "alcione",
+      "status": "downloaded",
+      "image_url": "https://img.redbull.com/images/q_auto%2Cf_auto/redbullcom/2017/09/18/8eae26f4-941d-4a7d-9761-36a66ca57cc2/alcione-por-daryan-dornelles",
+      "source_page": "https://www.redbull.com/br-pt/galeria-rock-in-rio-daryan-dornelles",
+      "credit": "Daryan Dornelles / Red Bull",
+      "dimensions": [
+        787,
+        984
+      ],
+      "raw_file": "/private/tmp/fb_personalidades3/raw/alcione.jpeg",
+      "raw_sha256": "a4c78e8c7ac9e4f5a322a454dc5adb6a6d50246cfebb776a19a2e6b454696654",
+      "local_original": "originais/alcione.jpeg",
+      "local_web": "alcione.jpg",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Jorge Aragão",
+      "image_or_page": "https://tititidosamba.com.br/images/artigos/4cde2e8a072b3241bf4dfa0367510084.jpg",
+      "reference": "Tititi do Samba",
+      "links": [
+        [
+          "Imagem",
+          "https://tititidosamba.com.br/images/artigos/4cde2e8a072b3241bf4dfa0367510084.jpg"
+        ]
+      ],
+      "is_page": false,
+      "slug": "jorge_aragao",
+      "image_url": "https://tititidosamba.com.br/images/artigos/4cde2e8a072b3241bf4dfa0367510084.jpg",
+      "content_type": "image/jpeg",
+      "dimensions": [
+        1051,
+        1075
+      ],
+      "raw_sha256": "32758da04cc4ff45fb17b1cc28ea585bfbeb356e9e86d9b53c2734ce2d3d28ee",
+      "image_format": "JPEG",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/jorge_aragao.jpeg",
+      "local_original": "originais/jorge_aragao.jpeg",
+      "local_web": "jorge_aragao.jpg",
+      "source_page": "https://tititidosamba.com.br/images/artigos/4cde2e8a072b3241bf4dfa0367510084.jpg",
+      "credit": "Crédito fotográfico a confirmar",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Arlindo Cruz",
+      "image_or_page": "https://uploads.tenhomaisdiscosqueamigos.com/2025/08/arlindo-cruz-foto.jpg",
+      "reference": "Tenho Mais Discos Que Amigos",
+      "links": [
+        [
+          "Imagem",
+          "https://uploads.tenhomaisdiscosqueamigos.com/2025/08/arlindo-cruz-foto.jpg"
+        ]
+      ],
+      "is_page": false,
+      "slug": "arlindo_cruz",
+      "image_url": "https://uploads.tenhomaisdiscosqueamigos.com/2025/08/arlindo-cruz-foto.jpg",
+      "content_type": "image/webp",
+      "dimensions": [
+        1170,
+        899
+      ],
+      "raw_sha256": "caba821a78d96c81a491bc08750d5e11f9ccd436df27aee4e101c391e3057f5c",
+      "image_format": "WEBP",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/arlindo_cruz.webp",
+      "local_original": "originais/arlindo_cruz.webp",
+      "local_web": "arlindo_cruz.jpg",
+      "source_page": "https://uploads.tenhomaisdiscosqueamigos.com/2025/08/arlindo-cruz-foto.jpg",
+      "credit": "Crédito fotográfico a confirmar",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Ruth de Souza",
+      "image_or_page": "https://p2.trrsf.com/image/fget/cf/940/0/images.terra.com/2021/09/13/601163299-1631482086866.jpg",
+      "reference": "Terra. Nome a confirmar com a curadoria.",
+      "links": [
+        [
+          "Imagem",
+          "https://p2.trrsf.com/image/fget/cf/940/0/images.terra.com/2021/09/13/601163299-1631482086866.jpg"
+        ]
+      ],
+      "is_page": false,
+      "slug": "ruth_de_souza",
+      "image_url": "https://p2.trrsf.com/image/fget/cf/940/0/images.terra.com/2021/09/13/601163299-1631482086866.jpg",
+      "content_type": "image/webp",
+      "dimensions": [
+        940,
+        883
+      ],
+      "raw_sha256": "da620ad711b2e76ec6aa0b60560f93f0fd25f634420919d3654dba1a2fd7db00",
+      "image_format": "WEBP",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/ruth_de_souza.webp",
+      "local_original": "originais/ruth_de_souza.webp",
+      "local_web": "ruth_de_souza.jpg",
+      "source_page": "https://p2.trrsf.com/image/fget/cf/940/0/images.terra.com/2021/09/13/601163299-1631482086866.jpg",
+      "credit": "Crédito fotográfico a confirmar",
+      "provisional": true,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Seu Jorge",
+      "image_or_page": "https://f.i.uol.com.br/fotografia/2025/10/01/175936235168ddbd2fa457b_1759362351_3x2_rt.jpg",
+      "reference": "[Folha de S.Paulo](https://www1.folha.uol.com.br/ilustrada/2025/10/seu-jorge-vai-lancar-disco-americano-de-musica-brasileira-e-mira-grammy.shtml)",
+      "links": [
+        [
+          "Imagem",
+          "https://f.i.uol.com.br/fotografia/2025/10/01/175936235168ddbd2fa457b_1759362351_3x2_rt.jpg"
+        ],
+        [
+          "Folha de S.Paulo",
+          "https://www1.folha.uol.com.br/ilustrada/2025/10/seu-jorge-vai-lancar-disco-americano-de-musica-brasileira-e-mira-grammy.shtml"
+        ]
+      ],
+      "is_page": false,
+      "slug": "seu_jorge",
+      "image_url": "https://f.i.uol.com.br/fotografia/2025/10/01/175936235168ddbd2fa457b_1759362351_3x2_rt.jpg",
+      "content_type": "image/jpeg",
+      "dimensions": [
+        2400,
+        1600
+      ],
+      "raw_sha256": "6e3da929a5615bff84275b97bb21e02ba8a4bec8880aa1b5de94d278caaf72a6",
+      "image_format": "JPEG",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/seu_jorge.jpeg",
+      "local_original": "originais/seu_jorge.jpeg",
+      "local_web": "seu_jorge.jpg",
+      "source_page": "https://www1.folha.uol.com.br/ilustrada/2025/10/seu-jorge-vai-lancar-disco-americano-de-musica-brasileira-e-mira-grammy.shtml",
+      "credit": "Crédito fotográfico a confirmar",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Alberto Pitta",
+      "image_or_page": "https://carbonogaleria.com.br/cdn/shop/collections/Alberto_Pitta_-_Carbono_Galeria-7610588.jpg?v=1739551306",
+      "reference": "[Carbono Galeria](https://carbonogaleria.com.br/collections/alberto-pitta)",
+      "links": [
+        [
+          "Imagem",
+          "https://carbonogaleria.com.br/cdn/shop/collections/Alberto_Pitta_-_Carbono_Galeria-7610588.jpg?v=1739551306"
+        ],
+        [
+          "Carbono Galeria",
+          "https://carbonogaleria.com.br/collections/alberto-pitta"
+        ]
+      ],
+      "is_page": false,
+      "slug": "alberto_pitta",
+      "image_url": "https://carbonogaleria.com.br/cdn/shop/collections/Alberto_Pitta_-_Carbono_Galeria-7610588.jpg?v=1739551306",
+      "content_type": "image/avif",
+      "dimensions": [
+        1102,
+        1102
+      ],
+      "raw_sha256": "7a0398c382ad1cfbb1b0d1eb205fc68368972db4c8ea67807a3f4f4ddb15897d",
+      "image_format": "AVIF",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/alberto_pitta.avif",
+      "local_original": "originais/alberto_pitta.avif",
+      "local_web": "alberto_pitta.jpg",
+      "source_page": "https://carbonogaleria.com.br/collections/alberto-pitta",
+      "credit": "Crédito fotográfico a confirmar",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Elza Soares",
+      "image_or_page": "https://www.pagina12.com.ar/397814-la-increible-historia-de-elza-soares-casada-a-los-12-con-qui/",
+      "reference": "Página/12",
+      "links": [
+        [
+          "Página com fotografia",
+          "https://www.pagina12.com.ar/397814-la-increible-historia-de-elza-soares-casada-a-los-12-con-qui/"
+        ]
+      ],
+      "is_page": true,
+      "slug": "elza_soares",
+      "page_title": "La increíble historia de Elza Soares: casada a los 12 con quien la violaba, hijos muertos de hambre, su pareja con Garrincha – Página|12",
+      "og_candidates": [
+        "https://www.pagina12.com.ar/resizer/v2/MI2WCYZTG5STOOBXGJTDEMTEGI.jpg?smart=true&auth=47cc04234535412652318b4565e3431663e542042ce82d9bb26c466a79e5277d&width=1200&height=630",
+        "https://www.pagina12.com.ar/resizer/v2/MI2WCYZTG5STOOBXGJTDEMTEGI.jpg?smart=true&auth=47cc04234535412652318b4565e3431663e542042ce82d9bb26c466a79e5277d&width=1200&height=630"
+      ],
+      "image_url": "https://www.pagina12.com.ar/resizer/v2/MI2WCYZTG5STOOBXGJTDEMTEGI.jpg?smart=true&auth=47cc04234535412652318b4565e3431663e542042ce82d9bb26c466a79e5277d&width=1200&height=630",
+      "content_type": "image/jpeg",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "raw_sha256": "aa775f50460515dfd514b5107920b4892bef906699769361f20e38eeb4b594fa",
+      "image_format": "JPEG",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/elza_soares.jpeg",
+      "local_original": "originais/elza_soares.jpeg",
+      "local_web": "elza_soares.jpg",
+      "source_page": "https://www.pagina12.com.ar/397814-la-increible-historia-de-elza-soares-casada-a-los-12-con-qui/",
+      "credit": "Crédito fotográfico a confirmar",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Pelé",
+      "image_or_page": "https://miro.medium.com/1%2ATYkQwPXgUAfnk1xnnk8eCw.jpeg",
+      "reference": "[Portfólio de Pedro Dimitrow](https://rydeimages.medium.com/client-stories-a-talk-with-pedro-dimitrow-one-of-the-biggest-brazilian-commercial-photographers-16be7e6377e7)",
+      "links": [
+        [
+          "Imagem",
+          "https://miro.medium.com/1%2ATYkQwPXgUAfnk1xnnk8eCw.jpeg"
+        ],
+        [
+          "Portfólio de Pedro Dimitrow",
+          "https://rydeimages.medium.com/client-stories-a-talk-with-pedro-dimitrow-one-of-the-biggest-brazilian-commercial-photographers-16be7e6377e7"
+        ]
+      ],
+      "is_page": false,
+      "slug": "pele",
+      "image_url": "https://miro.medium.com/1%2ATYkQwPXgUAfnk1xnnk8eCw.jpeg",
+      "content_type": "image/jpeg",
+      "dimensions": [
+        4134,
+        3193
+      ],
+      "raw_sha256": "d16b4fbd3e393ed72732551d7629d2634941574ac8e39d79e90ee49db50fa3ed",
+      "image_format": "JPEG",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/pele.jpeg",
+      "local_original": "originais/pele.jpeg",
+      "local_web": "pele.jpg",
+      "source_page": "https://rydeimages.medium.com/client-stories-a-talk-with-pedro-dimitrow-one-of-the-biggest-brazilian-commercial-photographers-16be7e6377e7",
+      "credit": "Crédito fotográfico a confirmar",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Mart’nália",
+      "image_or_page": "https://cdn.immub.org/artista/artista_14999.jpg",
+      "reference": "[IMMUB](https://immub.org/artista/martnalia)",
+      "links": [
+        [
+          "Imagem",
+          "https://cdn.immub.org/artista/artista_14999.jpg"
+        ],
+        [
+          "IMMUB",
+          "https://immub.org/artista/martnalia"
+        ]
+      ],
+      "is_page": false,
+      "slug": "martnalia",
+      "image_url": "https://cdn.immub.org/artista/artista_14999.jpg",
+      "content_type": "image/jpeg",
+      "dimensions": [
+        400,
+        400
+      ],
+      "raw_sha256": "1b29a983245684e70432e7933060a2772514cde2c9a8c2d509ed5bf923dab044",
+      "image_format": "JPEG",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/martnalia.jpeg",
+      "local_original": "originais/martnalia.jpeg",
+      "local_web": "martnalia.jpg",
+      "source_page": "https://immub.org/artista/martnalia",
+      "credit": "Crédito fotográfico a confirmar",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Djamila Ribeiro",
+      "image_or_page": "https://mir-s3-cdn-cf.behance.net/project_modules/fs/72d8ca82461783.5d1dfc9db8577.jpg",
+      "reference": "[Marcus Steinmeyer — Behance](https://www.behance.net/gallery/82461783/Djamila-Ribeiro/modules/477858423)",
+      "links": [
+        [
+          "Imagem",
+          "https://mir-s3-cdn-cf.behance.net/project_modules/fs/72d8ca82461783.5d1dfc9db8577.jpg"
+        ],
+        [
+          "Marcus Steinmeyer — Behance",
+          "https://www.behance.net/gallery/82461783/Djamila-Ribeiro/modules/477858423"
+        ]
+      ],
+      "is_page": false,
+      "slug": "djamila_ribeiro",
+      "image_url": "https://mir-s3-cdn-cf.behance.net/project_modules/fs/72d8ca82461783.5d1dfc9db8577.jpg",
+      "content_type": "image/jpeg",
+      "dimensions": [
+        1333,
+        2000
+      ],
+      "raw_sha256": "e4d5eb21cbb71587ce72b6b455fbfabc5ec5186638fc7a670c4f4fc39f8d370e",
+      "image_format": "JPEG",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/djamila_ribeiro.jpeg",
+      "local_original": "originais/djamila_ribeiro.jpeg",
+      "local_web": "djamila_ribeiro.jpg",
+      "source_page": "https://www.behance.net/gallery/82461783/Djamila-Ribeiro/modules/477858423",
+      "credit": "Crédito fotográfico a confirmar",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Gaby Amarantos",
+      "image_or_page": "https://vogue.globo.com/cultura/livros/noticia/2024/11/gaby-amarantos-lanca-regravacao-de-dolores-duran-para-trilha-de-nova-novela-da-globo.ghtml",
+      "reference": "Vogue",
+      "links": [
+        [
+          "Ensaio fotográfico",
+          "https://vogue.globo.com/cultura/livros/noticia/2024/11/gaby-amarantos-lanca-regravacao-de-dolores-duran-para-trilha-de-nova-novela-da-globo.ghtml"
+        ]
+      ],
+      "is_page": true,
+      "slug": "gaby_amarantos",
+      "page_title": "Gaby Amarantos lança regravação de Dolores Duran para trilha de nova novela da Globo",
+      "og_candidates": [
+        "https://s2-vogue.glbimg.com/KTB6zPc5G2qBfTKygRsvCDRBRWU=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_5dfbcf92c1a84b20a5da5024d398ff2f/internal_photos/bs/2024/X/H/BVnaaHTCGdtXeYq48AWg/capa-noite-do-meu-bem.jpg",
+        "https://s2-vogue.glbimg.com/4aBLzaw3AzatU-mkyxs55Hi_RIw=/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_5dfbcf92c1a84b20a5da5024d398ff2f/internal_photos/bs/2024/J/K/a24OalS626ezGuT8vysw/capa-noite-do-meu-bem.png",
+        "https://s2-vogue.glbimg.com/4aBLzaw3AzatU-mkyxs55Hi_RIw=/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_5dfbcf92c1a84b20a5da5024d398ff2f/internal_photos/bs/2024/J/K/a24OalS626ezGuT8vysw/capa-noite-do-meu-bem.png"
+      ],
+      "image_url": "https://s2-vogue.glbimg.com/KTB6zPc5G2qBfTKygRsvCDRBRWU=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_5dfbcf92c1a84b20a5da5024d398ff2f/internal_photos/bs/2024/X/H/BVnaaHTCGdtXeYq48AWg/capa-noite-do-meu-bem.jpg",
+      "content_type": "image/avif",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "raw_sha256": "ae77257b22202d809a3ec12e1f297535db1b7d80a2fe6c52414ae39d23b5b7b4",
+      "image_format": "AVIF",
+      "status": "downloaded",
+      "raw_file": "/private/tmp/fb_personalidades3/raw/gaby_amarantos.avif",
+      "local_original": "originais/gaby_amarantos.avif",
+      "local_web": "gaby_amarantos.jpg",
+      "source_page": "https://vogue.globo.com/cultura/livros/noticia/2024/11/gaby-amarantos-lanca-regravacao-de-dolores-duran-para-trilha-de-nova-novela-da-globo.ghtml",
+      "credit": "Crédito fotográfico a confirmar",
+      "provisional": false,
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online."
+    },
+    {
+      "name": "Mano Brown",
+      "slug": "mano_brown",
+      "image_url": "https://s2-gshow.glbimg.com/_qrDqw4Nwrkupl0HTWpyS0i0pso%3D/1920x0/filters%3Aformat%28jpeg%29/https%3A/i.s3.glbimg.com/v1/AUTH_e84042ef78cb4708aeebdf1c68c6cbd6/internal_photos/bs/2022/L/R/0VzUFyQjmvI9mqu8uD0g/mano-brown-foto-pedro-dimitrow-divulgacao.jpg",
+      "source_page": "https://gshow.globo.com/festivais/lollapalooza/noticia/mano-brown-confirma-presenca-no-lollapalooza-a-musica-ta-voltando-pro-palco.ghtml",
+      "credit": "Divulgação / Gshow",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "raw_sha256": "ea29192b962feb41e12606539e5857aca8f85192496f5514789c5d3e0b46b34d",
+      "local_original": "originais/mano_brown.jpg",
+      "local_web": "mano_brown.jpg",
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online.",
+      "status": "downloaded"
+    },
+    {
+      "name": "Itamar Assumpção",
+      "slug": "itamar_assumpcao",
+      "image_url": "https://museuafrobrasil.org.br/wp-content/uploads/tainacan-items/107/159549/MAB_2223_FR-1.jpg",
+      "source_page": "https://museuafrobrasil.org.br/acervo/itamar-assumpcao/",
+      "credit": "Fotografia: Vânia Toledo · imagem do acervo: Márcia Gabriel / Museu Afro Brasil Emanoel Araujo · registro MAB_2223",
+      "dimensions": [
+        1458,
+        2000
+      ],
+      "raw_sha256": "7befa90092a007f83584ff7d6cf7616b3aa1c302be185a273f2be1eb3468132c",
+      "local_original": "originais/itamar_assumpcao.jpg",
+      "local_web": "itamar_assumpcao.jpg",
+      "authorization": "Uso no LED a liberar; licença não presumida a partir da disponibilidade online.",
+      "status": "downloaded"
+    }
+  ]
+}
