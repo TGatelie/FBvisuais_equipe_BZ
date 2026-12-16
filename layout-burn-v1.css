@@ -71,6 +71,37 @@ nav[aria-label="Seções"] a{color:var(--marinho);padding:0;border:0}nav[aria-la
 .fd-foto-detalhes[open]>summary{margin-bottom:18px}
 .fd-requisitos-fotos{margin:22px 0}
 .fd-requisitos-fotos .artista-requisito-telas{margin-top:14px}
+.artista-fotos-fichas.fd-obras-miniaturas{display:flex;flex-wrap:wrap;align-items:center;gap:18px 14px;margin:24px 0}
+.fd-obras-miniaturas>.artista-foto-ficha{padding:0;border:0;flex:0 0 auto;max-width:140px}
+.fd-obras-miniaturas>.artista-foto-ficha>a{position:relative;display:flex;width:auto;height:112px;aspect-ratio:auto;background:transparent;min-width:60px;max-width:140px}
+.fd-obras-miniaturas>.artista-foto-ficha img{display:block;width:auto;max-width:140px;height:112px;object-fit:contain}
+.fd-obras-miniaturas>.artista-foto-ficha>figcaption{display:none}
+.fd-abrir-obra{position:absolute;right:0;bottom:0;display:grid;place-items:center;width:24px;height:24px;background:var(--amarelo);color:var(--marinho);font:600 20px/1 var(--font-body)}
+.fd-obras-miniaturas a:hover .fd-abrir-obra{background:var(--azul);color:white}
+.fd-obras-miniaturas a:focus-visible{outline:3px solid var(--azul);outline-offset:4px}
+#lbx .fd-photo-info{display:none}
+#lbx.on.fd-photo-detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,420px);grid-template-rows:minmax(0,1fr) auto;align-items:center;gap:18px 30px;padding:58px 70px 24px}
+#lbx.fd-photo-detail>img{grid-column:1;grid-row:1;justify-self:center;max-height:calc(100dvh - 140px);box-shadow:none}
+#lbx.fd-photo-detail>p{grid-column:1;grid-row:2;color:white}
+#lbx.fd-photo-detail .fd-photo-info{display:block;grid-column:2;grid-row:1 / 3;align-self:stretch;margin:0;padding:24px;background:white;color:var(--marinho);max-height:calc(100dvh - 82px);overflow:auto;border:0;box-sizing:border-box}
+#lbx .fd-photo-info h5{font:600 22px/1.35 var(--font-body);letter-spacing:.02em;text-transform:none;margin:0 0 12px}
+#lbx .fd-photo-info p{font:400 15px/1.65 var(--font-body);text-align:left;color:var(--marinho);margin:12px 0;max-width:none}
+#lbx .fd-photo-info .foto-ordem-qualidade{font-size:13px;color:var(--azul)}
+#lbx .fd-photo-info .fd-foto-dimensoes{font-size:14px}
+#lbx .fd-photo-info a.fd-download-original{height:auto;aspect-ratio:auto;min-height:48px;color:#111!important;text-align:center}
+#lbx .fd-photo-info a.fd-download-original:hover{color:white!important}
+#lbx .fd-photo-info .obra-regularizacao,#lbx .fd-photo-info .obra-regularizacao *{color:var(--marinho)!important}
+#lbx .fd-photo-info .fd-foto-detalhes>summary{font-size:14px}
+#lbx .fd-photo-info dl{grid-template-columns:80px minmax(0,1fr);overflow-wrap:anywhere}
+@media(max-width:760px){
+ .fd-obras-miniaturas>.artista-foto-ficha>a,.fd-obras-miniaturas>.artista-foto-ficha img{height:96px;max-width:120px}
+ #lbx.on.fd-photo-detail{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto;align-content:start;overflow-y:auto;padding:58px 38px 24px;gap:16px}
+ #lbx.fd-photo-detail>img{grid-row:1;max-height:48dvh;max-width:100%;height:auto}
+ #lbx.fd-photo-detail>p{grid-row:2}
+ #lbx.fd-photo-detail .fd-photo-info{grid-column:1;grid-row:3;max-height:none;overflow:visible;padding:20px 16px}
+ #lbx.fd-photo-detail>.pv{left:0}#lbx.fd-photo-detail>.nx{right:0}
+ #lbx.fd-photo-detail>.x,#lbx.fd-photo-detail>.pv,#lbx.fd-photo-detail>.nx{position:fixed;z-index:2}
+}
 .formalizacao-status,.obra-regularizacao{font:400 13px/1.65 var(--font-body);color:var(--marinho)}.formalizacao-bloqueada,.obra-uso-bloqueado{color:var(--marinho);border-left:3px solid var(--vermelho);padding-left:8px}.obra-regularizacao b{font-weight:700}.obra-regularizacao-status{color:var(--marinho)}
 .drive-pastas{gap:0}.drive-pasta{background:var(--branco);border:0;border-bottom:1px solid var(--marinho);padding:18px 12px}.drive-pasta strong{font:800 27px/1.1 var(--font-burn);text-transform:uppercase}.drive-pasta small{font:400 14px/1.5 var(--font-body);color:var(--marinho)}.drive-pasta svg{color:var(--azul)}
 .drive-filtro{color:var(--marinho);background:var(--branco);border:1px solid var(--marinho)}.drive-filtro[aria-pressed=true]{background:var(--amarelo);color:var(--preto)}
