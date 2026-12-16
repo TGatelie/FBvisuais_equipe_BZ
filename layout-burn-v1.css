@@ -62,6 +62,15 @@ nav[aria-label="Seções"] a{color:var(--marinho);padding:0;border:0}nav[aria-la
 .artista-arquivos,.artista-arquivos.received{color:var(--azul)!important;border-color:var(--azul)!important;background:var(--branco)!important;border-radius:0}
 .artista-unico .artista-encaminhamento,.artista-notas,.artista-upload,.artista-production,.artista-producao,.artista-pergunta,.artista-galeria-obs{background:var(--branco);color:var(--marinho);border-color:var(--azul);font-family:var(--font-body)}
 .artista-imagens img,.artista-galeria img,.artista-foto-ficha img{object-fit:contain}.artista-foto-ficha h5{font-size:26px;line-height:1.25}.artista-foto-ficha .foto-ordem-qualidade{color:var(--azul)}
+.artista-foto-ficha .fd-foto-dimensoes{margin:8px 0 12px;font-size:14px;line-height:1.5}
+.artista-foto-ficha a.fd-download-original{display:inline-flex;align-items:center;justify-content:center;min-height:48px;max-width:100%;margin:0 0 18px;padding:12px 20px;background:var(--amarelo);color:#111;border:1px solid var(--amarelo);font:600 16px/1.4 var(--font-body);text-decoration:none;box-sizing:border-box;overflow-wrap:anywhere}
+.artista-foto-ficha a.fd-download-original:hover{background:var(--marinho);border-color:var(--marinho);color:white}
+.artista-foto-ficha a.fd-download-original:focus-visible,.fd-foto-detalhes>summary:focus-visible,.fd-requisitos-fotos>summary:focus-visible{outline:3px solid var(--azul);outline-offset:4px}
+.fd-foto-detalhes{border-top:1px solid var(--line);padding-top:12px}
+.fd-foto-detalhes>summary,.fd-requisitos-fotos>summary{cursor:pointer;color:var(--azul);font:500 14px/1.6 var(--font-body)}
+.fd-foto-detalhes[open]>summary{margin-bottom:18px}
+.fd-requisitos-fotos{margin:22px 0}
+.fd-requisitos-fotos .artista-requisito-telas{margin-top:14px}
 .formalizacao-status,.obra-regularizacao{font:400 13px/1.65 var(--font-body);color:var(--marinho)}.formalizacao-bloqueada,.obra-uso-bloqueado{color:var(--marinho);border-left:3px solid var(--vermelho);padding-left:8px}.obra-regularizacao b{font-weight:700}.obra-regularizacao-status{color:var(--marinho)}
 .drive-pastas{gap:0}.drive-pasta{background:var(--branco);border:0;border-bottom:1px solid var(--marinho);padding:18px 12px}.drive-pasta strong{font:800 27px/1.1 var(--font-burn);text-transform:uppercase}.drive-pasta small{font:400 14px/1.5 var(--font-body);color:var(--marinho)}.drive-pasta svg{color:var(--azul)}
 .drive-filtro{color:var(--marinho);background:var(--branco);border:1px solid var(--marinho)}.drive-filtro[aria-pressed=true]{background:var(--amarelo);color:var(--preto)}
