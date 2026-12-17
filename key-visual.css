@@ -389,7 +389,6 @@ section.band .fd-subsecao:not(.perola-pagina-unica .fd-subsecao) {
   background: var(--fundo-pasta, var(--branco)) !important;
   color: var(--tinta-pasta, var(--preto)) !important;
 }
-#artistas .artistas-status-nav a[data-cor-pasta] > span { color: currentColor; }
 #artistas .artistas-status-nav a[data-cor-pasta="verde"] { --fundo-pasta: var(--verde); }
 #artistas .artistas-status-nav a[data-cor-pasta="amarelo"] { --fundo-pasta: var(--amarelo); }
 #artistas .artistas-status-nav a[data-cor-pasta="vermelho"] { --fundo-pasta: var(--vermelho); --tinta-pasta: var(--branco); }
