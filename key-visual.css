@@ -417,7 +417,7 @@ section.band .fd-subsecao:not(.perola-pagina-unica .fd-subsecao) {
 .perola-pilar-cab .perola-pilar-numero { display: none; }
 
 /* Navegação, chamadas, tabelas e visualizador. */
-:is(button:not(.strip button, .fd-selecionar-equipe), a[download], a.fd-download-original, .artista-unico a.artista-arquivos,
+:is(button:not(.strip button, .fd-selecionar-equipe), a[download], a.fd-download-original, :is(.artista-unico, .fd-artista-selecao) a.artista-arquivos,
     .artista-unico .artista-acesso-producao > div > a, a.fd-link-alta, .perola-downloads a.br-link,
     .fd-lista-download, .artistas-status-nav a) {
   border: 1px solid var(--preto) !important;
@@ -428,7 +428,7 @@ section.band .fd-subsecao:not(.perola-pagina-unica .fd-subsecao) {
   text-transform: uppercase;
   text-decoration: none;
 }
-:is(button:not(.strip button, .fd-selecionar-equipe), a[download], a.fd-download-original, .artista-unico a.artista-arquivos,
+:is(button:not(.strip button, .fd-selecionar-equipe), a[download], a.fd-download-original, :is(.artista-unico, .fd-artista-selecao) a.artista-arquivos,
     .artista-unico .artista-acesso-producao > div > a, a.fd-link-alta, .perola-downloads a.br-link,
     .fd-lista-download, .artistas-status-nav a):is(:hover, :focus-visible) {
   background: #333 !important;
@@ -540,8 +540,8 @@ html {
 :is(.ent button.ok.on, .ent button.aj.on) { color: var(--preto) !important; }
 .ent button.ok.on { background: var(--verde) !important; }
 .ent button.aj.on { background: var(--vermelho) !important; }
-.artista-unico a.artista-arquivos.received { background: var(--verde) !important; }
-.artista-unico a.artista-arquivos.received:is(:hover, :focus-visible) { background: #333 !important; }
+:is(.artista-unico, .fd-artista-selecao) a.artista-arquivos.received { background: var(--verde) !important; }
+:is(.artista-unico, .fd-artista-selecao) a.artista-arquivos.received:is(:hover, :focus-visible) { background: #333 !important; }
 
 .fd-avatar-link { display: inline-flex; flex-shrink: 0; text-decoration: none; }
 .fd-avatar-link:hover { outline: 3px solid var(--azul); outline-offset: 3px; border-radius: 50% !important; }
