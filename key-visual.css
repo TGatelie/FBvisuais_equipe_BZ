@@ -438,7 +438,10 @@ section.band .fd-subsecao:not(.perola-pagina-unica .fd-subsecao) {
   background: var(--azul) !important;
   color: var(--tinta-sobre-azul) !important;
 }
-html { scroll-padding-top: var(--nav-offset, 66px); }
+html {
+  scroll-padding-top: var(--nav-offset, 66px);
+  scroll-padding-bottom: var(--fd-rodape-altura, 59px);
+}
 :is(.artistas-grupo, .artista-unico, .cultura-artista) { scroll-margin-top: 0; }
 #menu-principal {
   position: sticky;
