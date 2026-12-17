@@ -253,7 +253,16 @@ body { font: 400 18px/1.6 var(--font-barlow); }
   border: 0;
 }
 .frame .hd1 .ti { min-width: 0; width: 100%; }
-.frame .hd1 h1 { letter-spacing: -.016em !important; }
+.frame .hd1.fd-cartaz h1 {
+  max-width: 100%;
+  font-size: clamp(40px, 7.2vw, 116px);
+  line-height: 1;
+  letter-spacing: .065em !important;
+  word-spacing: .045em;
+  text-wrap: balance;
+  text-shadow: .025em .04em 0 var(--poster-sombra);
+}
+.frame .hd1 .fd-cartaz-textura { z-index: 0; opacity: .26; }
 .frame .hd1 .ti :is(.sub, .sub b, .tema, .manifesto-subtitulo) { color: var(--poster-tinta) !important; }
 .frame .hd1 .ti .sub { margin-top: 22px; }
 .frame .hd1 .ti .tema span { color: inherit; }
