@@ -42,11 +42,13 @@ nav a:hover,nav a:focus-visible{background:var(--am);color:var(--preto);outline:
 .cover .lead{margin-top:36px}
 .lead{font-size:clamp(20px,2.4vw,32px);font-weight:500;line-height:1.3;max-width:none;margin:0}
 .kv img{width:100%;max-width:1240px;margin:0 auto}
+
+
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:8px}
 .facts div{background:var(--card);padding:14px 16px}
 .facts b{display:block;font:400 24px Chunk,"Arial Black",sans-serif;color:var(--am);white-space:nowrap}
 .facts span{font-size:13px;color:var(--soft)}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
 .tag{font-size:13px;font-weight:500;padding:4px 11px;border-radius:999px;border:1px solid var(--line);color:var(--ink);background:transparent;text-decoration:none}
 .tag.y{background:var(--am);border-color:var(--am);color:var(--preto)}
 .tag.g{border-color:var(--vd);color:var(--vd)}.lib{color:var(--vd)}.aut{display:inline-flex;align-items:center;gap:4px;margin-left:8px;color:var(--soft);font:inherit;white-space:nowrap;cursor:pointer;vertical-align:baseline}.aut input{accent-color:var(--vd);margin:0;width:13px;height:13px;cursor:pointer}.aut input:disabled{cursor:not-allowed}.aut.on{color:var(--vd)}.tags .aut{align-self:center}.aut-slot{display:none}.tag.r{border-color:var(--vm);color:var(--vermelho)}.tag.c{border-color:var(--ci);color:var(--ci)}.tag.lj{border-color:var(--lj);color:var(--lj)}.tag.tc{border-color:var(--vd);background:var(--verde);color:var(--vd)}.leg{display:flex;flex-wrap:wrap;align-items:center;gap:6px!important;font-size:13px;color:var(--soft);margin:-4px 0 12px}.leg .tag{font-size:12px;padding:2px 9px}.leg>*{flex:0 0 auto!important;width:auto!important;margin:0!important}.leg i{width:14px!important}.leg span:not(.tag){display:inline!important}.nx{display:block;font-size:13px;color:var(--ink);border-left:3px solid var(--lj);padding:2px 0 2px 8px;margin:4px 0}.nx.ct{border-color:var(--ci)}.nx.ct b{color:var(--ci)!important}.nx.ct a{color:var(--ink)}.nx b,.art .tx .nx b{display:block;font-size:11px!important;line-height:1.4;letter-spacing:.08em;text-transform:uppercase;color:var(--lj);font-weight:600}
@@ -529,7 +531,7 @@ main img:not(.logo),.wrap img:not(.logo){cursor:zoom-in}button img{cursor:pointe
 
 html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
 
-.convites-resumo{display:inline-block;color:var(--soft);margin-top:18px;font-size:18px;line-height:1.6;text-decoration:none}.convites-resumo strong{color:var(--am);font-size:25px}.convites-resumo>span{padding:0 10px}.convites-resumo small{display:block;font-size:13px}.controle-convites{margin-bottom:24px;padding:16px 20px;background:var(--bg2);border:1px solid var(--line)}.controle-convites summary{cursor:pointer;color:var(--am);font-weight:600}.controle-pendentes{columns:3;column-gap:30px;line-height:1.7}.ju-artistas{align-items:start}.ju-artistas .obg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.ju-artistas .obg img{width:100%;height:130px;object-fit:contain}.ju-artistas .obg a{min-width:0}.ju-preselecao>h4{color:var(--am);font-size:22px}@media(max-width:700px){.controle-pendentes{columns:1}.convites-resumo{font-size:16px}.convites-resumo strong{font-size:23px}.ju-artistas .obg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.controle-convites{margin-bottom:24px;padding:16px 20px;background:var(--bg2);border:1px solid var(--line)}.controle-convites summary{cursor:pointer;color:var(--am);font-weight:600}.controle-pendentes{columns:3;column-gap:30px;line-height:1.7}.ju-artistas{align-items:start}.ju-artistas .obg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.ju-artistas .obg img{width:100%;height:130px;object-fit:contain}.ju-artistas .obg a{min-width:0}.ju-preselecao>h4{color:var(--am);font-size:22px}@media(max-width:700px){.controle-pendentes{columns:1}.ju-artistas .obg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 .contatos-camila{margin:20px 0 30px;padding:22px;border:1px solid var(--line);background:var(--bg2)}.contatos-camila h3{margin:0 0 10px;color:var(--vd,var(--verde-bandeira))}.contatos-camila>p{font-size:14px;line-height:1.6;color:var(--soft)}.contatos-camila-grupos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:22px}.contatos-camila h4{color:var(--am);margin:0 0 12px}.contatos-camila ul{list-style:none;margin:0;padding:0}.contatos-camila li{font-size:15px;line-height:1.6;margin:9px 0;overflow-wrap:anywhere}.contato-check{color:var(--vd,var(--verde-bandeira));font-weight:800;display:inline-block;margin-right:7px}.contato-camila{color:var(--vd,var(--verde-bandeira))}.convite-status .contato-camila{font-weight:600}@media(max-width:700px){.contatos-camila-grupos{grid-template-columns:1fr;gap:22px}.contatos-camila{padding:17px}.contatos-camila li{margin:8px 0}}
 
@@ -619,116 +621,9 @@ html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
 <div class="top"><div class="fd-logo-kv"><img alt="Festival do Brasil" class="logo" src="marca/fb-logo-horizontal-white.svg"/></div><div class="fd-capa-data"><time class="fd-data" datetime="2027-01-05" aria-label="05 JAN 2027"><span>05</span> <span>JAN</span> <span>2027</span></time><span>Brasília</span></div></div>
 <h1 style="position:absolute;left:-9999px">Festival do Brasil · Interlúdios</h1>
 <p class="lead">Caderno de<br>criação visual</p>
-<a class="convites-resumo" href="#controle-convites"><strong>28</strong> aceitos ou liberados <span>·</span> <strong>66</strong> a confirmar <small>Artistas visuais, fotógrafos e acervos · 94 nomes no controle de convites</small></a></div><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span>
+</div><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span>
 </header>
 <main class="band" hidden="" id="solo"></main>
-<div class="band" style="padding-block:20px">
-<div class="wrap facts">
-<div><b>8 + M</b><span>interlúdios + manifesto</span></div><div><b>2 + 3 MIN</b><span>patrocínio + interlúdio</span></div><div><b>8</b><span>vídeos de patrocínio</span></div><div><b>14H–1H</b><span><time class="fd-data" datetime="2027-01-05" aria-label="05 JAN 2027"><span>05</span> <span>JAN</span> <span>2027</span></time></span></div><div><b>5 + 4</b><span>telas + estrelas</span></div><div><b>30/12</b><span>tudo pronto</span></div>
-</div>
-</div>
-<section class="band alt" id="interludios" style="padding-top:28px" tabindex="-1">
-<div class="wrap">
-<header class="fd-cartaz fd-secao-titulo" data-kv="azul"><h2 style="margin-bottom:8px">Roteiro do Festival do Brasil</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header>
-<p style="font-size:15px;margin-bottom:4px;max-width:none"><time class="fd-data" datetime="2027-01-05" aria-label="05 JAN 2027"><span>05</span> <span>JAN</span> <span>2027</span></time> · 14h00 à 01h00</p>
-<details class="rt-notas"><summary>Plano A · 10/12 · orientações e horários</summary><p>Antes do festival, às 10h, posse no Congresso. Cada passagem tem 2 min de patrocínio nos telões e 3 min de interlúdio (duração provisória). Discurso do presidente Lula das 19h00 às 19h35, seguido do Manifesto. Horários previstos.</p></details>
-<details class="mila-geral"><summary>Orientações gerais da Mila</summary><div><p>ao fim de cada show entra um bloco de 2 minutos com conteúdo dos patrocinadores e, em seguida, um interlúdio audiovisual de até 3 minutos, que prepara o público para o show seguinte. Juntos, os interlúdios são uma homenagem ao Brasil com S e à nossa cultura plural, para além dos estereótipos. O povo brasileiro é o protagonista, com sua diversidade de cultura, arte, festas, povos e lutas. A proposta é um Brasil para ser sentido, para fortalecer a autoestima do brasileiro e convidar o mundo a conhecer nosso país. As imagens vêm de acervos, fotógrafos, cineastas e artistas visuais brasileiros, e cada bloco tem trilha sonora própria. Os interlúdios audiovisuais serão criados por uma equipe de artistas visuais, designers, animadores, fotógrafos, cineastas, programadores tecnológicos e roteiristas, com direção artística de Batman Zavareze.</p><p><b>Programação extra palco:</b> início da posse às 10h; desfile em carro aberto ou fechado, posse no Congresso e presidente no Planalto; fim da posse às 13h. Festival das 14h à 01h00.</p><p class="small">Observações do roteiro da Mila mantidas como referência. A sequência, os horários e as durações atuais seguem a planilha de 10/12/2026.</p></div></details>
-<div aria-label="Tipos de conteúdo" class="rt-legenda"><span class="rt-p1">Show · Palco 1</span><span class="rt-p2">Show · Palco 2</span><span class="rt-interludio">Interlúdio</span><span class="rt-presidente">Fala do presidente</span></div>
-<p class="lbl" style="margin-bottom:12px">Sequência do roteiro</p>
-<p class="rt-acesso"><span aria-hidden="true">i</span>Clique no título de cada box para acessar o conteúdo.</p>
-<div aria-label="Sequência principal do roteiro" class="strip" id="strip"></div>
-<details class="rt-reserva"><summary>Sem posição no roteiro · 2 conteúdos</summary><div class="rt-reserva-links"><a href="#i11">Gente ↗</a><a href="#i14">Mulheres do Samba ↗</a></div></details>
-</div>
-</section>
-<section class="band" id="artistas"><div class="wrap"><header class="fd-cartaz fd-secao-titulo" data-kv="vermelho"><h2>Artistas, fotógrafos e obras</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header><p class="artistas-intro">Uma ficha por artista ou acervo, com obras, fontes e encaminhamentos. Atualização: 15/12/2026.</p><p class="small">O aceite do convite e a formalização do uso são etapas distintas. O recebimento dos arquivos em alta aparece em cada ficha.</p><div class="artistas-ferramentas"><label for="artistas-busca">Buscar artista, obra ou responsável<input id="artistas-busca" type="search" placeholder="Digite um nome ou uma obra" autocomplete="off"></label><label for="artistas-responsavel">Responsável pelo contato<select id="artistas-responsavel"><option value="">Todos</option><option>Tati</option><option>Batman</option><option>Bebeto</option><option>Ju</option><option>Camila</option><option>A definir</option></select></label></div><nav class="artistas-status-nav" aria-label="Status dos artistas"><a href="#artistas-formalizacao">Em formalização <span data-total="formalizacao"></span></a><a href="#artistas-aguardando-camila">Aguardando Camila <span data-total="aguardando-camila"></span></a><a href="#artistas-pendentes">Contatos e retornos pendentes <span data-total="pendentes"></span></a></nav><p id="artistas-resultados" class="small" aria-live="polite"></p><div id="artistas-catalogo"></div><p id="artistas-vazio" hidden>Nenhum artista encontrado. Tente outro nome.</p><details class="artistas-convite"><summary>Modelo de convite e temas de pesquisa</summary><div class="cv1"><p class="lbl">Carta convite · 1º contato</p><p>Salve!</p><p>Estamos fazendo a curadoria de conteúdos visuais que irão compor o cenário dos shows e interlúdios poéticos da posse do Presidente Lula, em 5 de janeiro de 2027, início de seu 4º mandato.</p><p>Seria uma honra ter parte de sua obra exposta em nossa narrativa do Festival do Brasil. Importante ressaltar que seus trabalhos serão exibidos em cenário de enormes telas de LED de alta definição nos 2 palcos do Festival, a partir das 14 horas do dia da posse do Presidente Lula.</p><p>Suas obras seriam apresentadas enaltecendo a perspectiva artístico-cultural dos muitos Brasis que somos e desejamos.</p><p>Se você estiver interessado em participar depois desse nosso 1º contato, pediremos de imediato que nossa produtora Camila Leal te escreva, envie a proposta formal, links de envio dos acervos em alta etc.</p><p>E desde já, muito obrigado e parabéns pela sua obra de imensa grandeza!</p></div>
-<div class="tms"><span class="tag">Desejo utopia</span><span class="tag">Re-utopia</span><span class="tag">Amanhã, será um lindo dia</span><span class="tag">Rever</span><span class="tag">O que é o que não pode ser</span><span class="tag">Delírio</span><span class="tag">Ontem choveu no futuro</span><span class="tag">Amar se aprende amando</span></div>
-</details></div></section><section class="band drive-band" id="acervo-drive"><div class="wrap"><section class="drive-visuais" id="drive-visuais"><header class="fd-cartaz fd-secao-titulo" data-kv="amarelo"><h3>Drive · Visuais Festival do Brasil</h3><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header><p class="lbl">Acervo de produção</p><div class="drive-atalhos"><a href="https://drive.google.com/drive/folders/1gAtFSX0HCCNjRGHHwqzPxDu1xDnlRGjc?usp=sharing" rel="noopener" target="_blank"><strong>IDV</strong><span aria-hidden="true">↗</span></a><a href="https://drive.google.com/drive/folders/1mAoVewAlXM2YGkMvuRJFwRq4Z74H21kG?usp=sharing" rel="noopener" target="_blank"><strong>Pasta raiz · FB_AUDIOVISUAL</strong><span aria-hidden="true">↗</span></a><a href="https://drive.google.com/drive/folders/1srWss-aftL7ZlMTqMR5LKuQlydR2uQ2U" rel="noopener" target="_blank"><strong>FB_2027_CRIAÇÃO</strong><span aria-hidden="true">↗</span></a><a href="https://drive.google.com/drive/folders/1HFFGS0I23s_mmyFhiA4vRN8PNkq8qWyN?usp=sharing" rel="noopener" target="_blank"><strong>FB_2027_TRILHA_INTERLÚDIOS</strong><span aria-hidden="true">↗</span></a><a href="https://drive.google.com/drive/folders/1BdF92qI0b4ws19r_o8uATU0H3agzDD-D?usp=sharing" rel="noopener" target="_blank"><strong>Artistas convidados</strong><span aria-hidden="true">↗</span></a><a href="https://drive.google.com/drive/folders/1tH4agKkmsPHzbgQHhgrVWBABPozYog6o" rel="noopener" target="_blank"><strong>Referências Embratur</strong><span aria-hidden="true">↗</span></a></div></section></div></section>
-<section class="band alt" id="pesquisa">
-<div class="wrap">
-<header class="fd-cartaz fd-secao-titulo" data-kv="roxo"><h2>Imagens de arquivos</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header>
-<div aria-live="polite" class="feat" id="pfeat" tabindex="-1"></div>
-<h3>Fontes</h3>
-<div class="arts" id="parts"></div>
-</div>
-</section>
-<section class="band" id="campanha">
-<div class="wrap">
-<header class="fd-cartaz fd-secao-titulo" data-kv="azul"><h2>Material da campanha</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header>
-<p class="small">Imagens e vídeos de campanha que podemos aproveitar. Clique num vídeo para assistir grande; as bandeiras dos estados ficam juntas numa pasta.</p>
-<p class="obs" style="max-width:900px">Uso dos vídeos: o Paulinho pediu para ver os trechos que queremos usar. A princípio, sem problemas em usar.</p>
-<div class="arts" id="cparts"></div>
-<div aria-live="polite" class="feat" hidden="" id="cfeat" style="margin-top:28px" tabindex="-1"></div>
-</div>
-</section>
-<section class="band alt" id="embratur"><div class="wrap"><header class="fd-cartaz fd-secao-titulo" data-kv="vermelho"><h2>Embratur</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header><p class="rule">Linhas narrativas e referências para incorporar conceitualmente ao roteiro do Festival do Brasil.</p><p><a href="https://drive.google.com/drive/folders/1KBiws2bHoUfSVWnEZ6ZB68allrarR_5w" rel="noopener" target="_blank">Abrir a pasta de vídeos da Embratur ↗</a></p><div class="embratur-eixos"><article><h3>Essência / missão</h3><ul><li>Promoção internacional</li><li>Brasil no mundo</li><li>Atrair turistas e divisas</li><li>Imagem do país</li><li>Destino Brasil</li><li>Todas as regiões brasileiras</li><li>Oferta turística autêntica</li><li>Turismo de lazer e negócios</li></ul></article><article><h3>Identidade e marca</h3><ul><li>Brasil com S</li><li>Marca Brasil</li><li>Natureza</li><li>Cultura</li><li>Alegria</li><li>Fé</li><li>Festas populares</li><li>Luminosidade</li><li>Céus e águas</li><li>Receptividade</li><li>Autenticidade</li><li>Diversidade</li><li>Afroturismo</li><li>Biodiversidade</li></ul></article><article><h3>Valores</h3><ul><li>Sustentabilidade</li><li>Estratégia</li><li>Gestão de dados</li><li>Democracia</li><li>Direitos humanos</li><li>Valorização da diversidade</li><li>Inclusão</li></ul></article><article><h3>Impacto econômico e social</h3><ul><li>Emprego e renda</li><li>Pequenos negócios</li><li>Desenvolvimento sustentável</li></ul></article><article><h3>Como a Embratur atua</h3><ul><li>Articulação</li><li>Parceria</li><li>Integração com o mercado e o poder público</li><li>Conectividade aérea</li><li>Captação de eventos</li><li>Inteligência de dados e mercados</li><li>Inovação</li></ul></article></div><h3>Vídeos de referência</h3><div class="embratur-videos"><article class="embratur-video"><h4>Identidade visual</h4><button aria-label="Assistir Identidade visual" class="embratur-play" data-embratur-video="1CQN38rMkhtwGWXVh7efWxybfq0iHYPlD" type="button">▶ Assistir vídeo</button><p><a href="https://drive.google.com/file/d/1CQN38rMkhtwGWXVh7efWxybfq0iHYPlD/view?usp=drivesdk" rel="noopener" target="_blank">Abrir no Drive ↗</a></p></article><article class="embratur-video"><h4>Campanha EUA 2026 - THERES NO PLACE LIKE BRASIL</h4><button aria-label="Assistir Campanha EUA 2026 - THERES NO PLACE LIKE BRASIL" class="embratur-play" data-embratur-video="1Rh5iOu2VmH27i_p8e7Cn379HiA815xEI" type="button">▶ Assistir vídeo</button><p><a href="https://drive.google.com/file/d/1Rh5iOu2VmH27i_p8e7Cn379HiA815xEI/view?usp=drivesdk" rel="noopener" target="_blank">Abrir no Drive ↗</a></p></article><article class="embratur-video"><h4>Campanha Europa 2026 - Turismo Regenerativo</h4><button aria-label="Assistir CAMPANHA EUROPA 2026 - TURISMO REGENERATIVO" class="embratur-play" data-embratur-video="1oQF-yfQPYlc7-ynH0mnc84UO32Hb3gwz" type="button">▶ Assistir vídeo</button><p><a href="https://drive.google.com/file/d/1oQF-yfQPYlc7-ynH0mnc84UO32Hb3gwz/view?usp=drivesdk" rel="noopener" target="_blank">Abrir no Drive ↗</a></p></article><article class="embratur-video"><h4>Theres No Place Like Brasil</h4><button aria-label="Assistir THERES NO PLACE LIKE BRASIL" class="embratur-play" data-embratur-video="1wdz1LoKObCXtnWuNz0nUuwKazzolSzVg" type="button">▶ Assistir vídeo</button><p><a href="https://drive.google.com/file/d/1wdz1LoKObCXtnWuNz0nUuwKazzolSzVg/view?usp=drivesdk" rel="noopener" target="_blank">Abrir no Drive ↗</a></p></article><article class="embratur-video"><h4>Dear Amazon Ptbr</h4><button aria-label="Assistir DEAR AMAZON PTBR" class="embratur-play" data-embratur-video="1Nn3vYr18z3a9IeZKBv9gGXPgRINSvII1" type="button">▶ Assistir vídeo</button><p><a href="https://drive.google.com/file/d/1Nn3vYr18z3a9IeZKBv9gGXPgRINSvII1/view?usp=drivesdk" rel="noopener" target="_blank">Abrir no Drive ↗</a></p></article><article class="embratur-video"><h4>Softpower Ptbr</h4><button aria-label="Assistir SOFTPOWER PTBR" class="embratur-play" data-embratur-video="1tdr_akNuX07_jHj0AIH0Gg3cVM8RKrvD" type="button">▶ Assistir vídeo</button><p><a href="https://drive.google.com/file/d/1tdr_akNuX07_jHj0AIH0Gg3cVM8RKrvD/view?usp=drivesdk" rel="noopener" target="_blank">Abrir no Drive ↗</a></p></article></div></div></section><section class="band alt" id="personagens">
-<div class="wrap">
-<header class="fd-cartaz fd-secao-titulo" data-kv="amarelo"><h2>O Brasil profundo</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header>
-<p class="small">Dica do Bebeto: os personagens que, no olhar do presidente, representam o Brasil de verdade, como dizia Machado de Assis e ecoou Ariano Suassuna.</p>
-<div class="ppl" id="ppl"></div>
-<div aria-label="Frases do Brasil profundo" class="frases-brasil">
-<blockquote><p class="br-frase">“A floresta fala, e é preciso aprender a ouvir.”</p><cite class="br-frase-autor">Ailton Krenak</cite></blockquote>
-</div>
-</div>
-</section>
-<section class="band" id="palco">
-<div class="wrap">
-<header class="fd-cartaz fd-secao-titulo" data-kv="roxo"><h2>O palco: onde entra cada imagem</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header>
-<p class="rule">Visto da plateia, o Palco 1 fica à esquerda e o Palco 2 à direita, com a tela 03 no centro, entre os dois. Os dois palcos são iguais.</p>
-<h3>O palco inteiro</h3>
-<div class="pl-fig"><img alt="Render frontal do palco com as telas 01 a 05 e as estrelas 06 a 09 numeradas" loading="lazy" src="img/palco_telas_numeradas.jpg"/><span class="st">Estrelas 06 a 09 · na fachada</span></div>
-<div class="pl-br">
-<div style="left:12.19%;width:33.49%"><b>Palco 1</b><span>01 frente · 02 fundo</span></div>
-<div class="c" style="left:45.68%;width:8.7%"><b>Centro</b><span>03 frente</span></div>
-<div style="left:54.38%;width:33.48%"><b>Palco 2</b><span>04 fundo · 05 frente</span></div>
-</div>
-<p class="small" style="margin-top:14px">Render do palco na versão ajustada (02/12), do caderno do Caio. Imagem meramente ilustrativa. As torres de delay (10 a 13) ficam na plateia.</p>
-</div>
-</section>
-<section class="band alt" id="escopo">
-<div class="wrap">
-<header class="fd-cartaz fd-secao-titulo" data-kv="azul"><h2>Escopo</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header>
-<p class="rule">O que a equipe de visuais entrega, tudo no pixel map (telas 01 a 05, estrelas e torres) até 30/12.</p>
-<div class="dlv">
-<div class="w"><b>8</b><h4>Shows</h4><ul class="sl"><li><em>1 × 90 min</em>BaianaSystem e Nação Zumbi</li><li><em>1 × 80 min</em>Arranjo Rock</li><li><em>4 × 75 min</em>Arranjo Urbano; Arranjo Pop; Coletivo 2; Coletivo 1</li><li><em>1 × 50 min</em>RW convida MM</li><li><em>1 × 45 min</em>Igor Kannário</li></ul><span class="tag r">Tela nos shows: a confirmar</span></div>
-<div class="w"><b>8</b><h4>Interlúdios</h4><ul class="sl"><li><em>1 × 5 min</em>01 · Reels da Silva</li><li><em>7 × 3 min</em>02 · Pérola Negra; 03 · RESISTENCIA / REESISTENCIA; 04 · Feminino Plural; 05 · Lula e Legado; 06 · Cultura é; 07 · Brasis; 08 · Onde o sol inventa o mundo</li><li><em>1 × 5 min</em>M · BRASIL COM S</li><li><em>13 min</em>09 · A frase (timecode), dispersão do público</li></ul><span class="tag r">Duração: provisória</span></div>
-<div><b>3</b><h4>Vinhetas do logo</h4><p>Logo do Festival, 30 s cada.</p><p class="who"><span>Quem faz</span>B Leite e Rodrigo</p></div>
-<div><b>6</b><h4>Loops genéricos</h4><p>Feitos com elementos da IDV.</p><p class="who"><span>Quem faz</span>3 Letícia · 3 Chico</p><span class="tag r">Duração: a confirmar</span></div>
-<div><b>2</b><h4>Athos Bulcão</h4><p>Um com as bandeiras dos estados da IDV e outro com os ícones da IDV.</p><p class="who"><span>Quem faz</span>Grazzi e Tati</p></div>
-<div><b>9</b><h4>Programação</h4><p>Programação do Festival em cada intervalo e troca de palco (9 trocas).</p><p class="who"><span>Quem faz</span>B Leite e Rodrigo</p><span class="tag r">Versões: a confirmar</span></div>
-<div><b>9</b><h4>Chamada das bandas</h4><p>Nome do grupo com a IDV, uma por show.</p><p class="who"><span>Quem faz</span>B Leite e Rodrigo</p><span class="tag r">Convidados: a confirmar</span></div>
-<div><b>6+</b><h4>Avisos</h4><p>Água, banheiros, fraldários, alimentação, em breve e próxima atração.</p><p class="who"><span>Quem faz</span>B Leite e Rodrigo</p><span class="tag r">Lista final: a confirmar</span></div>
-</div>
-</div>
-</section>
-<section class="band" id="equipe">
-<div class="wrap">
-<header class="fd-cartaz fd-secao-titulo" data-kv="vermelho"><h2>Equipe e quem faz o quê</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header>
-<h3>Equipe em números</h3>
-<div class="facts" id="num"></div>
-<h3>Equipe em Brasília</h3>
-<div class="ppl2" id="eqb"></div>
-<h3>Equipe remota</h3>
-<div class="ppl2" id="eqr"></div>
-<section aria-label="Reforço da equipe" class="equipe-complemento">
-<h3>Consultoria curatorial</h3><div class="ppl2" id="eq-consultoria"></div>
-<h3>Reforço da equipe</h3>
-<p class="equipe-retorno"><b>Obs.:</b> Aguardando retorno da Camila.</p>
-<h4>Fotografia · Brasília</h4>
-<p class="small">Duas fotógrafas para os olhares poético e documental.</p>
-<div class="ppl2" id="eq-fotografas"></div>
-<h4>Assistentes de fotografia · 2 vagas</h4>
-<div class="ppl2" id="eq-assistentes"></div>
-<h4>Artistas visuais · 2 vagas</h4>
-<div class="ppl2" id="eqp"></div>
-</section>
-</div>
-</section>
-<section class="band alt" id="telas">
-<div class="wrap">
-<header class="fd-cartaz fd-secao-titulo" data-kv="amarelo"><h2>Pixel map</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header>
-<p><a class="cd-dl ext" href="https://zionproduz.github.io/fb2027-pixel-map-site/" rel="noopener" target="_blank">Abrir o caderno de pixel map do Caio ↗</a></p>
-</div>
-</section>
 <section class="band" id="idv">
 <div class="wrap">
 <header class="fd-cartaz fd-secao-titulo" data-kv="roxo"><h2>Identidade visual</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header>
@@ -772,6 +667,110 @@ html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
 </div>
 <h3>Série 4L</h3>
 <div class="four"><img alt="" src="img/kv26.jpg"/><img alt="" src="img/kv27.jpg"/><img alt="" src="img/kv28.jpg"/><img alt="" src="img/kv29.jpg"/><img alt="" src="img/kv30.jpg"/></div>
+</div>
+</section>
+<section class="band alt" id="escopo">
+<div class="wrap">
+<header class="fd-cartaz fd-secao-titulo" data-kv="azul"><h2>Escopo</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header>
+<p class="rule">O que a equipe de visuais entrega, tudo no pixel map (telas 01 a 05, estrelas e torres) até 30/12.</p>
+<div class="dlv">
+<div class="w"><b>8</b><h4>Shows</h4><ul class="sl"><li><em>1 × 90 min</em>BaianaSystem e Nação Zumbi</li><li><em>1 × 80 min</em>Arranjo Rock</li><li><em>4 × 75 min</em>Arranjo Urbano; Arranjo Pop; Coletivo 2; Coletivo 1</li><li><em>1 × 50 min</em>RW convida MM</li><li><em>1 × 45 min</em>Igor Kannário</li></ul><span class="tag r">Tela nos shows: a confirmar</span></div>
+<div class="w"><b>8</b><h4>Interlúdios</h4><ul class="sl"><li><em>1 × 5 min</em>01 · Reels da Silva</li><li><em>7 × 3 min</em>02 · Pérola Negra; 03 · RESISTENCIA / REESISTENCIA; 04 · Feminino Plural; 05 · Lula e Legado; 06 · Cultura é; 07 · Brasis; 08 · Onde o sol inventa o mundo</li><li><em>1 × 5 min</em>M · BRASIL COM S</li><li><em>13 min</em>09 · A frase (timecode), dispersão do público</li></ul><span class="tag r">Duração: provisória</span></div>
+<div><b>3</b><h4>Vinhetas do logo</h4><p>Logo do Festival, 30 s cada.</p><p class="who"><span>Quem faz</span>B Leite e Rodrigo</p></div>
+<div><b>6</b><h4>Loops genéricos</h4><p>Feitos com elementos da IDV.</p><p class="who"><span>Quem faz</span>3 Letícia · 3 Chico</p><span class="tag r">Duração: a confirmar</span></div>
+<div><b>2</b><h4>Athos Bulcão</h4><p>Um com as bandeiras dos estados da IDV e outro com os ícones da IDV.</p><p class="who"><span>Quem faz</span>Grazzi e Tati</p></div>
+<div><b>9</b><h4>Programação</h4><p>Programação do Festival em cada intervalo e troca de palco (9 trocas).</p><p class="who"><span>Quem faz</span>B Leite e Rodrigo</p><span class="tag r">Versões: a confirmar</span></div>
+<div><b>9</b><h4>Chamada das bandas</h4><p>Nome do grupo com a IDV, uma por show.</p><p class="who"><span>Quem faz</span>B Leite e Rodrigo</p><span class="tag r">Convidados: a confirmar</span></div>
+<div><b>6+</b><h4>Avisos</h4><p>Água, banheiros, fraldários, alimentação, em breve e próxima atração.</p><p class="who"><span>Quem faz</span>B Leite e Rodrigo</p><span class="tag r">Lista final: a confirmar</span></div>
+</div>
+</div>
+</section>
+<section class="band" id="equipe">
+<div class="wrap">
+<header class="fd-cartaz fd-secao-titulo" data-kv="vermelho"><h2>Equipe e quem faz o quê</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header>
+<h3>Equipe em números</h3>
+<div class="facts" id="num"></div>
+<h3>Equipe em Brasília</h3>
+<div class="ppl2" id="eqb"></div>
+<h3>Equipe remota</h3>
+<div class="ppl2" id="eqr"></div>
+<section aria-label="Reforço da equipe" class="equipe-complemento">
+<h3>Consultoria curatorial</h3><div class="ppl2" id="eq-consultoria"></div>
+<h3>Reforço da equipe</h3>
+<p class="equipe-retorno"><b>Obs.:</b> Aguardando retorno da Camila.</p>
+<h4>Fotografia · Brasília</h4>
+<p class="small">Duas fotógrafas para os olhares poético e documental.</p>
+<div class="ppl2" id="eq-fotografas"></div>
+<h4>Assistentes de fotografia · 2 vagas</h4>
+<div class="ppl2" id="eq-assistentes"></div>
+<h4>Artistas visuais · 2 vagas</h4>
+<div class="ppl2" id="eqp"></div>
+</section>
+</div>
+</section>
+<section class="band alt" id="interludios" style="padding-top:28px" tabindex="-1">
+<div class="wrap">
+<header class="fd-cartaz fd-secao-titulo" data-kv="azul"><h2 style="margin-bottom:8px">Roteiro do Festival do Brasil</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header>
+<p style="font-size:15px;margin-bottom:4px;max-width:none"><time class="fd-data" datetime="2027-01-05" aria-label="05 JAN 2027"><span>05</span> <span>JAN</span> <span>2027</span></time> · 14h00 à 01h00</p>
+<details class="rt-notas"><summary>Plano A · 10/12 · orientações e horários</summary><p>Antes do festival, às 10h, posse no Congresso. Cada passagem tem 2 min de patrocínio nos telões e 3 min de interlúdio (duração provisória). Discurso do presidente Lula das 19h00 às 19h35, seguido do Manifesto. Horários previstos.</p></details>
+<details class="mila-geral"><summary>Orientações gerais da Mila</summary><div><p>ao fim de cada show entra um bloco de 2 minutos com conteúdo dos patrocinadores e, em seguida, um interlúdio audiovisual de até 3 minutos, que prepara o público para o show seguinte. Juntos, os interlúdios são uma homenagem ao Brasil com S e à nossa cultura plural, para além dos estereótipos. O povo brasileiro é o protagonista, com sua diversidade de cultura, arte, festas, povos e lutas. A proposta é um Brasil para ser sentido, para fortalecer a autoestima do brasileiro e convidar o mundo a conhecer nosso país. As imagens vêm de acervos, fotógrafos, cineastas e artistas visuais brasileiros, e cada bloco tem trilha sonora própria. Os interlúdios audiovisuais serão criados por uma equipe de artistas visuais, designers, animadores, fotógrafos, cineastas, programadores tecnológicos e roteiristas, com direção artística de Batman Zavareze.</p><p><b>Programação extra palco:</b> início da posse às 10h; desfile em carro aberto ou fechado, posse no Congresso e presidente no Planalto; fim da posse às 13h. Festival das 14h à 01h00.</p><p class="small">Observações do roteiro da Mila mantidas como referência. A sequência, os horários e as durações atuais seguem a planilha de 10/12/2026.</p></div></details>
+<div aria-label="Tipos de conteúdo" class="rt-legenda"><span class="rt-p1">Show · Palco 1</span><span class="rt-p2">Show · Palco 2</span><span class="rt-interludio">Interlúdio</span><span class="rt-presidente">Fala do presidente</span></div>
+<p class="lbl" style="margin-bottom:12px">Sequência do roteiro</p>
+<p class="rt-acesso"><span aria-hidden="true">i</span>Clique no título de cada box para acessar o conteúdo.</p>
+<div aria-label="Sequência principal do roteiro" class="strip" id="strip"></div>
+<details class="rt-reserva"><summary>Sem posição no roteiro · 2 conteúdos</summary><div class="rt-reserva-links"><a href="#i11">Gente ↗</a><a href="#i14">Mulheres do Samba ↗</a></div></details>
+</div>
+</section>
+<section class="band drive-band" id="acervo-drive"><div class="wrap"><section class="drive-visuais" id="drive-visuais"><header class="fd-cartaz fd-secao-titulo" data-kv="amarelo"><h3>Drive · Visuais Festival do Brasil</h3><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header><p class="lbl">Acervo de produção</p><div class="drive-atalhos"><a href="https://drive.google.com/drive/folders/1gAtFSX0HCCNjRGHHwqzPxDu1xDnlRGjc?usp=sharing" rel="noopener" target="_blank"><strong>IDV</strong><span aria-hidden="true">↗</span></a><a href="https://drive.google.com/drive/folders/1mAoVewAlXM2YGkMvuRJFwRq4Z74H21kG?usp=sharing" rel="noopener" target="_blank"><strong>Pasta raiz · FB_AUDIOVISUAL</strong><span aria-hidden="true">↗</span></a><a href="https://drive.google.com/drive/folders/1srWss-aftL7ZlMTqMR5LKuQlydR2uQ2U" rel="noopener" target="_blank"><strong>FB_2027_CRIAÇÃO</strong><span aria-hidden="true">↗</span></a><a href="https://drive.google.com/drive/folders/1HFFGS0I23s_mmyFhiA4vRN8PNkq8qWyN?usp=sharing" rel="noopener" target="_blank"><strong>FB_2027_TRILHA_INTERLÚDIOS</strong><span aria-hidden="true">↗</span></a><a href="https://drive.google.com/drive/folders/1BdF92qI0b4ws19r_o8uATU0H3agzDD-D?usp=sharing" rel="noopener" target="_blank"><strong>Artistas convidados</strong><span aria-hidden="true">↗</span></a><a href="https://drive.google.com/drive/folders/1tH4agKkmsPHzbgQHhgrVWBABPozYog6o" rel="noopener" target="_blank"><strong>Referências Embratur</strong><span aria-hidden="true">↗</span></a></div></section></div></section>
+<section class="band" id="artistas"><div class="wrap"><header class="fd-cartaz fd-secao-titulo" data-kv="vermelho"><h2>Artistas, fotógrafos e obras</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header><p class="artistas-intro">Uma ficha por artista ou acervo, com obras, fontes e encaminhamentos. Atualização: 15/12/2026.</p><p class="small">O aceite do convite e a formalização do uso são etapas distintas. O recebimento dos arquivos em alta aparece em cada ficha.</p><div class="artistas-ferramentas"><label for="artistas-busca">Buscar artista, obra ou responsável<input id="artistas-busca" type="search" placeholder="Digite um nome ou uma obra" autocomplete="off"></label><label for="artistas-responsavel">Responsável pelo contato<select id="artistas-responsavel"><option value="">Todos</option><option>Tati</option><option>Batman</option><option>Bebeto</option><option>Ju</option><option>Camila</option><option>A definir</option></select></label></div><nav class="artistas-status-nav" aria-label="Status dos artistas"><a href="#artistas-formalizacao">Em formalização <span data-total="formalizacao"></span></a><a href="#artistas-aguardando-camila">Aguardando Camila <span data-total="aguardando-camila"></span></a><a href="#artistas-pendentes">Contatos e retornos pendentes <span data-total="pendentes"></span></a></nav><p id="artistas-resultados" class="small" aria-live="polite"></p><div id="artistas-catalogo"></div><p id="artistas-vazio" hidden>Nenhum artista encontrado. Tente outro nome.</p><details class="artistas-convite"><summary>Modelo de convite e temas de pesquisa</summary><div class="cv1"><p class="lbl">Carta convite · 1º contato</p><p>Salve!</p><p>Estamos fazendo a curadoria de conteúdos visuais que irão compor o cenário dos shows e interlúdios poéticos da posse do Presidente Lula, em 5 de janeiro de 2027, início de seu 4º mandato.</p><p>Seria uma honra ter parte de sua obra exposta em nossa narrativa do Festival do Brasil. Importante ressaltar que seus trabalhos serão exibidos em cenário de enormes telas de LED de alta definição nos 2 palcos do Festival, a partir das 14 horas do dia da posse do Presidente Lula.</p><p>Suas obras seriam apresentadas enaltecendo a perspectiva artístico-cultural dos muitos Brasis que somos e desejamos.</p><p>Se você estiver interessado em participar depois desse nosso 1º contato, pediremos de imediato que nossa produtora Camila Leal te escreva, envie a proposta formal, links de envio dos acervos em alta etc.</p><p>E desde já, muito obrigado e parabéns pela sua obra de imensa grandeza!</p></div>
+<div class="tms"><span class="tag">Desejo utopia</span><span class="tag">Re-utopia</span><span class="tag">Amanhã, será um lindo dia</span><span class="tag">Rever</span><span class="tag">O que é o que não pode ser</span><span class="tag">Delírio</span><span class="tag">Ontem choveu no futuro</span><span class="tag">Amar se aprende amando</span></div>
+</details></div></section>
+<section class="band alt" id="pesquisa">
+<div class="wrap">
+<header class="fd-cartaz fd-secao-titulo" data-kv="roxo"><h2>Imagens de arquivos</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header>
+<div aria-live="polite" class="feat" id="pfeat" tabindex="-1"></div>
+<h3>Fontes</h3>
+<div class="arts" id="parts"></div>
+</div>
+</section>
+<section class="band" id="campanha">
+<div class="wrap">
+<header class="fd-cartaz fd-secao-titulo" data-kv="azul"><h2>Material da campanha</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header>
+<p class="small">Imagens e vídeos de campanha que podemos aproveitar. Clique num vídeo para assistir grande; as bandeiras dos estados ficam juntas numa pasta.</p>
+<p class="obs" style="max-width:900px">Uso dos vídeos: o Paulinho pediu para ver os trechos que queremos usar. A princípio, sem problemas em usar.</p>
+<div class="arts" id="cparts"></div>
+<div aria-live="polite" class="feat" hidden="" id="cfeat" style="margin-top:28px" tabindex="-1"></div>
+</div>
+</section>
+<section class="band" id="palco">
+<div class="wrap">
+<header class="fd-cartaz fd-secao-titulo" data-kv="roxo"><h2>O palco: onde entra cada imagem</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header>
+<p class="rule">Visto da plateia, o Palco 1 fica à esquerda e o Palco 2 à direita, com a tela 03 no centro, entre os dois. Os dois palcos são iguais.</p>
+<h3>O palco inteiro</h3>
+<div class="pl-fig"><img alt="Render frontal do palco com as telas 01 a 05 e as estrelas 06 a 09 numeradas" loading="lazy" src="img/palco_telas_numeradas.jpg"/><span class="st">Estrelas 06 a 09 · na fachada</span></div>
+<div class="pl-br">
+<div style="left:12.19%;width:33.49%"><b>Palco 1</b><span>01 frente · 02 fundo</span></div>
+<div class="c" style="left:45.68%;width:8.7%"><b>Centro</b><span>03 frente</span></div>
+<div style="left:54.38%;width:33.48%"><b>Palco 2</b><span>04 fundo · 05 frente</span></div>
+</div>
+<p class="small" style="margin-top:14px">Render do palco na versão ajustada (02/12), do caderno do Caio. Imagem meramente ilustrativa. As torres de delay (10 a 13) ficam na plateia.</p>
+</div>
+</section>
+<section class="band alt" id="telas">
+<div class="wrap">
+<header class="fd-cartaz fd-secao-titulo" data-kv="amarelo"><h2>Pixel map</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header>
+<p><a class="cd-dl ext" href="https://zionproduz.github.io/fb2027-pixel-map-site/" rel="noopener" target="_blank">Abrir o caderno de pixel map do Caio ↗</a></p>
+</div>
+</section>
+<section class="band alt" id="embratur"><div class="wrap"><header class="fd-cartaz fd-secao-titulo" data-kv="vermelho"><h2>Embratur</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header><p class="rule">Linhas narrativas e referências para incorporar conceitualmente ao roteiro do Festival do Brasil.</p><p><a href="https://drive.google.com/drive/folders/1KBiws2bHoUfSVWnEZ6ZB68allrarR_5w" rel="noopener" target="_blank">Abrir a pasta de vídeos da Embratur ↗</a></p><div class="embratur-eixos"><article><h3>Essência / missão</h3><ul><li>Promoção internacional</li><li>Brasil no mundo</li><li>Atrair turistas e divisas</li><li>Imagem do país</li><li>Destino Brasil</li><li>Todas as regiões brasileiras</li><li>Oferta turística autêntica</li><li>Turismo de lazer e negócios</li></ul></article><article><h3>Identidade e marca</h3><ul><li>Brasil com S</li><li>Marca Brasil</li><li>Natureza</li><li>Cultura</li><li>Alegria</li><li>Fé</li><li>Festas populares</li><li>Luminosidade</li><li>Céus e águas</li><li>Receptividade</li><li>Autenticidade</li><li>Diversidade</li><li>Afroturismo</li><li>Biodiversidade</li></ul></article><article><h3>Valores</h3><ul><li>Sustentabilidade</li><li>Estratégia</li><li>Gestão de dados</li><li>Democracia</li><li>Direitos humanos</li><li>Valorização da diversidade</li><li>Inclusão</li></ul></article><article><h3>Impacto econômico e social</h3><ul><li>Emprego e renda</li><li>Pequenos negócios</li><li>Desenvolvimento sustentável</li></ul></article><article><h3>Como a Embratur atua</h3><ul><li>Articulação</li><li>Parceria</li><li>Integração com o mercado e o poder público</li><li>Conectividade aérea</li><li>Captação de eventos</li><li>Inteligência de dados e mercados</li><li>Inovação</li></ul></article></div><h3>Vídeos de referência</h3><div class="embratur-videos"><article class="embratur-video"><h4>Identidade visual</h4><button aria-label="Assistir Identidade visual" class="embratur-play" data-embratur-video="1CQN38rMkhtwGWXVh7efWxybfq0iHYPlD" type="button">▶ Assistir vídeo</button><p><a href="https://drive.google.com/file/d/1CQN38rMkhtwGWXVh7efWxybfq0iHYPlD/view?usp=drivesdk" rel="noopener" target="_blank">Abrir no Drive ↗</a></p></article><article class="embratur-video"><h4>Campanha EUA 2026 - THERES NO PLACE LIKE BRASIL</h4><button aria-label="Assistir Campanha EUA 2026 - THERES NO PLACE LIKE BRASIL" class="embratur-play" data-embratur-video="1Rh5iOu2VmH27i_p8e7Cn379HiA815xEI" type="button">▶ Assistir vídeo</button><p><a href="https://drive.google.com/file/d/1Rh5iOu2VmH27i_p8e7Cn379HiA815xEI/view?usp=drivesdk" rel="noopener" target="_blank">Abrir no Drive ↗</a></p></article><article class="embratur-video"><h4>Campanha Europa 2026 - Turismo Regenerativo</h4><button aria-label="Assistir CAMPANHA EUROPA 2026 - TURISMO REGENERATIVO" class="embratur-play" data-embratur-video="1oQF-yfQPYlc7-ynH0mnc84UO32Hb3gwz" type="button">▶ Assistir vídeo</button><p><a href="https://drive.google.com/file/d/1oQF-yfQPYlc7-ynH0mnc84UO32Hb3gwz/view?usp=drivesdk" rel="noopener" target="_blank">Abrir no Drive ↗</a></p></article><article class="embratur-video"><h4>Theres No Place Like Brasil</h4><button aria-label="Assistir THERES NO PLACE LIKE BRASIL" class="embratur-play" data-embratur-video="1wdz1LoKObCXtnWuNz0nUuwKazzolSzVg" type="button">▶ Assistir vídeo</button><p><a href="https://drive.google.com/file/d/1wdz1LoKObCXtnWuNz0nUuwKazzolSzVg/view?usp=drivesdk" rel="noopener" target="_blank">Abrir no Drive ↗</a></p></article><article class="embratur-video"><h4>Dear Amazon Ptbr</h4><button aria-label="Assistir DEAR AMAZON PTBR" class="embratur-play" data-embratur-video="1Nn3vYr18z3a9IeZKBv9gGXPgRINSvII1" type="button">▶ Assistir vídeo</button><p><a href="https://drive.google.com/file/d/1Nn3vYr18z3a9IeZKBv9gGXPgRINSvII1/view?usp=drivesdk" rel="noopener" target="_blank">Abrir no Drive ↗</a></p></article><article class="embratur-video"><h4>Softpower Ptbr</h4><button aria-label="Assistir SOFTPOWER PTBR" class="embratur-play" data-embratur-video="1tdr_akNuX07_jHj0AIH0Gg3cVM8RKrvD" type="button">▶ Assistir vídeo</button><p><a href="https://drive.google.com/file/d/1tdr_akNuX07_jHj0AIH0Gg3cVM8RKrvD/view?usp=drivesdk" rel="noopener" target="_blank">Abrir no Drive ↗</a></p></article></div></div></section>
+<section class="band alt" id="personagens">
+<div class="wrap">
+<header class="fd-cartaz fd-secao-titulo" data-kv="amarelo"><h2>O Brasil profundo</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header>
+<p class="small">Dica do Bebeto: os personagens que, no olhar do presidente, representam o Brasil de verdade, como dizia Machado de Assis e ecoou Ariano Suassuna.</p>
+<div class="ppl" id="ppl"></div>
+<div aria-label="Frases do Brasil profundo" class="frases-brasil">
+<blockquote><p class="br-frase">“A floresta fala, e é preciso aprender a ouvir.”</p><cite class="br-frase-autor">Ailton Krenak</cite></blockquote>
+</div>
 </div>
 </section>
 <footer>Fontes: roteiro dos interlúdios, estrutura de roteiro, interlúdio 4L, KV, apresentação de artistas e pasta POSSE 2027 · 03/12/2026</footer>

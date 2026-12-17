@@ -216,7 +216,6 @@ body { font: 400 18px/1.6 var(--font-barlow); }
   text-wrap: initial;
   text-shadow: .035em .06em 0 var(--vermelho);
 }
-.cover .convites-resumo { padding-bottom: 24px; }
 .cover .fd-cartaz-brilho:nth-of-type(2) { top: 8%; right: 48%; }
 .cover .fd-cartaz-brilho:nth-of-type(3) { top: 36%; right: 26%; }
 .cover .fd-cartaz-brilho:nth-of-type(4) { bottom: 24%; right: 13%; }
