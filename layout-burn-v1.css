@@ -119,8 +119,6 @@ nav[aria-label="Seções"] a{color:var(--marinho);padding:0;border:0}nav[aria-la
  #lbx.fd-photo-detail>.x,#lbx.fd-photo-detail>.pv,#lbx.fd-photo-detail>.nx{position:fixed;z-index:2}
 }
 .formalizacao-status,.obra-regularizacao{font:400 13px/1.65 var(--font-body);color:var(--marinho)}.formalizacao-bloqueada,.obra-uso-bloqueado{color:var(--marinho);border-left:3px solid var(--vermelho);padding-left:8px}.obra-regularizacao b{font-weight:700}.obra-regularizacao-status{color:var(--marinho)}
-.drive-pastas{gap:0}.drive-pasta{background:var(--branco);border:0;border-bottom:1px solid var(--marinho);padding:18px 12px}.drive-pasta strong{font:800 27px/1.1 var(--font-burn);text-transform:uppercase}.drive-pasta small{font:400 14px/1.5 var(--font-body);color:var(--marinho)}.drive-pasta svg{color:var(--azul)}
-.drive-filtro{color:var(--marinho);background:var(--branco);border:1px solid var(--marinho)}.drive-filtro[aria-pressed=true]{background:var(--amarelo);color:var(--preto)}
 .eqb,.eqr,.eqp{gap:24px}.eqb>div,.eqr>div,.eqp>div{background:var(--branco);border-bottom:1px solid var(--marinho);padding:0 0 18px}.eqb img,.eqr img{object-fit:contain}
 .idv,.idv-box,.idv-exemplo,.pcard,.pfeat{background:var(--branco);color:var(--marinho)}
 /* Páginas internas: capa forte, navegação clara e margem editorial. */

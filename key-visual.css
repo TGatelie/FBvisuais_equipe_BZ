@@ -395,7 +395,7 @@ section.band .fd-subsecao:not(.perola-pagina-unica .fd-subsecao) {
   background: #333 !important;
   color: var(--amarelo) !important;
 }
-:is(.drive-filtro, .br-vista button)[aria-pressed="true"] {
+.br-vista button[aria-pressed="true"] {
   background: var(--azul) !important;
   color: var(--tinta-sobre-azul) !important;
 }
@@ -485,9 +485,7 @@ html { scroll-padding-top: var(--nav-offset, 66px); }
 .strip .rt-titulo, .hd1 .ti h1, .fd-entrega-equipe h3 { white-space: pre-line; }
 .strip button[aria-pressed="true"] { outline: 4px solid var(--azul); outline-offset: 4px; }
 .rt-legenda i { mask: var(--fd-brilho) center / contain no-repeat; }
-.drive-visuais .drive-pasta > svg,
 .fd-page-actions :is(button, a) > svg { display: none; }
-.drive-visuais .drive-pasta::before,
 .fd-page-actions :is(button, a)::before {
   content: "";
   display: block;
@@ -496,7 +494,6 @@ html { scroll-padding-top: var(--nav-offset, 66px); }
   background: currentColor;
   mask: var(--forma, var(--fd-brilho)) center / contain no-repeat;
 }
-.drive-visuais .drive-pasta::before { color: var(--folder-color); }
 .fd-page-actions a { --forma: url('ico/xadrez-diagonal.svg'); }
 :is(.ent button.ok.on, .ent button.aj.on) { color: var(--preto) !important; }
 .ent button.ok.on { background: var(--verde) !important; }
