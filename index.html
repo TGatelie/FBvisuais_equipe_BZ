@@ -123,7 +123,7 @@ nav a:hover,nav a:focus-visible{background:var(--am);color:var(--preto);outline:
 .tl li.it button span{font:400 18px Chunk,"Arial Black",sans-serif;color:var(--am);margin-right:10px}
 .tl li.it button:hover,.tl li.it button:focus-visible{color:var(--am);text-decoration:underline;outline:none}
 .tl li.ex{opacity:.7}
-body.solo>*:not(#solo):not(script):not(#lbx):not(.fd-foot){display:none!important}
+body.solo>*:not(#solo):not(script):not(#lbx):not(.fd-foot):not(#menu-principal){display:none!important}
 #solo{padding:18px max(3vw,16px);min-height:100vh;display:flex;flex-direction:column}#solo[hidden]{display:none!important}
 #solo .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;font-weight:500;margin-bottom:10px}
 #solo .bar a{text-decoration:none}
@@ -623,6 +623,7 @@ html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
 </head>
 <body>
 <div class="fd-topbar"><div class="wrap"><span>Festival do Brasil · Criação audiovisual</span><a href="https://zionproduz.github.io/fb2027-pixel-map-site/" target="_blank" rel="noopener">Pixel map e conteúdo ↗</a></div></div>
+<nav id="menu-principal" aria-label="Seções"><a href="#idv" data-nav-principal>IDV</a><a href="#escopo" data-nav-principal>Escopo de trabalho</a><a href="#equipe" data-nav-principal>Equipe</a><a href="#interludios" data-nav-principal>Roteiro</a><a href="#drive-visuais" data-nav-principal>Drive</a><a href="#artistas" data-nav-principal>Artistas e obras</a><a href="#pesquisa">Imagens de arquivos</a><a href="#campanha">Conteúdo da campanha</a><a href="#palco">Palco</a><a href="#telas">Pixel map</a></nav>
 <header class="cover fd-cartaz">
 <div class="wrap">
 <div class="top"><div class="fd-logo-kv"><img alt="Festival do Brasil" class="logo" src="marca/fb-logo-horizontal-white.svg"/></div><div class="fd-capa-data"><time class="fd-data" datetime="2027-01-05" aria-label="05 JAN 2027"><span>05</span> <span>JAN</span> <span>2027</span></time><span>Brasília</span></div></div>
@@ -630,7 +631,6 @@ html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
 <p class="lead">Caderno de<br>criação visual</p>
 <a class="convites-resumo" href="#controle-convites"><strong>28</strong> aceitos ou liberados <span>·</span> <strong>66</strong> a confirmar <small>Artistas visuais, fotógrafos e acervos · 94 nomes no controle de convites</small></a></div><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span>
 </header>
-<nav aria-label="Seções"><a href="#interludios">Roteiro</a><a href="#artistas">Artistas e obras</a><a href="#drive-visuais">Drive</a><a href="#pesquisa">Imagens de arquivos</a><a href="#campanha">Conteúdo da campanha</a><a href="#embratur">Embratur</a><a href="#personagens">Brasil profundo</a><a href="#palco">Palco</a><a href="#escopo">Escopo</a><a href="#equipe">Equipe</a><a href="#telas">Pixel map</a><a href="#idv">Identidade visual</a></nav>
 <main class="band" hidden="" id="solo"></main>
 <div class="band" style="padding-block:20px">
 <div class="wrap facts">
@@ -818,6 +818,7 @@ const EA=[{"n":"Assistente de fotografia 1","r":"pro","rl":"A definir","placehol
 const EV=[{"n":"Álvaro Franca","r":"vis","rl":"Artista visual · nome 1","nt":"Indicação do Batman","st":"Ainda não fizemos contato","link":"https://www.instagram.com/alvaroefe/","linkLabel":"Instagram"},{"n":"Artista visual · nome 2","r":"vis","rl":"A definir","placeholder":"?"}];
 const avatarHTML=p=>{if(!p.foto)return `<span class="team-avatar team-avatar-vazia" aria-hidden="true">${p.placeholder||p.n.split(/\s+/).slice(0,2).map(n=>n[0]).join('')}</span>`;const c=p.fotoRecorte;return `<span class="team-avatar"><img src="img/${p.foto}" alt="${p.n}" loading="lazy" style="width:${c.w/c.d*100}%;height:${c.h/c.d*100}%;left:${-c.x/c.d*100}%;top:${-c.y/c.d*100}%"></span>`};
 const btEsc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const URL_CADERNO_PIXEL_MAP="https://zionproduz.github.io/fb2027-pixel-map-site/";
 const slugEquipe=nome=>nome.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const pessoasEquipe=new Map([...ED,...EB,...ER,...EC,...EF,...EV.filter(p=>!p.placeholder)].map(p=>[slugEquipe(p.n),p]));
 const apelidosEquipe={
@@ -876,7 +877,8 @@ const fichaEquipeHTML=(id,p)=>{
  const escopo=escopoEquipe(id);
  const prazo=document.querySelector('#escopo .rule')?.textContent.match(/\baté\s+(\d{1,2}\/\d{1,2})/i)?.[1];
  const recursos=[
-  ['Materiais no Drive','#drive-visuais'],['Pixel map','#telas'],
+  ['Materiais no Drive',id==='sarah-ahab'?null:'#drive-visuais'],
+  ['Pixel map do Caio',URL_CADERNO_PIXEL_MAP],
   ...(escopo.length?[['Identidade visual','#idv']]:[]),
   ...(id==='camila'||id==='tatiane'?[['Controle de contatos','#primeiro-contato-feito']]:[]),
   ...(id==='juliana-borges'||id==='batman-zavareze'?[['Artistas e obras','#artistas']]:[])
@@ -906,7 +908,11 @@ const fichaEquipeHTML=(id,p)=>{
   <div>${t.descricao?`<p>${btEsc(t.descricao)}</p>`:''}${t.detalhe?`<span class="tag y">${btEsc(t.detalhe)}</span>`:''}</div></li>`).join('')}</ul></section>`:''}
   ${p.sk?.length?`<section><h2>Atribuições gerais</h2><ul>${p.sk.map(texto=>`<li>${btEsc(texto)}</li>`).join('')}</ul></section>`:''}
   <section><h2>Materiais de trabalho</h2><ul class="fd-recursos-equipe">
-  ${recursos.map(([rotulo,href])=>`<li><a href="${href}">${rotulo}</a></li>`).join('')}</ul></section>
+  ${recursos.map(([rotulo,href])=>{
+   if(!href)return `<li class="fd-recurso-pendente">${rotulo}<small>Links a receber</small></li>`;
+   const externo=href===URL_CADERNO_PIXEL_MAP?' target="_blank" rel="noopener"':'';
+   return `<li><a href="${href}"${externo}>${rotulo}</a></li>`;
+  }).join('')}</ul></section>
  </article>`;
 };
 
@@ -1619,7 +1625,24 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <script src="js/camila-respostas.js"></script><footer class="fd-foot"><div class="wrap"><span>Festival do Brasil · Caderno de criação visual<br><time class="fd-data" datetime="2027-01-05" aria-label="05 JAN 2027"><span>05</span> <span>JAN</span> <span>2027</span></time> <span class="fd-data-local">Brasília</span></span><div class="fd-footer-navigation"><div class="fd-page-actions" aria-label="Navegação da página"><button type="button" data-voltar-topo aria-label="Voltar ao topo" title="Voltar ao topo"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M5 4h14M12 20V8M6 14l6-6 6 6"/></svg></button><a href="#interludios" aria-label="Voltar ao menu principal" title="Voltar ao menu principal"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="6" height="6"/><rect x="14" y="4" width="6" height="6"/><rect x="4" y="14" width="6" height="6"/><rect x="14" y="14" width="6" height="6"/></svg></a></div><a href="https://zionproduz.github.io/fb2027-pixel-map-site/" target="_blank" rel="noopener">Pixel map e conteúdo · caderno técnico ↗</a></div></div></footer>
 <script>
 document.querySelector('[data-voltar-topo]').addEventListener('click',()=>window.scrollTo({top:0,behavior:'instant'}));
-(()=>{const nav=document.querySelector('nav[aria-label="Seções"]');if(!nav)return;const btn=document.createElement('button');btn.type='button';btn.className='fd-menu-toggle';btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-label','Abrir menu de seções');btn.innerHTML='Navegar pelo caderno <span aria-hidden="true">+</span>';nav.prepend(btn);const close=()=>{nav.classList.remove('fd-menu-aberto');btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-label','Abrir menu de seções');btn.lastElementChild.textContent='+'};btn.addEventListener('click',()=>{const open=btn.getAttribute('aria-expanded')!=='true';nav.classList.toggle('fd-menu-aberto',open);btn.setAttribute('aria-expanded',String(open));btn.setAttribute('aria-label',open?'Fechar menu de seções':'Abrir menu de seções');btn.lastElementChild.textContent=open?'−':'+'});nav.addEventListener('click',e=>{if(e.target.closest('a'))close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('fd-menu-aberto')){close();btn.focus()}});})();
+(()=>{
+ const nav=document.getElementById('menu-principal');
+ const botao=document.createElement('button');
+ botao.type='button';
+ botao.className='fd-menu-toggle';
+ botao.innerHTML='Mais seções <span aria-hidden="true">+</span>';
+ nav.querySelector('a:not([data-nav-principal])').before(botao);
+ const expandir=aberto=>{
+  nav.classList.toggle('fd-menu-aberto',aberto);
+  botao.setAttribute('aria-expanded',String(aberto));
+  botao.lastElementChild.textContent=aberto?'−':'+';
+  syncNavOffset();
+ };
+ expandir(false);
+ botao.addEventListener('click',()=>expandir(botao.getAttribute('aria-expanded')!=='true'));
+ nav.addEventListener('click',e=>{if(e.target.closest('a'))expandir(false)});
+ nav.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('fd-menu-aberto')){expandir(false);botao.focus()}});
+})();
 </script>
 </body>
 </html>
