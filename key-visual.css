@@ -604,6 +604,80 @@ html {
 .fd-recurso-pendente { font-weight: 600; }
 .fd-recurso-pendente small { display: block; font-weight: 400; }
 
+.fd-criacao-show, .fd-artistas-show {
+  border-top: 4px solid var(--preto);
+  margin-block: 32px;
+  padding-top: 18px;
+}
+.frame :is(.fd-criacao-show, .fd-artistas-show) > h2 {
+  margin: 0 0 18px;
+  font-size: clamp(30px, 4vw, 52px);
+}
+.frame .fd-show-criacao-link {
+  padding: 8px 14px;
+  background: var(--amarelo);
+  color: var(--preto);
+  font: 400 14px/1.25 var(--font-chunk);
+  text-transform: uppercase;
+}
+.frame .fd-show-criacao-link:hover { background: var(--preto); color: var(--amarelo); }
+.fd-show-unico .artista-fotos-fichas.fd-obras-miniaturas {
+  grid-template-columns: repeat(auto-fill, minmax(90px, 116px));
+}
+.fd-show-unico .fd-obras-miniaturas > .artista-foto-ficha { width: 100%; }
+.fd-show-unico .fd-obras-miniaturas :is(.artista-foto-ficha > a, .artista-foto-ficha img) {
+  height: 94px;
+}
+.fd-artistas-show ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+  gap: 0 20px;
+  list-style: none;
+  padding: 0;
+}
+.fd-artistas-show li { padding: 8px 0; border-bottom: 1px solid var(--marinho); }
+
+.fd-i01-autoria {
+  --cor-autoria: var(--azul);
+  --tinta-autoria: var(--tinta-sobre-azul);
+  margin-block: 24px;
+  border: 1px solid var(--cor-autoria);
+}
+.fd-i01-autoria[data-cor-autoria="vermelho"] { --cor-autoria: var(--vermelho); --tinta-autoria: var(--tinta-sobre-vermelho); }
+.fd-i01-autoria[data-cor-autoria="amarelo"] { --cor-autoria: var(--amarelo); --tinta-autoria: var(--tinta-sobre-amarelo); }
+.fd-i01-autoria[data-cor-autoria="roxo"] { --cor-autoria: var(--roxo); --tinta-autoria: var(--tinta-sobre-roxo); }
+.fd-i01-autoria[data-cor-autoria="ciano"] { --cor-autoria: var(--ciano); --tinta-autoria: var(--tinta-sobre-ciano); }
+.fd-i01-autoria[data-cor-autoria="verde"] { --cor-autoria: var(--verde); --tinta-autoria: var(--tinta-sobre-verde); }
+.fd-i01-autoria[data-cor-autoria="laranja"] { --cor-autoria: var(--laranja); --tinta-autoria: var(--tinta-sobre-laranja); }
+.frame .fd-i01-autoria > h3 {
+  background: var(--cor-autoria);
+  color: var(--tinta-autoria);
+  margin: 0;
+  padding: 10px 14px;
+  font-size: clamp(22px, 2.8vw, 38px);
+}
+.fd-i01-autoria .artista-fotos-fichas.fd-i01-grid { margin: 14px; }
+
+.fd-texto-curatorial { margin: 24px 0; border-block: 1px solid var(--marinho); }
+.fd-texto-curatorial > summary {
+  display: list-item;
+  padding: 12px 0;
+  color: var(--azul);
+  font-weight: 700;
+  cursor: pointer;
+}
+.fd-texto-curatorial-corpo { max-width: 85ch; padding-block: 4px 20px; }
+.fd-texto-curatorial-corpo h4 { margin-block: 24px 10px; }
+.fd-texto-curatorial-tabela { overflow-x: auto; }
+.fd-texto-curatorial table { width: 100%; border-collapse: collapse; }
+.fd-texto-curatorial :is(th, td) {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--marinho);
+  text-align: left;
+  vertical-align: top;
+}
+.fd-texto-curatorial tbody th { width: 29%; }
+
 @media (max-width: 650px) {
   .cover.fd-cartaz { padding-top: 67px; }
   .cover .top { gap: 24px; padding-right: 0; }
