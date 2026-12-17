@@ -385,6 +385,14 @@ section.band .fd-subsecao:not(.perola-pagina-unica .fd-subsecao) {
 #artistas .artistas-grupo-titulo .fd-subsecao { border: 0; padding: 0; }
 
 .fd-acervo-drive > h5, .fd-artista-usos > h5 { margin: 18px 0 10px; }
+.fd-obras-ilustrativas { margin-top: 24px; }
+.fd-obras-ilustrativas h5 { margin: 0 0 12px; }
+.fd-grade-ilustracoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 16px; }
+.fd-grade-ilustracoes figure { margin: 0; }
+.fd-grade-ilustracoes img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; }
+.fd-grade-ilustracoes figcaption { margin-top: 8px; }
+.fd-grade-ilustracoes p { margin: 4px 0; }
+.fd-grade-ilustracoes figcaption a { display: block; margin-top: 6px; }
 .fd-artista-usos ul { margin: 0; padding-left: 18px; }
 .fd-previa-drive-indisponivel {
   display: grid;
