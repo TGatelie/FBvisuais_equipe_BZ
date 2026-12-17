@@ -411,6 +411,8 @@ nav[aria-label="Seções"] { border-bottom: 4px solid var(--preto); }
 :is(.ent button.ok.on, .ent button.aj.on) { color: var(--preto) !important; }
 .ent button.ok.on { background: var(--verde) !important; }
 .ent button.aj.on { background: var(--vermelho) !important; }
+.artista-unico a.artista-arquivos.received { background: var(--verde) !important; }
+.artista-unico a.artista-arquivos.received:is(:hover, :focus-visible) { background: #333 !important; }
 
 .fd-avatar-link { display: inline-flex; flex-shrink: 0; text-decoration: none; }
 .fd-avatar-link:hover { outline: 3px solid var(--azul); outline-offset: 3px; }
