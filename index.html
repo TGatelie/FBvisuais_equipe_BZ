@@ -822,9 +822,11 @@ const apelidosEquipe={
 };
 const idEquipe=nome=>{const slug=slugEquipe(nome);return Object.hasOwn(apelidosEquipe,slug)?apelidosEquipe[slug]:slug;};
 const nomesEquipe=texto=>texto.split(/\s*(?:,|·\s*(?:colaboração de\s+)?|\s+e\s+)\s*/i).map(n=>n.trim());
+const renderFichaBatman=null;
+const fichaEquipeDisponivel=id=>pessoasEquipe.has(id)&&(id!=='batman-zavareze'||renderFichaBatman!==null);
 const avatarEquipeHTML=p=>{
  const id=slugEquipe(p.n),avatar=avatarHTML(p);
- return pessoasEquipe.has(id)?`<a class="fd-avatar-link" href="#equipe-${id}" aria-label="Ver atribuições de ${btEsc(p.n)}">${avatar}</a>`:avatar;
+ return fichaEquipeDisponivel(id)?`<a class="fd-avatar-link" href="#equipe-${id}" aria-label="Ver atribuições de ${btEsc(p.n)}">${avatar}</a>`:avatar;
 };
 const secaoEquipe=document.getElementById('equipe');
 let selecaoEquipe=null;
@@ -878,6 +880,7 @@ const escopoEquipe=id=>Array.from(document.querySelectorAll('#escopo .who')).fla
 
 const fichaEquipeHTML=(id,p)=>{
  const linhas=entregasEquipe(id),funcao=p.rl||R[p.r][0];
+ const direcao=id==='batman-zavareze'&&renderFichaBatman;
  const escopo=escopoEquipe(id);
  const prazo=document.querySelector('#escopo .rule')?.textContent.match(/\baté\s+(\d{1,2}\/\d{1,2})/i)?.[1];
  const pastas=linhas.filter(({i,tarefas})=>i.pastaEquipe&&
@@ -908,7 +911,8 @@ const fichaEquipeHTML=(id,p)=>{
   <h1 id="fd-nome-equipe" tabindex="-1">${btEsc(p.n)}</h1><p>${btEsc(funcao)}</p></div></header>
   <div class="fd-acoes-equipe"><button type="button" data-copiar-ficha>Copiar link da ficha</button><span role="status"></span></div>
   ${emConfirmacao?'<p class="tag y">Participação a confirmar</p>':''}
-  <section><h2>O que fazer no roteiro</h2>${linhas.length?`<ol class="fd-entregas-equipe">${grupos}</ol>`:'<p>A produção ainda não registrou entregas por bloco para esta pessoa.</p>'}</section>
+  ${direcao?direcao():
+   `<section><h2>O que fazer no roteiro</h2>${linhas.length?`<ol class="fd-entregas-equipe">${grupos}</ol>`:'<p>A produção ainda não registrou entregas por bloco para esta pessoa.</p>'}</section>`}
   ${escopo.length?`<section><h2>Outras entregas de criação visual</h2>
   ${prazo?`<p>Prazo geral do <a href="#escopo">escopo</a> · ${btEsc(prazo)}</p>`:''}
   <ul class="fd-entregas-equipe">${escopo.map(t=>`<li class="fd-entrega-equipe"><div><h3>${btEsc(t.titulo)}${t.quantidade?' · '+btEsc(t.quantidade):''}</h3>
@@ -926,6 +930,10 @@ const fichaEquipeHTML=(id,p)=>{
 
 const abrirFichaEquipe=hash=>{
  const id=hash.startsWith('#equipe-')?hash.slice(8):'';
+ if(id==='batman-zavareze'&&!fichaEquipeDisponivel(id)){
+  location.replace('#equipe');
+  return true;
+ }
  const pessoa=pessoasEquipe.get(id);
  if(!pessoa)return false;
  solo.innerHTML=fichaEquipeHTML(id,pessoa);
@@ -942,7 +950,7 @@ const abrirFichaEquipe=hash=>{
  return true;
 };
 
-const card=p=>`<article class="pp team-card"><div class="hd">${avatarEquipeHTML(p)}<div class="team-identidade"><b>${p.n}</b><div class="rl">${p.rl||R[p.r][0]}</div></div></div><div class="team-detalhes">${p.sw?`<div class="sws">${p.sw.map(badge).join('')}</div>`:''}${p.sk?`<div class="sw">${p.sk.map(x=>`<span>${x}</span>`).join('')}</div>`:''}${p.st?`<div class="st">${p.st}</div>`:''}${p.nt?`<div class="nt">${p.nt}</div>`:''}${p.link?`<a href="${p.link}" target="_blank" rel="noopener">${p.linkLabel} ↗</a>`:''}${pessoasEquipe.has(slugEquipe(p.n))?`<a class="fd-ficha-equipe-link" href="#equipe-${slugEquipe(p.n)}" aria-label="Ver atribuições de ${btEsc(p.n)}">Ver atribuições ↗</a>`:''}</div>${pessoasEquipe.has(slugEquipe(p.n))?`<button type="button" class="fd-selecionar-equipe" aria-label="Selecionar cartão de ${btEsc(p.n)}" aria-pressed="false"></button>`:''}</article>`;
+const card=p=>`<article class="pp team-card"><div class="hd">${avatarEquipeHTML(p)}<div class="team-identidade"><b>${p.n}</b><div class="rl">${p.rl||R[p.r][0]}</div></div></div><div class="team-detalhes">${p.sw?`<div class="sws">${p.sw.map(badge).join('')}</div>`:''}${p.sk?`<div class="sw">${p.sk.map(x=>`<span>${x}</span>`).join('')}</div>`:''}${p.st?`<div class="st">${p.st}</div>`:''}${p.nt?`<div class="nt">${p.nt}</div>`:''}${p.link?`<a href="${p.link}" target="_blank" rel="noopener">${p.linkLabel} ↗</a>`:''}${fichaEquipeDisponivel(slugEquipe(p.n))?`<a class="fd-ficha-equipe-link" href="#equipe-${slugEquipe(p.n)}" aria-label="Ver atribuições de ${btEsc(p.n)}">Ver atribuições ↗</a>`:''}</div>${pessoasEquipe.has(slugEquipe(p.n))?`<button type="button" class="fd-selecionar-equipe" aria-label="Selecionar cartão de ${btEsc(p.n)}" aria-pressed="false"></button>`:''}</article>`;
 $('eqb').innerHTML=ED.concat(EB).map(card).join('');
 $('eqr').innerHTML=ER.map(card).join('');
 $('eq-consultoria').innerHTML=EC.map(card).join('');
@@ -1025,9 +1033,15 @@ const CONTATOS_CAMILA_16={"planilha":[{"nome":"Carlos Vergara","id":"carlosverga
 // Andamento do contato, separado do aceite, do envio de arquivos e da autorização.
 const contatosCamilaPorArtista=new Map(CONTATOS_CAMILA_16.planilha.filter(r=>r.id).map(r=>[r.id,r]));
 const primeirosContatosPorArtista=new Map(CONTATOS_CAMILA_16.primeiros.filter(r=>r.id).map(r=>[r.id,r]));
+const contatosCamilaPorGaleria=new Map(CONTATOS_CAMILA_16.planilha.filter(r=>!r.id).map(r=>[r.nome,r]));
 const situacaoPrimeiroContato=(primeiro,anterior)=>{
- if(primeiro.status==='Aguardando retorno'&&anterior?.etapa==='Retorno registrado no controle'){
+ if(!/^\s*(?:e-mail enviado · )?aguardando retorno$/i.test(primeiro.status))return primeiro.status;
+ if(anterior?.etapa==='Retorno registrado no controle'){
   return 'Retorno registrado no controle da Camila';
+ }
+ if(primeiro.galeria&&contatosCamilaPorGaleria.get(primeiro.galeria)?.etapa==='Retorno registrado no controle'&&
+    CONTATOS_CAMILA_16.primeiros.filter(r=>r.galeria===primeiro.galeria).length===1){
+  return 'Retorno da galeria registrado no controle da Camila';
  }
  return primeiro.status;
 };
