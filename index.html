@@ -817,7 +817,118 @@ const EF=[{"n":"Bela","r":"pro","rl":"Fotógrafa","nt":"Brasília"},{"n":"Taís"
 const EA=[{"n":"Assistente de fotografia 1","r":"pro","rl":"A definir","placeholder":"?"},{"n":"Assistente de fotografia 2","r":"pro","rl":"A definir","placeholder":"?"}];
 const EV=[{"n":"Álvaro Franca","r":"vis","rl":"Artista visual · nome 1","nt":"Indicação do Batman","st":"Ainda não fizemos contato","link":"https://www.instagram.com/alvaroefe/","linkLabel":"Instagram"},{"n":"Artista visual · nome 2","r":"vis","rl":"A definir","placeholder":"?"}];
 const avatarHTML=p=>{if(!p.foto)return `<span class="team-avatar team-avatar-vazia" aria-hidden="true">${p.placeholder||p.n.split(/\s+/).slice(0,2).map(n=>n[0]).join('')}</span>`;const c=p.fotoRecorte;return `<span class="team-avatar"><img src="img/${p.foto}" alt="${p.n}" loading="lazy" style="width:${c.w/c.d*100}%;height:${c.h/c.d*100}%;left:${-c.x/c.d*100}%;top:${-c.y/c.d*100}%"></span>`};
-const card=p=>`<article class="pp team-card"><div class="hd">${avatarHTML(p)}<div class="team-identidade"><b>${p.n}</b><div class="rl">${p.rl||R[p.r][0]}</div></div></div><div class="team-detalhes">${p.sw?`<div class="sws">${p.sw.map(badge).join('')}</div>`:''}${p.sk?`<div class="sw">${p.sk.map(x=>`<span>${x}</span>`).join('')}</div>`:''}${p.st?`<div class="st">${p.st}</div>`:''}${p.nt?`<div class="nt">${p.nt}</div>`:''}${p.link?`<a href="${p.link}" target="_blank" rel="noopener">${p.linkLabel} ↗</a>`:''}</div></article>`;
+const btEsc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const slugEquipe=nome=>nome.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const pessoasEquipe=new Map([...ED,...EB,...ER,...EC,...EF,...EV.filter(p=>!p.placeholder)].map(p=>[slugEquipe(p.n),p]));
+const apelidosEquipe={
+ 'caio-fazolin':'caio','vj-grazzi':'grazzi','tati':'tatiane',
+ 'chico':'chico-abreu','batman':'batman-zavareze','rodrigo':'rodrigo-da-conceicao',
+ 'sarah':'sarah-ahab','leticia':'leticia-pantoja'
+};
+const idEquipe=nome=>{const slug=slugEquipe(nome);return Object.hasOwn(apelidosEquipe,slug)?apelidosEquipe[slug]:slug;};
+const nomesEquipe=texto=>texto.split(/\s*(?:,|·\s*(?:colaboração de\s+)?|\s+e\s+)\s*/i).map(n=>n.trim());
+const avatarEquipeHTML=p=>{
+ const id=slugEquipe(p.n),avatar=avatarHTML(p);
+ return pessoasEquipe.has(id)?`<a class="fd-avatar-link" href="#equipe-${id}" aria-label="Ver atribuições de ${btEsc(p.n)}">${avatar}</a>`:avatar;
+};
+
+const entregasEquipe=id=>{
+ const fala=roteiroPrincipal.find(r=>r.key==='presidente');
+ const cenas=[...I];
+ if(fala)cenas.splice(cenas.findIndex(i=>i.n===10),0,{n:fala.key,t:fala.titulo,hp:fala.hora});
+ return cenas.flatMap(i=>{
+  const tarefas=(i.eq||[]).flatMap(([papel,atribuido])=>{
+   const nomes=nomesEquipe(atribuido);
+   if(!nomes.some(n=>idEquipe(n)===id))return [];
+   const com=nomes.filter(n=>idEquipe(n)!==id);
+   return [{papel,com,proposta:/^Opção para|\(se usarmos/i.test(papel)}];
+  });
+  const proposta=DISTRIBUICAO_PROPOSTA[i.n];
+  if(proposta&&!tarefas.length){
+   const trecho=(proposta.conteudo||'').split(/(?<=[.!?])\s+/).find(t=>t.includes(':')&&idEquipe(t.split(':',1)[0])===id);
+   const nomes=nomesEquipe(proposta.nomes);
+   if(trecho||nomes.some(n=>idEquipe(n)===id)){
+    const papel=trecho?trecho.slice(trecho.indexOf(':')+1).trim():proposta.conteudo||'Entrega visual a detalhar';
+    tarefas.push({papel,com:trecho?[]:nomes.filter(n=>idEquipe(n)!==id),proposta:true});
+   }
+  }
+  return tarefas.length?[{i,tarefas}]:[];
+ });
+};
+
+const escopoEquipe=id=>Array.from(document.querySelectorAll('#escopo .who')).flatMap(campo=>{
+ const nomes=nomesEquipe(campo.textContent.replace(/^Quem faz\s*/i,''));
+ const pessoa=nomes.find(n=>idEquipe(n.replace(/^\d+\+?\s+/,''))===id);
+ if(!pessoa)return [];
+ const card=campo.parentElement;
+ const quantidade=pessoa.match(/^\d+\+?\s+/)?.[0].trim();
+ return [{
+  titulo:card.querySelector('h4').textContent,
+  descricao:card.querySelector('p:not(.who)')?.textContent,
+  quantidade:quantidade||card.querySelector('b')?.textContent,
+  detalhe:card.querySelector('.tag')?.textContent,
+  com:quantidade?[]:nomes.filter(n=>n!==pessoa)
+ }];
+});
+
+const fichaEquipeHTML=(id,p)=>{
+ const linhas=entregasEquipe(id),funcao=p.rl||R[p.r][0];
+ const escopo=escopoEquipe(id);
+ const prazo=document.querySelector('#escopo .rule')?.textContent.match(/\baté\s+(\d{1,2}\/\d{1,2})/i)?.[1];
+ const recursos=[
+  ['Materiais no Drive','#drive-visuais'],['Pixel map','#telas'],
+  ...(escopo.length?[['Identidade visual','#idv']]:[]),
+  ...(id==='camila'||id==='tatiane'?[['Controle de contatos','#primeiro-contato-feito']]:[]),
+  ...(id==='juliana-borges'||id==='batman-zavareze'?[['Artistas e obras','#artistas']]:[])
+ ];
+ const grupos=linhas.map(({i,tarefas})=>{
+  const alvo=i.n==='presidente'?'#fala-presidente':'#i'+pad(i.n);
+  const tipo=i.n==='presidente'?'Fala':i.sh?'Show':i.lb==='M'?'Manifesto':i.numeroInterludio?'Interlúdio '+nn(i):'Roteiro';
+  const horario=i.hp||(i.h==='sem posição'?'Horário a definir':i.h);
+  return `<li class="fd-entrega-equipe"><div><p class="lbl">${btEsc(tipo)}</p>
+  <h3><a href="${alvo}">${btEsc(i.t)}</a></h3>${horario?`<small>Horário no roteiro · ${btEsc(horario)}</small>`:''}</div>
+  <ul>${tarefas.map(({papel,com,proposta})=>`<li><strong>${btEsc(papel)}</strong>
+  ${com.length?`<small>Com ${btEsc(com.join(', '))}</small>`:''}
+  ${proposta?'<span class="tag y">A confirmar</span>':''}</li>`).join('')}</ul></li>`;
+ }).join('');
+ const emConfirmacao=EF.includes(p)||EV.includes(p)||p.n==='Bodão';
+ return `<div class="bar"><a href="#equipe">← Voltar para a equipe</a></div>
+ <article class="frame fd-ficha-equipe" aria-labelledby="fd-nome-equipe">
+  <header class="fd-cab-equipe">${avatarHTML(p)}<div><p class="lbl">Ficha individual</p>
+  <h1 id="fd-nome-equipe" tabindex="-1">${btEsc(p.n)}</h1><p>${btEsc(funcao)}</p></div></header>
+  <div class="fd-acoes-equipe"><button type="button" data-copiar-ficha>Copiar link da ficha</button><span role="status"></span></div>
+  ${emConfirmacao?'<p class="tag y">Participação a confirmar</p>':''}
+  <section><h2>O que fazer no roteiro</h2>${linhas.length?`<ol class="fd-entregas-equipe">${grupos}</ol>`:'<p>A produção ainda não registrou entregas por bloco para esta pessoa.</p>'}</section>
+  ${escopo.length?`<section><h2>Outras entregas de criação visual</h2>
+  ${prazo?`<p>Prazo geral do <a href="#escopo">escopo</a> · ${btEsc(prazo)}</p>`:''}
+  <ul class="fd-entregas-equipe">${escopo.map(t=>`<li class="fd-entrega-equipe"><div><h3>${btEsc(t.titulo)}${t.quantidade?' · '+btEsc(t.quantidade):''}</h3>
+  ${t.com.length?`<small>Com ${btEsc(t.com.join(', '))}</small>`:''}</div>
+  <div>${t.descricao?`<p>${btEsc(t.descricao)}</p>`:''}${t.detalhe?`<span class="tag y">${btEsc(t.detalhe)}</span>`:''}</div></li>`).join('')}</ul></section>`:''}
+  ${p.sk?.length?`<section><h2>Atribuições gerais</h2><ul>${p.sk.map(texto=>`<li>${btEsc(texto)}</li>`).join('')}</ul></section>`:''}
+  <section><h2>Materiais de trabalho</h2><ul class="fd-recursos-equipe">
+  ${recursos.map(([rotulo,href])=>`<li><a href="${href}">${rotulo}</a></li>`).join('')}</ul></section>
+ </article>`;
+};
+
+const abrirFichaEquipe=hash=>{
+ const id=hash.startsWith('#equipe-')?hash.slice(8):'';
+ const pessoa=pessoasEquipe.get(id);
+ if(!pessoa)return false;
+ solo.innerHTML=fichaEquipeHTML(id,pessoa);
+ solo.hidden=false;
+ document.body.classList.add('solo');
+ window.scrollTo(0,0);
+ solo.querySelector('#fd-nome-equipe').focus({preventScroll:true});
+ const botao=solo.querySelector('[data-copiar-ficha]');
+ botao.addEventListener('click',async()=>{
+  const retorno=botao.nextElementSibling;
+  try{await navigator.clipboard.writeText(location.href);retorno.textContent='Link copiado.';}
+  catch{retorno.textContent='Copie o endereço desta página na barra do navegador.';}
+ });
+ return true;
+};
+
+const card=p=>`<article class="pp team-card"><div class="hd">${avatarEquipeHTML(p)}<div class="team-identidade"><b>${p.n}</b><div class="rl">${p.rl||R[p.r][0]}</div></div></div><div class="team-detalhes">${p.sw?`<div class="sws">${p.sw.map(badge).join('')}</div>`:''}${p.sk?`<div class="sw">${p.sk.map(x=>`<span>${x}</span>`).join('')}</div>`:''}${p.st?`<div class="st">${p.st}</div>`:''}${p.nt?`<div class="nt">${p.nt}</div>`:''}${p.link?`<a href="${p.link}" target="_blank" rel="noopener">${p.linkLabel} ↗</a>`:''}${pessoasEquipe.has(slugEquipe(p.n))?`<a class="fd-ficha-equipe-link" href="#equipe-${slugEquipe(p.n)}" aria-label="Ver atribuições de ${btEsc(p.n)}">Ver atribuições ↗</a>`:''}</div></article>`;
 $('eqb').innerHTML=ED.concat(EB).map(card).join('');
 $('eqr').innerHTML=ER.map(card).join('');
 $('eq-consultoria').innerHTML=EC.map(card).join('');
@@ -1125,7 +1236,6 @@ const preselecaoJuHTML=i=>i.imagensJuAConferir?.length?`<details class="ju-confe
 const milaReferenciaHTML=m=>`<p class="mila-identificacao"><b>No PDF:</b> ${m.tituloOriginal} · ${m.palco?m.palco+' · ':''}${m.horario} · ${m.duracao}.</p><p class="small">Referência do roteiro da Mila. Os títulos, a programação e os horários atuais do nosso roteiro foram preservados.</p>`;
 const milaHTML=i=>!i.mila?'':`<details class="mila-atracao"><summary>${i.mila.texto?'Observações da Mila':`Roteiro da Mila · ${i.mila.tituloOriginal}`}</summary>${i.mila.texto?`<p class="mila-texto">${i.mila.texto}</p>`:''}${i.mila.citacao?`<blockquote class="curadoria-frase"><p class="quote">“${i.mila.citacao}”</p><cite>${i.mila.autorCitacao}</cite></blockquote>`:''}${milaReferenciaHTML(i.mila)}</details>`;
 const revisaoTituloHTML=i=>i.tituloEmRevisao?`<aside class="proposta-pendente revisao-titulo" aria-label="Observação sobre o título do interlúdio"><p class="lbl">Observação · título a rever</p><p>${i.tituloEmRevisao.observacao}</p><ul>${i.tituloEmRevisao.sugestoes.map(t=>`<li>${t}</li>`).join('')}</ul></aside>`:'';
-const btEsc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const sinopseCriativaHTML=i=>`<section class="sinopse-criativa sinopse-mosaico" aria-label="Síntese das indicações da Ju para ${btEsc(i.t)}"><h2>${btEsc(i.sinopseCriativa.titulo)}</h2><p>${btEsc(i.sin)}</p><div class="sinopse-narrativa"><h3>Narrativa visual</h3>${i.sinopseCriativa.narrativaVisual.map(texto=>`<p>${btEsc(texto)}</p>`).join('')}</div>${!i.direcaoBatman&&i.observacaoBatmanAudio?`<aside class="batman-audio-obs"><h3>Observação complementar · Batman</h3><p>${btEsc(i.observacaoBatmanAudio)}</p></aside>`:''}</section>`;
 const listasNomesHTML=i=>i.listasNomes?.unica?`<section class="perola-listas" aria-label="Lista de nomes para animação tipográfica"><h2>Lista de nomes para animação tipográfica</h2><p class="small">${i.listasNomes.unica.length} nomes · ordem alfabética · revisão com a Ju</p><ol class="perola-lista-unica">${i.listasNomes.unica.map(nome=>`<li>${btEsc(nome)}</li>`).join('')}</ol></section>`:'';
 
@@ -1245,7 +1355,7 @@ const decorarEquipe=raiz=>{
   let anterior=0,html='',alterado=false;
   for(const match of texto.matchAll(padrao)){
    const pessoa=nomes.get(match[0]);if(!pessoa)continue;
-   html+=btEsc(texto.slice(anterior,match.index))+`<span class="fd-pessoa-equipe">${avatarHTML(pessoa)}<span>${btEsc(match[0])}</span></span>`;
+   html+=btEsc(texto.slice(anterior,match.index))+`<span class="fd-pessoa-equipe">${avatarEquipeHTML(pessoa)}<span>${btEsc(match[0])}</span></span>`;
    anterior=match.index+match[0].length;alterado=true;
   }
   if(alterado){campo.innerHTML=html+btEsc(texto.slice(anterior));campo.classList.add('fd-nomes-equipe');}
@@ -1300,7 +1410,7 @@ const paginaInterludioUnicaHTML=k=>{
   nav.after(producao);
   for(const nome of ['Letícia Pantoja','Sarah Ahab']){
    const pessoa=EB.find(p=>p.n===nome);
-   for(const campo of producao.querySelectorAll('.qf b'))if(campo.textContent===nome){campo.classList.add('fd-pessoa-ficha');campo.innerHTML=avatarHTML(pessoa)+`<span>${btEsc(nome)}</span>`;}
+   for(const campo of producao.querySelectorAll('.qf b'))if(campo.textContent===nome){campo.classList.add('fd-pessoa-ficha');campo.innerHTML=avatarEquipeHTML(pessoa)+`<span>${btEsc(nome)}</span>`;}
   }
   const audiovisual=article.querySelector('#perola-audiovisual');
   audiovisual.querySelector('.perola-filmes-grid')?.remove();
@@ -1407,6 +1517,7 @@ const batEsc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 const renderBatGallery=a=>`<div class="bar"><a href="#pesquisa-artistas">← Lista do Batman</a><span>Pesquisa visual · ${a.works.length} ${a.works.length===1?'referência':'referências'}</span></div><div class="frame"><header class="bat-gallery-head"><p class="lbl">Artistas · lista do Batman</p><h1>${batEsc(a.name)}</h1><p class="bat-role">${batEsc(a.role)}</p>${conviteAceitoHTML(a.name)}<p class="bat-research-note">Referências para seleção. Consulte a ficha do artista para acompanhar a formalização e os arquivos.</p></header><div class="bat-gallery-grid lbg${a.works.length===1?' bat-gallery-single':''}">${a.works.map(w=>`<figure>${w.kind==='video'?`<video controls playsinline preload="metadata" src="${batEsc(w.local_video)}" poster="${batEsc(w.local_image)}" aria-label="${batEsc(a.name+' · '+w.title)}"></video>`:`<a href="${batEsc(w.local_image)}" title="${batEsc(a.name+' · '+w.title)}"><img src="${batEsc(w.local_image)}" alt="${batEsc(w.title)}" decoding="async"></a>`}<figcaption><h2>${batEsc(w.title)}</h2>${regularizacaoObraHTML({t:a.name,img:w.asset||w.local_image})}<p>${batEsc(w.credit)}</p>${w.source?`<a href="${batEsc(w.source)}" target="_blank" rel="noopener">${w.kind==='video'?'Abrir arquivo da pesquisa ↗':'Consultar fonte e créditos ↗'}</a>`:`<p>${batEsc(w.source_label||'Portfólio fornecido para o projeto')}</p>`}</figcaption></figure>`).join('')}</div></div>`;
 
 const route=()=>{
+ if(abrirFichaEquipe(location.hash))return;
  const culturaAlvo=location.hash.match(/^#cultura-artista-([a-z0-9]+)$/);if(culturaAlvo&&I.find(x=>x.n===6)?.artistasCultura?.includes(culturaAlvo[1])){const k=I.findIndex(x=>x.n===6);renderSolo(k);solo.hidden=false;document.body.classList.add('solo');document.getElementById('cultura-artista-'+culturaAlvo[1])?.scrollIntoView({block:'start'});return;}
 
  const legacy={'#pesquisa-artistas':'#artistas','#controle-convites':'#artistas','#contatos-camila':'#artistas-formalizacao','#convites-confirmados':'#artistas-aguardando-camila','#obras-ju':'#artistas-formalizacao'};if(legacy[location.hash]){location.hash=legacy[location.hash];return;}
@@ -1480,7 +1591,7 @@ window.addEventListener('hashchange',route);show(0);route();window.FB_FORMALIZAC
 const full=s=>s.replace(/_t\.(jpg|png)$/i,'.$1');
 const item=el=>{const a=el.closest('a[href]');const img=el.tagName=='IMG'?el:el.querySelector('img');const isv=a&&/\.mp4$/i.test(a.getAttribute('href'));const src=a&&/\.(jpe?g|png|webp|mp4)$/i.test(a.getAttribute('href'))?a.getAttribute('href'):full(img.getAttribute('src'));
  const cap=(a&&a.title)||(img&&img.alt)||(el.closest('figure')?.querySelector('figcaption')?.textContent)||(a&&a.textContent.trim())||'';const dominio=el.closest('[data-retrato-dominio]')?.dataset.retratoDominio||'';return {src,cap,drive:a?.dataset.drivePreview||'',info:el.closest('[data-foto-info]')?.querySelector('figcaption')?.innerHTML||'',v:isv,dominio,poster:isv?full(img.getAttribute('src')):''}};
-const ok=img=>img&&!img.closest('button,#lbx,.top,video')&&!img.classList.contains('logo');
+const ok=img=>img&&!img.closest('button,#lbx,.top,video,.fd-avatar-link')&&!img.classList.contains('logo');
 const paint=()=>{const g=G[k];L.classList.toggle('fd-photo-detail',!!g.info);info.innerHTML=g.info||'';info.hidden=!g.info;info.querySelectorAll('details').forEach(d=>d.open=true);info.scrollTop=0;im.classList.toggle('retrato-nao-comprovado',g.dominio==='nao-comprovado');vd.pause();L.classList.toggle('fd-drive-detail',!!g.drive);if(g.drive){drive.src='https://drive.google.com/file/d/'+g.drive+'/preview';im.style.display='none';vd.style.display='none';vd.removeAttribute('src');vd.load()}else{drive.removeAttribute('src')}if(g.drive){}else if(g.v){im.style.display='none';im.removeAttribute('src');vd.style.display='block';vd.poster=g.poster;vd.src=g.src;vd.play().catch(()=>{})}else{vd.style.display='none';vd.removeAttribute('src');vd.load();im.style.display='';im.src=g.src}cp.innerHTML='';cp.textContent=[g.cap,g.dominio==='nao-comprovado'?'Não usar':g.dominio==='publico'?'Domínio público · representação artística':'',G.length>1?`${k+1} de ${G.length}`:''].filter(Boolean).join('  ·  ')+'  ';const o=document.createElement('a');o.href=g.src;o.target='_blank';o.rel='noopener';o.textContent='Abrir em nova aba ↗';if(g.info){cp.textContent=`${k+1} de ${G.length}`;info.insertAdjacentHTML('beforeend',window.FB_REGULARIZACAO.html({img:g.src}));}else{cp.appendChild(o);cp.insertAdjacentHTML('beforeend',window.FB_REGULARIZACAO.html({img:g.src}));}L.querySelector('.pv').style.display=L.querySelector('.nx').style.display=G.length>1?'':'none'};
 const open=(img)=>{const box=img.closest('#cparts,.thumbs,.lbg,.pg,.sims,.four,.idv,#studies,.tbox,.br-mosaico,.br-acervo,.br-falas')||img.parentElement.closest('div')||document.body;
  const all=[...box.querySelectorAll(box.classList.contains('br-convidados')?':scope > .br-card > .br-media img':'img')].filter(ok);G=all.map(item);k=Math.max(0,all.indexOf(img));back=document.activeElement;paint();L.classList.add('on');document.body.style.overflow='hidden';L.querySelector('.x').focus()};

@@ -412,6 +412,45 @@ nav[aria-label="Seções"] { border-bottom: 4px solid var(--preto); }
 .ent button.ok.on { background: var(--verde) !important; }
 .ent button.aj.on { background: var(--vermelho) !important; }
 
+.fd-avatar-link { display: inline-flex; flex-shrink: 0; text-decoration: none; }
+.fd-avatar-link:hover { outline: 3px solid var(--azul); outline-offset: 3px; }
+#equipe .fd-ficha-equipe-link { display: inline-block; font-size: 15px; font-weight: 700; }
+.fd-cab-equipe {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 4vw, 40px);
+  padding: clamp(24px, 5vw, 65px) var(--fd-margem);
+  margin-inline: calc(-1 * var(--fd-margem));
+  background: var(--azul);
+  color: var(--tinta-sobre-azul);
+}
+.fd-cab-equipe .team-avatar {
+  position: relative;
+  overflow: hidden;
+  background: var(--marinho);
+  flex: 0 0 clamp(64px, 13vw, 145px);
+  width: clamp(64px, 13vw, 145px);
+  height: clamp(64px, 13vw, 145px);
+  display: grid;
+  place-items: center;
+}
+.fd-cab-equipe .team-avatar img { position: absolute; margin: 0; max-width: none; object-fit: fill; }
+.fd-cab-equipe .lbl { color: var(--amarelo); }
+.fd-cab-equipe p { margin: 4px 0 0; }
+.frame .fd-cab-equipe h1 { font-size: clamp(32px, 7vw, 88px); line-height: .95; margin: 12px 0; overflow-wrap: anywhere; }
+.fd-acoes-equipe { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 24px 0; }
+.fd-acoes-equipe button { padding: 10px 14px; }
+.fd-ficha-equipe section { margin: 32px 0; }
+.fd-ficha-equipe section > h2 { font-size: clamp(28px, 4vw, 45px); border-top: 4px solid var(--preto); padding-top: 14px; }
+.fd-entregas-equipe { margin: 0; padding: 0; list-style: none; }
+.fd-entrega-equipe { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 12px 36px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.fd-entrega-equipe h3 { margin: 6px 0; }
+.fd-entrega-equipe h3 a { color: inherit; }
+.fd-entrega-equipe small { display: block; font-weight: 400; }
+.fd-entrega-equipe ul { margin: 0; padding-inline-start: 20px; }
+.fd-entrega-equipe .tag { display: inline-block; margin-top: 6px; }
+.fd-recursos-equipe { display: flex; flex-wrap: wrap; gap: 12px 24px; list-style: none; padding: 0; }
+
 @media (max-width: 650px) {
   .cover.fd-cartaz { padding-top: 67px; }
   .cover .top { gap: 24px; padding-right: 0; }
@@ -428,4 +467,5 @@ nav[aria-label="Seções"] { border-bottom: 4px solid var(--preto); }
   .frame .hd1.fd-cartaz { padding-bottom: 108px; }
   .strip .rt-topo { justify-self: stretch; }
   .strip .rt-tipo, .strip .rt-hora { font-size: 11px; }
+  .fd-entrega-equipe { grid-template-columns: minmax(0, 1fr); }
 }
