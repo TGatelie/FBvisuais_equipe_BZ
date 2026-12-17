@@ -384,6 +384,21 @@ section.band .fd-subsecao:not(.perola-pagina-unica .fd-subsecao) {
 .artistas-grupo-titulo:has(.fd-subsecao) { border-top: 4px solid var(--preto); }
 #artistas .artistas-grupo-titulo .fd-subsecao { border: 0; padding: 0; }
 
+.fd-acervo-drive > h5, .fd-artista-usos > h5 { margin: 18px 0 10px; }
+.fd-artista-usos ul { margin: 0; padding-left: 18px; }
+.fd-previa-drive-indisponivel {
+  display: grid;
+  min-height: 96px;
+  place-items: center;
+  padding: 10px;
+  text-align: center;
+  background: var(--marinho);
+  color: var(--branco);
+}
+.fd-previa-drive-indisponivel[hidden], img[data-previa-drive][hidden] { display: none !important; }
+.artista-dados-contato .artista-proximo > span { margin-right: 16px; }
+
+
 #artistas .artistas-status-nav[hidden] { display: none; }
 #artistas .artistas-status-nav a[data-cor-pasta] {
   background: var(--fundo-pasta, var(--branco)) !important;
@@ -391,8 +406,14 @@ section.band .fd-subsecao:not(.perola-pagina-unica .fd-subsecao) {
 }
 #artistas .artistas-status-nav a[data-cor-pasta="verde"] { --fundo-pasta: var(--verde); }
 #artistas .artistas-status-nav a[data-cor-pasta="amarelo"] { --fundo-pasta: var(--amarelo); }
-#artistas .artistas-status-nav a[data-cor-pasta="vermelho"] { --fundo-pasta: var(--vermelho); --tinta-pasta: var(--branco); }
-#artistas .artistas-status-nav a[data-cor-pasta="cinza"] { --fundo-pasta: #4a4a4a; --tinta-pasta: var(--branco); }
+#artistas .artistas-status-nav a[data-cor-pasta] > span { color: currentColor; }
+#artistas-drive-amarelo .artista-arquivos.yellow {
+  background: var(--amarelo);
+  color: var(--tinta-sobre-amarelo);
+  border: 1px solid var(--preto);
+  font-family: var(--font-chunk);
+  text-transform: uppercase;
+}
 #artistas .artistas-status-nav a[data-cor-pasta]:is(:hover, :focus-visible) {
   background: #333 !important;
   color: var(--amarelo) !important;
