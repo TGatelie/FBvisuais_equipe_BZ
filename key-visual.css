@@ -15,6 +15,7 @@
   backdrop-filter: none !important;
   text-shadow: none;
 }
+.team-avatar { border-radius: 50% !important; }
 
 body { font: 400 18px/1.6 var(--font-barlow); }
 :is(h1, h2, h3, h4, h5, h6),
@@ -289,10 +290,11 @@ body { font: 400 18px/1.6 var(--font-barlow); }
   opacity: .35;
   pointer-events: none;
 }
-.perola-producao-grid .fd-quem-faz h3 {
+.frame .fd-quem-faz h3 {
   margin: 0 0 12px;
   color: inherit;
 }
+.frame > .fd-quem-faz { margin-block: 24px; }
 .fd-quem-faz-lista {
   margin: 0;
   padding: 0;
