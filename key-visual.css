@@ -265,24 +265,78 @@ body { font: 400 18px/1.6 var(--font-barlow); }
 }
 .perola-pagina-unica .perola-pilar { border-top: 0; }
 .perola-pagina-unica :is(.perola-apoio-cab, .perola-pilar-cab) h2 {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  align-items: center;
-  gap: 12px 16px;
   font-size: clamp(34px, 4vw, 56px);
   line-height: .92;
 }
-.fd-subsecao-numero {
-  display: inline-block;
-  padding: 8px 10px;
-  background: var(--amarelo);
-  color: var(--tinta-sobre-amarelo);
-  font: 400 .47em/1 var(--font-chunk);
+.perola-pilar-cab { display: block; }
+.fd-quem-faz {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(16px, 3vw, 44px);
+  background: var(--azul);
+  color: var(--tinta-sobre-azul);
+}
+.fd-quem-faz::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: var(--fd-texturas);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  mix-blend-mode: multiply;
+  opacity: .35;
+  pointer-events: none;
+}
+.perola-producao-grid .fd-quem-faz h3 {
+  margin: 0 0 12px;
+  color: inherit;
+}
+.fd-quem-faz-lista {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.fd-quem-faz-lista > li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 10px 16px;
+  padding: 10px 0;
+  border-top: 1px solid var(--tinta-sobre-azul);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.fd-quem-faz-pessoa {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(36px, 4vw, 48px);
+  align-items: center;
+  gap: 8px 12px;
+  text-align: right;
+}
+.fd-quem-faz-pessoa .fd-avatar-link { display: block; }
+.fd-quem-faz-pessoa .fd-avatar-link:focus-visible {
+  outline: 2px solid var(--amarelo);
+  outline-offset: 3px;
+}
+.fd-quem-faz-pessoa .team-avatar {
+  display: grid;
+  place-items: center;
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  margin: 0;
+  overflow: hidden;
+  background: var(--marinho);
+}
+.fd-quem-faz-pessoa .team-avatar img {
+  position: absolute;
+  max-width: none;
+  object-fit: fill;
 }
 section.band .fd-subsecao:not(.perola-pagina-unica .fd-subsecao) {
-  display: flex;
-  align-items: center;
-  gap: 14px;
   border-top: 4px solid var(--preto);
   padding-top: 14px;
 }
@@ -309,7 +363,6 @@ section.band .fd-subsecao:not(.perola-pagina-unica .fd-subsecao) {
   text-transform: uppercase;
 }
 .fd-idv-downloads p { margin: 4px 0 0; }
-.fd-idv-fonte { margin: 0 0 40px; }
 #idv .cd-two { display: block; }
 #idv .fd-idv-link {
   color: var(--tinta-sobre-amarelo);
@@ -321,7 +374,6 @@ section.band .fd-subsecao:not(.perola-pagina-unica .fd-subsecao) {
 }
 #idv .fd-idv-link:is(:hover, :focus-visible) { background: #333; color: var(--amarelo); }
 .perola-pilar-cab .perola-pilar-numero { display: none; }
-.perola-pilar-cab:has(.fd-subsecao-numero) { display: block; }
 
 /* Navegação, chamadas, tabelas e visualizador. */
 :is(button:not(.strip button), a[download], a.fd-download-original, .artista-unico a.artista-arquivos,
