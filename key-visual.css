@@ -15,7 +15,10 @@
   backdrop-filter: none !important;
   text-shadow: none;
 }
-.team-avatar { border-radius: 50% !important; }
+.team-avatar {
+  border: 2px solid var(--azul);
+  border-radius: 50% !important;
+}
 
 body { font: 400 18px/1.6 var(--font-barlow); }
 :is(h1, h2, h3, h4, h5, h6),
@@ -31,7 +34,7 @@ body { font: 400 18px/1.6 var(--font-barlow); }
 :is(nav, nav a, figcaption, table, .small, .br-sub, .manifesto-subtitulo) {
   font-family: var(--font-barlow);
 }
-:is(.lbl, .tag, .facts b, .fd-tempo strong, .ficha .hr, .rt-hora, .drive-atalhos a > span,
+:is(.lbl, .tag, .fd-tempo strong, .ficha .hr, .rt-hora, .drive-atalhos a > span,
     .pl-fig .st, .pp .sw span, .fd-topbar, .fd-solo-brand .fd-data) {
   font-family: var(--font-chunk);
   font-weight: 400;
@@ -294,6 +297,43 @@ body { font: 400 18px/1.6 var(--font-barlow); }
   color: inherit;
 }
 .frame > .fd-quem-faz { margin-block: 24px; }
+.fd-repertorio-show {
+  margin-block: 32px;
+  padding-top: 20px;
+  border-top: 4px solid var(--preto);
+}
+.fd-repertorio-show header h2 {
+  margin: 0 0 10px;
+  font-size: clamp(30px, 4vw, 52px);
+}
+.fd-repertorio-faixas { margin: 18px 0 32px; padding-left: 2em; }
+.fd-repertorio-faixas > li { padding: 11px 0; border-bottom: 1px solid var(--marinho); }
+.fd-repertorio-faixas > li::marker { color: var(--azul); font-weight: 700; }
+.fd-repertorio-faixa {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 4px 20px;
+}
+.fd-repertorio-faixa span { display: block; }
+.fd-repertorio-faixa p { margin: 0; }
+.fd-repertorio-banda {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 14px 22px;
+  margin: 16px 0;
+}
+.fd-repertorio-banda > div { padding-top: 8px; border-top: 1px solid var(--marinho); }
+.fd-repertorio-banda dt { font-weight: 700; }
+.fd-repertorio-banda dd { margin: 0; }
+@media (max-width: 600px) {
+  .fd-repertorio-faixa { grid-template-columns: 1fr; }
+}
+.trilha-player iframe {
+  display: block;
+  width: 100%;
+  height: 170px;
+  border: 0;
+}
 .fd-quem-faz-lista {
   margin: 0;
   padding: 0;
@@ -377,7 +417,7 @@ section.band .fd-subsecao:not(.perola-pagina-unica .fd-subsecao) {
 .perola-pilar-cab .perola-pilar-numero { display: none; }
 
 /* Navegação, chamadas, tabelas e visualizador. */
-:is(button:not(.strip button), a[download], a.fd-download-original, .artista-unico a.artista-arquivos,
+:is(button:not(.strip button, .fd-selecionar-equipe), a[download], a.fd-download-original, .artista-unico a.artista-arquivos,
     .artista-unico .artista-acesso-producao > div > a, a.fd-link-alta, .perola-downloads a.br-link,
     .fd-lista-download, .artistas-status-nav a) {
   border: 1px solid var(--preto) !important;
@@ -388,7 +428,7 @@ section.band .fd-subsecao:not(.perola-pagina-unica .fd-subsecao) {
   text-transform: uppercase;
   text-decoration: none;
 }
-:is(button:not(.strip button), a[download], a.fd-download-original, .artista-unico a.artista-arquivos,
+:is(button:not(.strip button, .fd-selecionar-equipe), a[download], a.fd-download-original, .artista-unico a.artista-arquivos,
     .artista-unico .artista-acesso-producao > div > a, a.fd-link-alta, .perola-downloads a.br-link,
     .fd-lista-download, .artistas-status-nav a):is(:hover, :focus-visible) {
   background: #333 !important;
@@ -501,8 +541,28 @@ html { scroll-padding-top: var(--nav-offset, 66px); }
 .artista-unico a.artista-arquivos.received:is(:hover, :focus-visible) { background: #333 !important; }
 
 .fd-avatar-link { display: inline-flex; flex-shrink: 0; text-decoration: none; }
-.fd-avatar-link:hover { outline: 3px solid var(--azul); outline-offset: 3px; }
+.fd-avatar-link:hover { outline: 3px solid var(--azul); outline-offset: 3px; border-radius: 50% !important; }
 #equipe .fd-ficha-equipe-link { display: inline-block; font-size: 15px; font-weight: 700; }
+#equipe .team-card { position: relative; }
+#equipe .team-card:has(.fd-selecionar-equipe[aria-pressed="true"]) {
+  background: var(--amarelo);
+  color: var(--tinta-sobre-amarelo);
+}
+#equipe .team-card a { position: relative; z-index: 2; }
+#equipe .fd-selecionar-equipe {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+#equipe .fd-selecionar-equipe:focus-visible {
+  outline: 2px solid var(--azul);
+  outline-offset: -4px;
+}
 .fd-cab-equipe {
   display: flex;
   align-items: center;
