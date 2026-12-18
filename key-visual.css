@@ -268,6 +268,75 @@ body { font: 400 18px/1.6 var(--font-barlow); }
   font-family: var(--font-chunk);
   font-weight: 400;
 }
+.frame .hd1.fd-show-cartaz {
+  --poster-tinta: var(--preto);
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 460px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 76px);
+  margin: 0 calc(-1 * var(--fd-margem)) clamp(28px, 4vw, 54px);
+  padding: clamp(24px, 4vw, 58px) var(--fd-margem);
+  border: 0;
+  background: var(--amarelo);
+  color: var(--preto);
+}
+.fd-show-cartaz::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: var(--fd-texturas);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  mix-blend-mode: multiply;
+  opacity: .16;
+  pointer-events: none;
+}
+.frame .fd-show-cartaz-titulo {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px !important;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.fd-show-cartaz-arte {
+  display: block;
+  justify-self: center;
+  width: min(100%, 410px);
+  border: 2px solid var(--preto);
+}
+.fd-show-cartaz-arte img { display: block; width: 100%; height: auto; }
+.fd-show-cartaz-info { width: 100%; max-width: 500px; padding-top: 18px; border-top: 4px solid currentColor; }
+.fd-show-cartaz-info p { margin: 0; }
+.fd-show-cartaz-info .lbl { color: inherit; }
+.fd-show-cartaz-palco { font: 800 clamp(42px, 6vw, 84px)/1 var(--font-burn); text-transform: uppercase; }
+.fd-show-cartaz-hora { padding-top: 10px; font: 400 clamp(16px, 2vw, 26px)/1.2 var(--font-chunk); }
+.fd-show-cartaz-hora span { font-size: .67em; white-space: nowrap; }
+.fd-show-cartaz-info .fd-show-cartaz-credito { margin-top: clamp(22px, 4vw, 52px); font-weight: 700; }
+.frame a.fd-show-cartaz-drive {
+  display: inline-block;
+  margin-top: 9px;
+  padding: 10px 14px;
+  border: 2px solid var(--preto);
+  background: var(--preto);
+  color: var(--amarelo);
+  font: 400 13px/1.3 var(--font-chunk);
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.frame a.fd-show-cartaz-drive:hover, .frame a.fd-show-cartaz-drive:focus-visible {
+  background: var(--amarelo);
+  color: var(--preto);
+}
+.strip .fd-rt-cartaz img { object-fit: cover; object-position: center top; }
+@media (max-width: 650px) {
+  .frame .hd1.fd-show-cartaz { grid-template-columns: minmax(0, 1fr); }
+}
 .fd-solo-brand .fd-data { font-size: 14px; }
 
 .perola-pagina-unica :is(.perola-apoio-cab, .perola-pilar-cab),
