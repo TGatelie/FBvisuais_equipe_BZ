@@ -1041,6 +1041,7 @@ const abrirFichaEquipe=hash=>{
  const pessoa=pessoasEquipe.get(id);
  if(!pessoa)return false;
  solo.innerHTML=fichaEquipeHTML(id,pessoa);
+ if(id==='batman-zavareze')carregarVideosBatmanDrive(solo.querySelector('.fd-batman-videos'));
  solo.hidden=false;
  document.body.classList.add('solo');
  window.scrollTo(0,0);
@@ -1179,27 +1180,54 @@ const estadoRevisaoBatman=id=>{
  }
 };
 
+const videoBatmanHTML=video=>{
+ const id=btEsc(video.id),titulo=btEsc(video.titulo),url=btEsc(video.url);
+ const credito=video.criacao?'Criação · '+btEsc(video.criacao):'';
+ const data=video.data?`<time datetime="${btEsc(video.data)}">${btEsc(video.data.split('-').reverse().join('/'))}</time>`:'';
+ return `<article class="fd-batman-revisao">
+  <h3>${titulo}</h3>
+  ${credito||data?`<p class="fd-batman-credito">${[credito,data].filter(Boolean).join(' · ')}</p>`:''}
+  ${video.arquivoLocal?'<p class="fd-batman-credito">Arquivo enviado pelo WhatsApp</p>':''}
+  ${video.arquivoLocal
+   ?`<video class="fd-batman-video-player" src="${btEsc(video.previa||video.url)}" poster="${btEsc(video.poster)}" controls playsinline preload="none" aria-label="${titulo}"></video>`
+   :`<a class="fd-batman-video" href="${url}" data-drive-preview="${id}" title="${titulo}" aria-label="Assistir a ${titulo}">
+    ${fdImagemPreviaHTML(fdPreviaDrive(video.id),video.titulo)}<span class="fd-video-sinal" aria-hidden="true">▶</span>
+   </a>`}
+  <p><a href="${url}" target="_blank" rel="noopener">${video.arquivoLocal?'Abrir vídeo original':'Abrir vídeo no Drive'} ↗</a></p>
+  ${MATERIAIS_BATMAN.revisoesVisiveis?formRevisaoBatmanHTML(video.id):''}
+ </article>`;
+};
+
+const carregarVideosBatmanDrive=async grade=>{
+ try{
+  const resposta=await fetch('arquivos/aprovacao-batman/drive.json',{cache:'no-cache'});
+  if(!resposta.ok)return;
+  const arquivos=await resposta.json();
+  if(!Array.isArray(arquivos)||!grade.isConnected)return;
+  const videos=MATERIAIS_BATMAN.videos;
+  const existentes=new Set(videos.map(video=>video.id));
+  const novos=[];
+  for(const arquivo of arquivos){
+   if(!arquivo||typeof arquivo.id!=='string'||!/^[-\w]+$/.test(arquivo.id)||
+      typeof arquivo.titulo!=='string'||!arquivo.titulo.trim()||existentes.has(arquivo.id))continue;
+   const {id,titulo}=arquivo;
+   const criacao=typeof arquivo.criacao==='string'?arquivo.criacao:'';
+   const data=typeof arquivo.data==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(arquivo.data)?arquivo.data:'';
+   novos.push({id,titulo,criacao,data,url:'https://drive.google.com/file/d/'+id+'/view'});
+   existentes.add(id);
+  }
+  videos.push(...novos);
+  grade.insertAdjacentHTML('beforeend',novos.map(videoBatmanHTML).join(''));
+ }catch{
+  // Os materiais já publicados continuam disponíveis quando o índice está fora do ar.
+ }
+};
+
 const painelBatmanAprovacoesHTML=()=>`<section class="fd-batman-section" aria-labelledby="fd-batman-aprovacoes">
  <h2 id="fd-batman-aprovacoes">Materiais para aprovação</h2>
  <p><a class="fd-batman-planilha" href="${btEsc(MATERIAIS_BATMAN.pasta)}" target="_blank" rel="noopener">Abrir pasta no Drive ↗</a></p>
  ${MATERIAIS_BATMAN.revisoesVisiveis?`<p>As avaliações são salvas neste navegador. Use “Copiar avaliações” para compartilhar o retorno com a equipe.</p>`:''}
- <div class="fd-batman-videos">
-  ${MATERIAIS_BATMAN.videos.map(video=>{
-   const id=btEsc(video.id),titulo=btEsc(video.titulo),url=btEsc(video.url);
-   return `<article class="fd-batman-revisao">
-    <h3>${titulo}</h3>
-    <p class="fd-batman-credito">Criação · ${btEsc(video.criacao)}${video.data?` · <time datetime="${btEsc(video.data)}">${btEsc(video.data.split('-').reverse().join('/'))}</time>`:''}</p>
-    ${video.arquivoLocal?'<p class="fd-batman-credito">Arquivo enviado pelo WhatsApp</p>':''}
-    ${video.arquivoLocal
-     ?`<video class="fd-batman-video-player" src="${btEsc(video.previa||video.url)}" poster="${btEsc(video.poster)}" controls playsinline preload="none" aria-label="${titulo}"></video>`
-     :`<a class="fd-batman-video" href="${url}" data-drive-preview="${id}" title="${titulo}" aria-label="Assistir a ${titulo}">
-      ${fdImagemPreviaHTML(fdPreviaDrive(video.id),video.titulo)}<span class="fd-video-sinal" aria-hidden="true">▶</span>
-     </a>`}
-    <p><a href="${url}" target="_blank" rel="noopener">${video.arquivoLocal?'Abrir vídeo original':'Abrir vídeo no Drive'} ↗</a></p>
-    ${MATERIAIS_BATMAN.revisoesVisiveis?formRevisaoBatmanHTML(video.id):''}
-   </article>`;
-  }).join('')}
- </div>
+ <div class="fd-batman-videos">${MATERIAIS_BATMAN.videos.map(videoBatmanHTML).join('')}</div>
  ${MATERIAIS_BATMAN.revisoesVisiveis?`
   <button type="button" class="fd-batman-planilha" data-copiar-revisoes-batman>Copiar avaliações</button>
   <p role="status" data-retorno-revisoes-batman></p>
@@ -1684,7 +1712,7 @@ const renderArtistas=()=>{
   membros:selected.filter(r=>artistaGrupoDrive(r)===id).sort((a,b)=>a.name.localeCompare(b.name,'pt-BR')),
  })).filter(grupo=>grupo.membros.length);
  const atalhos=document.querySelector('#artistas .artistas-status-nav');
- atalhos.innerHTML=grupos.map(({id,titulo,membros})=>`<a href="#artistas-drive-${id}" data-cor-pasta="${id}">${titulo}${id==="verde"?"":` <span>${membros.length}</span>`}</a>`).join('');
+ atalhos.innerHTML=grupos.map(({id,titulo,membros})=>`<a href="#artistas-drive-${id}" data-cor-pasta="${id}">${titulo} <span>${membros.length}</span></a>`).join('');
  atalhos.hidden=!grupos.length;
  document.getElementById('artistas-catalogo').innerHTML=grupos.map(({id,titulo,membros})=>
   `<section class="artistas-grupo" id="artistas-drive-${id}"><div class="artistas-grupo-titulo"><h3 class="fd-subsecao">${titulo}</h3></div>${membros.map(artistaFicha).join('')}</section>`
