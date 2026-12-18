@@ -334,6 +334,14 @@ body { font: 400 18px/1.6 var(--font-barlow); }
   color: var(--preto);
 }
 .strip .fd-rt-cartaz img { object-fit: cover; object-position: center top; }
+.fd-capa-elenco, .fd-rt-capa-elenco {
+  --capa-fundo: var(--verde);
+  --capa-tinta: var(--tinta-sobre-verde);
+}
+:is(.fd-capa-elenco, .fd-rt-capa-elenco)[data-cor-capa="roxo"] {
+  --capa-fundo: var(--roxo);
+  --capa-tinta: var(--tinta-sobre-roxo);
+}
 .frame .hd1.fd-capa-elenco {
   position: relative;
   isolation: isolate;
@@ -343,8 +351,8 @@ body { font: 400 18px/1.6 var(--font-barlow); }
   gap: clamp(15px, 5vw, 76px);
   margin: 0 calc(-1 * var(--fd-margem)) clamp(28px, 4vw, 54px);
   padding: clamp(30px, 6vw, 84px) var(--fd-margem);
-  color: var(--tinta-sobre-verde);
-  background: var(--verde);
+  color: var(--capa-tinta);
+  background: var(--capa-fundo);
   border: 0;
 }
 .frame .fd-capa-elenco h1 {
@@ -366,8 +374,8 @@ body { font: 400 18px/1.6 var(--font-barlow); }
 .fd-capa-elenco li + li { margin-top: .18em; }
 .strip button .fd-rt-capa-elenco {
   padding: 8px;
-  background: var(--verde);
-  color: var(--tinta-sobre-verde);
+  background: var(--capa-fundo);
+  color: var(--capa-tinta);
   font: 800 clamp(20px, 3.3vw, 48px)/.92 var(--font-burn);
   text-transform: uppercase;
   text-align: center;
