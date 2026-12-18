@@ -339,6 +339,9 @@ body { font: 400 18px/1.6 var(--font-barlow); }
   color: var(--preto);
 }
 .strip .fd-rt-cartaz img { object-fit: cover; object-position: center top; }
+.strip button .fd-rt-cartaz-inteiro { background: var(--amarelo); }
+.strip .fd-rt-cartaz-inteiro img { object-fit: contain; object-position: center; }
+.fd-show-cartaz-info .br-vista { margin-top: 16px; }
 .fd-capa-elenco, .fd-rt-capa-elenco {
   --capa-fundo: var(--verde);
   --capa-tinta: var(--tinta-sobre-verde);
