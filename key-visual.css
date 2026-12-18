@@ -935,3 +935,30 @@ html {
 .fd-foto-selecao { width: min(100%, 420px); margin: 16px 0; }
 .fd-foto-selecao img { display: block; width: 100%; height: auto; }
 .fd-foto-selecao figcaption { margin-top: 6px; }
+
+.fd-frases-mulheres {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 12px 18px;
+  margin: 16px 0 0;
+  padding: 0;
+  border: 0;
+}
+.fd-frases-mulheres .br-citacoes {
+  grid-area: auto;
+  gap: 8px;
+  max-width: none;
+  margin: 0;
+}
+.fd-frases-mulheres .br-citacao {
+  padding: 10px 12px;
+  border-bottom: 0;
+}
+.fd-frases-mulheres .br-citacao > p {
+  margin: 0 0 5px;
+  font-size: 16px;
+  line-height: 1.45;
+}
+.fd-frases-mulheres .br-citacao > cite,
+.fd-frases-mulheres .br-citacao-fonte { font-size: 12px; }
+.fd-frases-mulheres .br-citacao-fonte { margin-top: 4px; }
