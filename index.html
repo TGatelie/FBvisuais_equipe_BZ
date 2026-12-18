@@ -691,6 +691,13 @@ html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
   color: var(--branco);
 }
 .fd-batman-video img { width: 100%; height: 100%; object-fit: contain; }
+.fd-batman-video-player {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: var(--marinho);
+}
 .fd-batman-video .fd-video-sinal { position: absolute; font-size: 28px; }
 .fd-batman-revisao p { margin: 5px 0 0; }
 .fd-batman-revisao form { margin-top: 14px; }
@@ -1048,7 +1055,7 @@ const abrirFichaEquipe=hash=>{
 };
 
 const PENDENCIAS_CAMILA={"Bebeto":[{"nome":"Dodô Brandão","pendencia":"Vai combinar o envio de 3 Antônios & 1 Jobim com o editor."}],"Tati":[{"id":"halwildson","nome":"Hal Wildson","pendencia":"Camila segue a conversa · aguardando imagens em alta."}],"Batman":[{"id":"marcelacantuaria","nome":"Marcela Cantuária","pendencia":"Prévia disponível · aguardando o original em alta."},{"id":"marciaxavier","nome":"Márcia Xavier","pendencia":"Envio previsto até 18/12."},{"nome":"Siri","pendencia":"Aguardando o material em alta."}]};
-const MATERIAIS_BATMAN={"pasta":"https://drive.google.com/drive/folders/1rYmsioojFSlSEUyNFS4CuQXr9QzBvl3L?usp=sharing","videos":[{"id":"1infiwjx3ApNP_0xWXLTpLF6b0K-dqgy0","titulo":"Bichos_mkp_01.mp4","url":"https://drive.google.com/file/d/1infiwjx3ApNP_0xWXLTpLF6b0K-dqgy0/view?usp=drivesdk","criacao":"Duda"},{"id":"1cxb5nNIAbSbws_0MXlgtF0-ibB-FRH4B","titulo":"Bichos_plan_01.mp4","url":"https://drive.google.com/file/d/1cxb5nNIAbSbws_0MXlgtF0-ibB-FRH4B/view?usp=drivesdk","criacao":"Duda"},{"id":"1zxw47cJx2Gkl4v2rtqly5lyHDN6V8ol7","titulo":"Pattern_Bandeiras_mkp_01.mp4","url":"https://drive.google.com/file/d/1zxw47cJx2Gkl4v2rtqly5lyHDN6V8ol7/view?usp=drivesdk","criacao":"Duda"},{"id":"1A9XTfYDGf1Y9khEgip37CjNOb8PzXep6","titulo":"Pattern_bandeiras_plan_01.mp4","url":"https://drive.google.com/file/d/1A9XTfYDGf1Y9khEgip37CjNOb8PzXep6/view?usp=drivesdk","criacao":"Duda"}]};
+const MATERIAIS_BATMAN={"pasta":"https://drive.google.com/drive/folders/1rYmsioojFSlSEUyNFS4CuQXr9QzBvl3L?usp=sharing","videos":[{"id":"chico-2000","titulo":"Vídeo para aprovação · Chico","criacao":"Chico","url":"arquivos/aprovacao-batman/chico-2000.mp4","poster":"arquivos/aprovacao-batman/chico-2000.webp","arquivoLocal":true},{"id":"grazzi-201231","titulo":"Vídeo 1 para aprovação · Grazzi","criacao":"Grazzi","url":"arquivos/aprovacao-batman/grazzi-201231.mp4","poster":"arquivos/aprovacao-batman/grazzi-201231.webp","arquivoLocal":true},{"id":"grazzi-201233","titulo":"Vídeo 2 para aprovação · Grazzi","criacao":"Grazzi","url":"arquivos/aprovacao-batman/grazzi-201233.mp4","poster":"arquivos/aprovacao-batman/grazzi-201233.webp","arquivoLocal":true},{"id":"1infiwjx3ApNP_0xWXLTpLF6b0K-dqgy0","titulo":"Bichos_mkp_01.mp4","url":"https://drive.google.com/file/d/1infiwjx3ApNP_0xWXLTpLF6b0K-dqgy0/view?usp=drivesdk","criacao":"Duda"},{"id":"1cxb5nNIAbSbws_0MXlgtF0-ibB-FRH4B","titulo":"Bichos_plan_01.mp4","url":"https://drive.google.com/file/d/1cxb5nNIAbSbws_0MXlgtF0-ibB-FRH4B/view?usp=drivesdk","criacao":"Duda"},{"id":"1zxw47cJx2Gkl4v2rtqly5lyHDN6V8ol7","titulo":"Pattern_Bandeiras_mkp_01.mp4","url":"https://drive.google.com/file/d/1zxw47cJx2Gkl4v2rtqly5lyHDN6V8ol7/view?usp=drivesdk","criacao":"Duda"},{"id":"1A9XTfYDGf1Y9khEgip37CjNOb8PzXep6","titulo":"Pattern_bandeiras_plan_01.mp4","url":"https://drive.google.com/file/d/1A9XTfYDGf1Y9khEgip37CjNOb8PzXep6/view?usp=drivesdk","criacao":"Duda"}]};
 const painelBatmanFichaArtista=(id,nome)=>id?
  `<a href="#artista-ficha-${btEsc(id)}">${btEsc(nome)}</a>`:btEsc(nome);
 
@@ -1172,10 +1179,12 @@ const painelBatmanAprovacoesHTML=()=>`<section class="fd-batman-section" aria-la
    return `<article class="fd-batman-revisao">
     <h3>${titulo}</h3>
     <p class="fd-batman-credito">Criação · ${btEsc(video.criacao)}</p>
-    <a class="fd-batman-video" href="${url}" data-drive-preview="${id}" title="${titulo}" aria-label="Assistir a ${titulo}">
-     ${fdImagemPreviaHTML(fdPreviaDrive(video.id),video.titulo)}<span class="fd-video-sinal" aria-hidden="true">▶</span>
-    </a>
-    <p><a href="${url}" target="_blank" rel="noopener">Abrir vídeo no Drive ↗</a></p>
+    ${video.arquivoLocal
+     ?`<video class="fd-batman-video-player" src="${url}" poster="${btEsc(video.poster)}" controls playsinline preload="none" aria-label="${titulo}"></video>`
+     :`<a class="fd-batman-video" href="${url}" data-drive-preview="${id}" title="${titulo}" aria-label="Assistir a ${titulo}">
+      ${fdImagemPreviaHTML(fdPreviaDrive(video.id),video.titulo)}<span class="fd-video-sinal" aria-hidden="true">▶</span>
+     </a>`}
+    <p><a href="${url}" target="_blank" rel="noopener">${video.arquivoLocal?'Abrir vídeo original':'Abrir vídeo no Drive'} ↗</a></p>
     <form data-revisao-batman="${id}">
      <label for="observacoes-batman-${id}">Observações</label>
      <textarea id="observacoes-batman-${id}" name="observacoes" rows="4">
@@ -1216,7 +1225,7 @@ document.addEventListener('click',async evento=>{
   const form=formularios.get(video.id);
   const estado=form.elements.aprovado.checked?'Aprovado':'Pendente de aprovação';
   const observacoes=form.elements.observacoes.value.trim();
-  return [video.titulo+' · '+estado,'Criação · '+video.criacao,observacoes,video.url].filter(Boolean).join('\n');
+  return [video.titulo+' · '+estado,'Criação · '+video.criacao,observacoes,new URL(video.url,document.baseURI).href].filter(Boolean).join('\n');
  }).join('\n\n');
  const retorno=secao.querySelector('[data-retorno-revisoes-batman]');
  const resumo=secao.querySelector('[data-resumo-revisoes-batman]');
