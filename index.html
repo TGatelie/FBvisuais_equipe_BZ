@@ -607,7 +607,7 @@ html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
 <meta name="robots" content="noindex,nofollow"/>
 <link rel="stylesheet" href="tokens.css"/>
 <link rel="stylesheet" href="layout-burn-v1.css"/>
-<link rel="stylesheet" href="key-visual.css"/>
+<link rel="stylesheet" href="key-visual.css?v=594eb4b05e"/>
 <style>
 .fd-batman-section h3 { margin: 0 0 8px; }
 .fd-batman-planilha {
@@ -1982,7 +1982,11 @@ const paginaInterludioUnicaHTML=k=>{
  let frasesEmDestaque='';
  if(i.frasesEmDestaque){
   const observacoes=template.content.querySelector('.batman-atualizacao[aria-label="Obs. do Batman"]');
-  frasesEmDestaque=observacoes?.querySelector('.batman-atualizacao-corpo')?.outerHTML||'';
+  const corpo=observacoes?.querySelector('.batman-atualizacao-corpo');
+  if(corpo){
+   corpo.classList.add('fd-frases-em-destaque');
+   frasesEmDestaque=corpo.outerHTML;
+  }
   observacoes?.remove();
  }
  if(i.artesVisuaisSelecionadas?.length)adicionar('artes-visuais',i.tituloSelecaoVisual||'Artes visuais',artesVisuaisSelecionadasHTML(i),'Seleção para este interlúdio');

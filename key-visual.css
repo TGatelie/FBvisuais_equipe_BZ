@@ -51,6 +51,15 @@ body { font: 400 18px/1.6 var(--font-barlow); }
 :is(.quote, .br-frase, .br-citacao > p, .batman-citacao blockquote p) strong,
 .fd-palavra-forca { color: var(--vermelho); }
 
+.fd-frases-em-destaque {
+  display: block;
+  max-inline-size: 940px;
+}
+.fd-frases-em-destaque .batman-citacao blockquote p {
+  font-size: clamp(30px, 4.2vw, 56px);
+  line-height: .96;
+}
+
 .fd-cartaz {
   --poster-fundo: var(--azul);
   --poster-titulo: var(--tinta-sobre-azul);
