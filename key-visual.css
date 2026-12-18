@@ -316,6 +316,19 @@ body { font: 400 18px/1.6 var(--font-barlow); }
   border: 2px solid var(--preto);
 }
 .fd-show-cartaz-arte img { display: block; width: 100%; height: auto; }
+.frame .hd1.fd-show-cartaz-verde {
+  grid-template-columns: minmax(0, 410px) minmax(0, 1fr);
+  padding-inline: clamp(20px, 4vw, 72px);
+  background: #049253;
+}
+.fd-show-cartaz-verde::before {
+  background-image: url('marca/grit01.webp');
+  opacity: .19;
+}
+.fd-show-cartaz-verde .fd-show-cartaz-arte {
+  justify-self: start;
+  border: 0;
+}
 .fd-show-cartaz-info { width: 100%; max-width: 500px; padding-top: 18px; border-top: 4px solid currentColor; }
 .fd-show-cartaz-info p { margin: 0; }
 .fd-show-cartaz-info .lbl { color: inherit; }
