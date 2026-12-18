@@ -53,10 +53,10 @@ body { font: 400 18px/1.6 var(--font-barlow); }
 
 .fd-frases-em-destaque {
   display: block;
-  max-inline-size: 940px;
+  container-type: inline-size;
 }
 .fd-frases-em-destaque .batman-citacao blockquote p {
-  font-size: clamp(30px, 4.2vw, 56px);
+  font-size: clamp(22px, 2.82cqi, 40px);
   line-height: .96;
 }
 
