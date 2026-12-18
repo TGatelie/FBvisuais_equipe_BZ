@@ -914,3 +914,8 @@ html {
   .strip .rt-tipo, .strip .rt-hora { font-size: 11px; }
   .fd-entrega-equipe { grid-template-columns: minmax(0, 1fr); }
 }
+
+
+.fd-foto-selecao { width: min(100%, 420px); margin: 16px 0; }
+.fd-foto-selecao img { display: block; width: 100%; height: auto; }
+.fd-foto-selecao figcaption { margin-top: 6px; }
