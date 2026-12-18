@@ -607,7 +607,7 @@ html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
 <meta name="robots" content="noindex,nofollow"/>
 <link rel="stylesheet" href="tokens.css"/>
 <link rel="stylesheet" href="layout-burn-v1.css"/>
-<link rel="stylesheet" href="key-visual.css?v=578adfdf4d"/>
+<link rel="stylesheet" href="key-visual.css?v=8b8dbb0717"/>
 <style>
 .fd-batman-section h3 { margin: 0 0 8px; }
 .fd-batman-planilha {
@@ -1183,16 +1183,17 @@ const roteiroPrincipal=I.map((i,k)=>({i,k})).filter(({i})=>i.alt!=null).flatMap(
  return i.n===5?[item,{key:'presidente',codigo:'PR',titulo:'Discurso do presidente Lula',tipo:'PR · Palco 1',classe:'presidente',hora:'19h00–19h35'}]:[item];
 });
 st.innerHTML=roteiroPrincipal.map(r=>{
- const cena=I[r.k],cartaz=cena?.capaShow?.miniatura;
+ const cena=I[r.k],cartaz=cena?.capaShow?.miniatura,corInterludio=corCapaInterludio(cena);
  const imagem=cartaz||(cena?.img?'img/'+cena.img+'.jpg':'');
  const frente=cena?.sh&&!cartaz?
   `<span class="fd-rt-imagem fd-rt-capa-elenco" data-cor-capa="${corCapaShow(cena)}" aria-hidden="true">
    <span class="fd-rt-capa-titulo">${tituloInterludioHTML(r.titulo)}</span>
    <span class="fd-rt-capa-nomes">${cena.ar.map(nome=>`<span>${btEsc(nome)}</span>`).join('')}</span>
   </span>`:
+  corInterludio?`<span class="fd-rt-imagem fd-rt-capa-interludio" aria-hidden="true"><span>${tituloInterludioHTML(r.titulo)}</span></span>`:
   imagem?`<span class="fd-rt-imagem${cartaz?' fd-rt-cartaz':''}"><img src="${btEsc(imagem)}" alt="" loading="lazy"></span>`:
   `<span class="fd-rt-imagem fd-rt-vazio" aria-hidden="true">${r.key==='presidente'?'PR':cena?nn(cena):'·'}</span>`;
- return `<button type="button" data-roteiro="${r.key}" aria-pressed="false" aria-label="${r.tipo} · ${r.titulo} · ${r.hora}" class="rt-${r.classe}">${frente}<span class="rt-topo"><span class="rt-tipo">${r.tipo}</span></span><span class="rt-titulo">${tituloInterludioHTML(r.titulo)}</span><span class="rt-hora">${r.hora}</span></button>`;
+ return `<button type="button" data-roteiro="${r.key}" aria-pressed="false" aria-label="${r.tipo} · ${r.titulo} · ${r.hora}" class="rt-${r.classe}"${corInterludio?` data-cor-capa="${corInterludio}"`:""}>${frente}<span class="rt-topo"><span class="rt-tipo">${r.tipo}</span></span><span class="rt-titulo">${tituloInterludioHTML(r.titulo)}</span><span class="rt-hora">${r.hora}</span></button>`;
 }).join('');
 const MILA_PRESIDENTE={"tituloOriginal":"DISCURSO LULA","horario":"18h25","duracao":"35 min","palco":"Palco 1","texto":"","fonte":"referencias/Roteiro_Mila_Embratur.pdf","pagina":1};
 const DISTRIBUICAO_PROPOSTA={"1":{"titulo":"Reels da Silva","nomes":"Pedro e Chico · colaboração de Bebeto"},"21":{"titulo":"Igor Kannário","nomes":"João","conteudo":"Criação do conteúdo com as fotografias do projeto Olha Pra Mim, de Thiago Santos, para o show de Igor Kannário."},"2":{"titulo":"RESISTÊNCIA / REEXISTÊNCIA","nomes":"Chico e Bebeto","conteudo":"Animação: Chico. Roteiro: Bebeto. Trilha: Nado."},"22":null,"3":{"titulo":"Pérola Negra","nomes":"Letícia Pantoja e Sarah Ahab"},"23":{"titulo":"Primavera nas Ruas","nomes":"Grupo do show Primavera nas Ruas","conteudo":"Criação do conteúdo visual pelo grupo do show."},"4":{"titulo":"Feminino Plural","nomes":"VJ Grazzi e Sarah Ahab","conteudo":"Animações tipográficas: Sarah Ahab."},"24":null,"5":{"titulo":"Lula e Legado","nomes":"Duda e Pedro"},"presidente":{"titulo":"Discurso do presidente Lula","nomes":"Caio Fazolin","conteudo":"KV bandeira"},"10":{"titulo":"BRASIL COM S — Manifesto","nomes":"Duda e João","situacao":null},"25":{"titulo":"Ainda é tempo de ser feliz","nomes":"Caio Fazolin e Sarah Ahab","conteudo":"KV reativo"},"6":{"titulo":"Cultura é","nomes":"Rodrigo da Conceição","conteudo":"Criação do conteúdo visual."},"26":{"titulo":"Nosso Tempo","nomes":"Caio Fazolin e Sarah Ahab","conteudo":"KV reativo"},"7":null,"27":{"titulo":"RW convida MM","nomes":"A definir"},"8":{"titulo":"Onde o sol inventa o mundo","nomes":"B Leite"},"28":{"titulo":"Coração Tambor","nomes":"A definir"},"9":{"titulo":"Frases de Despedida","nomes":"Rodrigo da Conceição"}};
@@ -1887,6 +1888,10 @@ const artesVisuaisSelecionadasHTML=i=>(i.artesVisuaisSelecionadas||[]).map(selec
 const artistasShowHTML=i=>`<section class="fd-artistas-show"><h2>Artistas do show</h2>
  <ul>${i.ar.map(nome=>`<li>${btEsc(nome)}</li>`).join('')}</ul></section>`;
 function corCapaShow(i){return i.pl==='Palco 1'?'amarelo':'verde';}
+function corCapaInterludio(i){
+ if(!i||i.sh||i.n===10)return '';
+ return (i.numeroInterludio||i.n)%2===1?'azul':'vermelho';
+}
 const capaTipograficaShowHTML=i=>`<header class="hd1 fd-capa-elenco" data-cor-capa="${corCapaShow(i)}">
  <h1>${tituloInterludioHTML(i.t)}</h1>
  <ul aria-label="Elenco">${i.ar.map(nome=>`<li>${btEsc(nome)}</li>`).join('')}</ul>
@@ -2057,7 +2062,7 @@ const frameHTML=k=>{
  if(i.semFicha)template.content.querySelector('.br-vista')?.remove();
  const numeroSecao=i.numeroInterludio||i.n;
  const faixa=template.content.querySelector('.hd1.fd-cartaz');
- if(faixa)faixa.dataset.kv=variacoesKV[(numeroSecao-1)%variacoesKV.length];
+ if(faixa)faixa.dataset.kv=corCapaInterludio(i)||variacoesKV[(numeroSecao-1)%variacoesKV.length];
 
  if(i.ocultarMosaico)template.content.querySelector('.br-mosaico')?.remove();
  if(i.resumoShow||i.capaTipografica){
