@@ -606,6 +606,7 @@ section.band .fd-subsecao:not(.perola-pagina-unica .fd-subsecao) {
   color: var(--preto);
 }
 .fd-guia-renders code { font-size: .9em; overflow-wrap: anywhere; }
+.fd-guia-renders-links a, .fd-link-upload { overflow-wrap: anywhere; }
 .fd-guia-renders-campos {
   display: grid;
   grid-template-columns: max-content minmax(0, 1fr);
