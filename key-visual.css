@@ -582,14 +582,18 @@ section.band .fd-subsecao:not(.perola-pagina-unica .fd-subsecao) {
 .artista-dados-contato .artista-proximo > span { margin-right: 16px; }
 
 
-#artistas .artistas-status-nav[hidden] { display: none; }
-#artistas .artistas-status-nav a[data-cor-pasta] {
+:is(#artistas, .fd-batman-section) .artistas-status-nav [data-cor-pasta] {
   background: var(--fundo-pasta, var(--branco)) !important;
   color: var(--tinta-pasta, var(--preto)) !important;
+  border-radius: 0;
+  line-height: 1.6;
+  text-align: left;
 }
-#artistas .artistas-status-nav a[data-cor-pasta="verde"] { --fundo-pasta: var(--verde); }
-#artistas .artistas-status-nav a[data-cor-pasta="amarelo"] { --fundo-pasta: var(--amarelo); }
-#artistas .artistas-status-nav a[data-cor-pasta] > span { color: currentColor; }
+.artistas-status-nav [data-cor-pasta="verde"] { --fundo-pasta: var(--verde); }
+.artistas-status-nav [data-cor-pasta="amarelo"] { --fundo-pasta: var(--amarelo); }
+.artistas-status-nav [data-cor-pasta] > span { color: currentColor; }
+.artistas-status-nav button:not(:disabled) { cursor: pointer; }
+.artistas-status-nav button:disabled { cursor: default; opacity: .65; }
 #artistas-drive-amarelo .artista-arquivos.yellow {
   background: var(--amarelo);
   color: var(--tinta-sobre-amarelo);
@@ -597,7 +601,7 @@ section.band .fd-subsecao:not(.perola-pagina-unica .fd-subsecao) {
   font-family: var(--font-chunk);
   text-transform: uppercase;
 }
-#artistas .artistas-status-nav a[data-cor-pasta]:is(:hover, :focus-visible) {
+:is(#artistas, .fd-batman-section) .artistas-status-nav [data-cor-pasta]:not(:disabled):is(:hover, :focus-visible, [aria-expanded="true"]) {
   background: #333 !important;
   color: var(--amarelo) !important;
 }
