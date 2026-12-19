@@ -581,6 +581,47 @@ section.band .fd-subsecao:not(.perola-pagina-unica .fd-subsecao) {
 .fd-previa-drive-indisponivel[hidden], img[data-previa-drive][hidden] { display: none !important; }
 .artista-dados-contato .artista-proximo > span { margin-right: 16px; }
 
+.fd-guia-renders {
+  margin-block: 42px;
+  padding-block: 24px;
+  border-block: 2px solid var(--marinho);
+  color: var(--marinho);
+}
+.fd-guia-renders h2 { max-width: 26ch; margin-bottom: 24px; }
+.fd-guia-renders h3, .fd-guia-renders h4 { margin: 0 0 12px; }
+.fd-guia-renders p { margin-block: 10px; }
+.fd-guia-renders ul { margin: 0; padding-inline-start: 20px; }
+.fd-guia-renders li + li { margin-top: 5px; }
+.fd-guia-renders-colunas {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 20px 36px;
+  margin-block: 20px;
+}
+.fd-guia-renders-padrao code {
+  display: inline-block;
+  padding: 8px 12px;
+  border: 1px solid var(--marinho);
+  background: var(--amarelo);
+  color: var(--preto);
+}
+.fd-guia-renders code { font-size: .9em; overflow-wrap: anywhere; }
+.fd-guia-renders-campos {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 4px 16px;
+  margin-block: 16px 22px;
+}
+.fd-guia-renders-campos dt { font-weight: 700; }
+.fd-guia-renders-campos dd { margin: 0; }
+.fd-guia-renders :is(.fd-guia-renders-links,.fd-guia-renders-exemplos) {
+  padding: 0;
+  list-style: none;
+}
+@media (max-width: 640px) {
+  .fd-guia-renders-colunas { grid-template-columns: minmax(0, 1fr); }
+}
+
 
 :is(#artistas, .fd-batman-section) .artistas-status-nav [data-cor-pasta] {
   background: var(--fundo-pasta, var(--branco)) !important;
