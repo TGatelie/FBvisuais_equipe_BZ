@@ -607,66 +607,9 @@ html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
 <meta name="robots" content="noindex,nofollow"/>
 <link rel="stylesheet" href="tokens.css"/>
 <link rel="stylesheet" href="layout-burn-v1.css"/>
-<link rel="stylesheet" href="key-visual.css?v=0975889305"/>
+<link rel="stylesheet" href="key-visual.css?v=86fad67fcd"/>
 <style>
 .fd-batman-section h3 { margin: 0 0 8px; }
-#strip > button:hover {
-  background-color: var(--branco);
-}
-#strip > button:hover .rt-topo {
-  color: var(--roteiro-tinta);
-}
-@media (max-width: 600px) {
-  #strip > button { display: flex; }
-  #strip > button > .fd-rt-imagem { height: 180px; }
-  #strip .fd-rt-cartaz:not(.fd-rt-cartaz-inteiro) { background: var(--amarelo); }
-  #strip .fd-rt-cartaz:not(.fd-rt-cartaz-inteiro) img {
-    object-fit: contain;
-    object-position: center;
-  }
-}
-#strip button .fd-rt-capa-interludio {
-  padding: clamp(6px, 4%, 18px);
-}
-#strip .rt-presidente > .fd-rt-vazio {
-  position: relative;
-  isolation: isolate;
-}
-#strip .fd-rt-capa-interludio::before,
-#strip .rt-presidente > .fd-rt-vazio::before,
-.strip button .fd-rt-cartaz-verde::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: url("marca/grit01.webp") center / cover;
-  mix-blend-mode: normal;
-  opacity: .19;
-  pointer-events: none;
-}
-#strip .fd-rt-capa-interludio > span {
-  font: 800 clamp(40px, 27cqi, 104px)/1.05 var(--font-burn);
-  letter-spacing: .01em;
-}
-#strip > button > .rt-titulo {
-  font: 700 clamp(20px, 1.65vw, 28px)/1.2 var(--font-barlow);
-  letter-spacing: 0;
-  text-transform: none;
-}
-.strip button .fd-rt-cartaz-verde {
-  position: relative;
-  isolation: isolate;
-  background: #049253;
-}
-.strip button .fd-rt-cartaz-verde.fd-rt-cartaz-inteiro img {
-  padding-inline: 4%;
-  box-sizing: border-box;
-  object-position: left center;
-}
-.fd-orientacao-show, .fd-referencia-show { margin: 26px 0; }
-.fd-orientacao-show > h2, .fd-referencia-show > h2 { margin: 0 0 14px; }
-.fd-orientacao-show > p { margin: 0 0 8px; }
-.fd-orientacao-show .batman-atualizacao { margin-bottom: 0; }
 .fd-batman-planilha {
   display: inline-block;
   padding: 8px 14px;
@@ -680,45 +623,6 @@ html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
   background: var(--preto);
   color: var(--amarelo);
 }
-.fd-batman-grupo {
-  --fundo-batman: var(--marinho);
-  --tinta-batman: var(--branco);
-  border: 1px solid var(--marinho);
-  margin-block: 10px;
-}
-.fd-batman-pendencias { --fundo-batman: var(--amarelo); --tinta-batman: var(--preto); }
-.fd-batman-grupo summary {
-  padding: 12px 16px;
-  background: var(--fundo-batman);
-  color: var(--tinta-batman);
-  font-weight: 700;
-  cursor: pointer;
-}
-.fd-batman-grupo summary span { margin-left: 8px; font-family: var(--font-chunk); }
-.fd-batman-grupo > p { margin: 12px 16px; }
-.fd-batman-grupo > ul {
-  list-style: none;
-  margin: 0;
-  padding: 0 16px;
-}
-.fd-batman-grupo:not(.fd-batman-roteiro) > ul {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
-  gap: 0 20px;
-}
-.fd-batman-grupo:not(.fd-batman-roteiro) > ul > li {
-  padding: 10px 0 12px;
-  border-bottom: 1px solid var(--line);
-}
-.fd-batman-grupo small { display: block; }
-.fd-batman-grupo .artista-arquivos.received {
-  display: inline-block;
-  margin-top: 5px;
-  padding: 4px 8px;
-  background: var(--verde);
-  color: var(--preto);
-}
-.fd-batman-emails { margin-top: 24px; }
 .fd-batman-roteiro .fd-entrega-equipe h4 { margin: 0; }
 .fd-batman-roteiro .fd-entrega-equipe h4 a { color: var(--marinho); }
 .fd-batman-roteiro .fd-entrega-equipe ul { padding-inline-start: 0; list-style: none; }
@@ -771,6 +675,17 @@ html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
 .fd-batman-aprovado input { accent-color: var(--azul); }
 @media (max-width: 720px) {
   .fd-batman-roteiro .fd-entrega-equipe { grid-template-columns: 1fr; }
+}
+
+.fd-preview-aprovado {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 5px 10px;
+  border: 1px solid var(--preto);
+  background: var(--verde);
+  color: var(--preto);
+  font: 400 14px/1.3 var(--font-chunk);
+  text-transform: uppercase;
 }
 
 </style>
@@ -1043,6 +958,8 @@ const escopoEquipe=id=>Array.from(document.querySelectorAll('#escopo .who')).fla
 const fichaEquipeHTML=(id,p)=>{
  const linhas=entregasEquipe(id),funcao=p.rl||R[p.r][0];
  const escopo=escopoEquipe(id);
+ const dxv3=MATERIAIS_BATMAN.entregasDxv3?.[id];
+ const previews=dxv3?MATERIAIS_BATMAN.videos.filter(video=>video.aprovado&&idEquipe(video.criacao)===id):[];
  const prazo=document.querySelector('#escopo .rule')?.textContent.match(/\baté\s+(\d{1,2}\/\d{1,2})/i)?.[1];
  const pastas=linhas.filter(({i,tarefas})=>i.pastaEquipe&&
   (!i.pastaEquipe.papeis||tarefas.some(t=>i.pastaEquipe.papeis.includes(t.papel))));
@@ -1067,18 +984,23 @@ const fichaEquipeHTML=(id,p)=>{
  }).join('');
  const emConfirmacao=EF.includes(p)||p.n==='Bodão';
  return `<div class="bar"><a href="#equipe">← Voltar para a equipe</a></div>
- <article class="frame fd-ficha-equipe" aria-labelledby="fd-nome-equipe">
+ <article class="frame fd-ficha-equipe" data-equipe="${btEsc(id)}" aria-labelledby="fd-nome-equipe">
   <header class="fd-cab-equipe">${avatarHTML(p)}<div><p class="lbl">Ficha individual</p>
   <h1 id="fd-nome-equipe" tabindex="-1">${btEsc(p.n)}</h1><p>${btEsc(funcao)}</p></div></header>
   <div class="fd-acoes-equipe"><button type="button" data-copiar-ficha>Copiar link da ficha</button><span role="status"></span></div>
   ${emConfirmacao?'<p class="tag y">Participação a confirmar</p>':''}
   ${id==='batman-zavareze'?renderFichaBatman():
    `<section><h2>O que fazer no roteiro</h2>${linhas.length?`<ol class="fd-entregas-equipe">${grupos}</ol>`:'<p>A produção ainda não registrou entregas por bloco para esta pessoa.</p>'}</section>`}
-  ${escopo.length?`<section><h2>Outras entregas de criação visual</h2>
-  ${prazo?`<p>Prazo geral do <a href="#escopo">escopo</a> · ${btEsc(prazo)}</p>`:''}
-  <ul class="fd-entregas-equipe">${escopo.map(t=>`<li class="fd-entrega-equipe"><div><h3>${btEsc(t.titulo)}${t.quantidade?' · '+btEsc(t.quantidade):''}</h3>
+  ${escopo.length||previews.length?`<section><h2>Outras entregas de criação visual</h2>
+  ${previews.length?`<div class="fd-previews-equipe">
+   <h3>Previews</h3>
+   <p><a class="fd-batman-planilha" href="${btEsc(dxv3)}" target="_blank" rel="noopener">Subir arquivos em DXV3 ↗</a></p>
+   <div class="fd-batman-videos">${previews.map(video=>videoBatmanHTML(video,{aprovado:true})).join('')}</div>
+  </div>`:''}
+  ${escopo.length&&prazo?`<p>Prazo geral do <a href="#escopo">escopo</a> · ${btEsc(prazo)}</p>`:''}
+  ${escopo.length?`<ul class="fd-entregas-equipe">${escopo.map(t=>`<li class="fd-entrega-equipe"><div><h3>${btEsc(t.titulo)}${t.quantidade?' · '+btEsc(t.quantidade):''}</h3>
   ${t.com.length?`<small>Com ${btEsc(t.com.join(', '))}</small>`:''}</div>
-  <div>${t.descricao?`<p>${btEsc(t.descricao)}</p>`:''}${t.detalhe?`<span class="tag y">${btEsc(t.detalhe)}</span>`:''}</div></li>`).join('')}</ul></section>`:''}
+  <div>${t.descricao?`<p>${btEsc(t.descricao)}</p>`:''}${t.detalhe?`<span class="tag y">${btEsc(t.detalhe)}</span>`:''}</div></li>`).join('')}</ul>`:''}</section>`:''}
   ${p.sk?.length?`<section><h2>Atribuições gerais</h2><ul>${p.sk.map(texto=>`<li>${btEsc(texto)}</li>`).join('')}</ul></section>`:''}
   <section><h2>Materiais de trabalho</h2><ul class="fd-recursos-equipe">
   ${recursos.map(([rotulo,href])=>{
@@ -1108,92 +1030,7 @@ const abrirFichaEquipe=hash=>{
  return true;
 };
 
-const PENDENCIAS_CAMILA={"Bebeto":[{"id":"luizbhering","nome":"Luiz Bhering","pendencia":"33 fotos em alta recebidas no Drive."},{"id":"silviotendler","nome":"Silvio Tendler","pendencia":"Pediu ajuste no termo."},{"nome":"Dodô Brandão","pendencia":"Aceite confirmado · vai combinar com o editor o envio de 3 Antônios & 1 Jobim."},{"id":"waltercarvalho","nome":"Walter Carvalho","pendencia":"E-mail ainda não enviado."},{"nome":"Ainda Estou Aqui","obra":true,"pendencia":"Confirmar a seleção e a liberação da cena e do remix."}],"Tati":[{"id":"halwildson","nome":"Hal Wildson","pendencia":"Camila segue a conversa · aguardando imagens em alta."}],"Batman":[{"id":"rianfontenele","nome":"Rian Fontenele","pendencia":"E-mail enviado · aguardando retorno."},{"nome":"Deivyson Fernandes","pendencia":"E-mail enviado · aguardando retorno."},{"id":"jarbaslopes","nome":"Jarbas Lopes","pendencia":"E-mail enviado · aguardando retorno."},{"id":"raulmourao","nome":"Raul Mourão","pendencia":"E-mail enviado · aguardando retorno."},{"id":"ernestoneto","nome":"Ernesto Neto","pendencia":"E-mail enviado · aguardando retorno."},{"id":"elisamendes","nome":"Elisa Mendes","pendencia":"E-mail enviado · aguardando retorno."},{"id":"tiagosantanafotografo","nome":"Tiago Santana","pendencia":"E-mail enviado · aguardando retorno."},{"id":"celsooliveira","nome":"Celso Oliveira","pendencia":"E-mail enviado · aguardando retorno."},{"nome":"Nicolas","pendencia":"E-mail enviado · aguardando retorno."},{"id":"tibicobrasil","nome":"TIBICO Brasil","pendencia":"E-mail enviado · aguardando retorno."},{"nome":"Deb Engel","pendencia":"E-mail enviado · aguardando retorno."},{"id":"rubensgerchman","nome":"Rubens Gerchman","pendencia":"15 arquivos de imagem já recebidos no Drive · e-mail enviado, aguardando retorno."},{"id":"mayaraferrao","nome":"Mayara Ferrão","pendencia":"E-mail enviado · aguardando retorno."},{"id":"rosangelarenno","nome":"Rosângela Rennó","pendencia":"E-mail enviado · aguardando retorno."},{"id":"jarbasoliveira","nome":"Jarbas Oliveira","pendencia":"E-mail enviado · aguardando retorno."},{"id":"araquemalcantara","nome":"Araquém Alcântara","pendencia":"E-mail enviado · aguardando retorno."},{"id":"marciaxavier","nome":"Márcia Xavier","pendencia":"Deu ok no termo · envio do material previsto até 18/12."},{"nome":"Siri","pendencia":"Deu ok · aguardando encaminhamento para assinatura."},{"id":"marcelacantuaria","nome":"Marcela Cantuária","pendencia":"Aceite confirmado · 40 imagens em alta no Drive · aguardando assinatura."},{"id":"cartaxo","nome":"Felipe Cartaxo","pendencia":"Convite feito · aguardando e-mail e obra."}]};
-const MATERIAIS_BATMAN={"revisoesVisiveis":false,"pasta":"https://drive.google.com/drive/folders/1rYmsioojFSlSEUyNFS4CuQXr9QzBvl3L?usp=sharing","videos":[{"id":"b-leite-202225","titulo":"Vídeo 1 para aprovação · B Leite","criacao":"B Leite","url":"arquivos/aprovacao-batman/b-leite-202225.mp4","previa":"arquivos/aprovacao-batman/b-leite-202225-previa.mp4","poster":"arquivos/aprovacao-batman/b-leite-202225.webp","arquivoLocal":true,"data":"2026-12-18"},{"id":"b-leite-202318","titulo":"Vídeo 2 para aprovação · B Leite","criacao":"B Leite","url":"arquivos/aprovacao-batman/b-leite-202318.mp4","previa":"arquivos/aprovacao-batman/b-leite-202318-previa.mp4","poster":"arquivos/aprovacao-batman/b-leite-202318.webp","arquivoLocal":true,"data":"2026-12-18"},{"id":"b-leite-202328","titulo":"Vídeo 3 para aprovação · B Leite","criacao":"B Leite","url":"arquivos/aprovacao-batman/b-leite-202328.mp4","poster":"arquivos/aprovacao-batman/b-leite-202328.webp","arquivoLocal":true,"data":"2026-12-18"},{"id":"b-leite-202928","titulo":"Vídeo 4 para aprovação · B Leite","criacao":"B Leite","url":"arquivos/aprovacao-batman/b-leite-202928.mp4","poster":"arquivos/aprovacao-batman/b-leite-202928.webp","arquivoLocal":true,"data":"2026-12-18"},{"id":"b-leite-202934","titulo":"Vídeo 5 para aprovação · B Leite","criacao":"B Leite","url":"arquivos/aprovacao-batman/b-leite-202934.mp4","poster":"arquivos/aprovacao-batman/b-leite-202934.webp","arquivoLocal":true,"data":"2026-12-18"},{"id":"b-leite-203216","titulo":"Vídeo 6 para aprovação · B Leite","criacao":"B Leite","url":"arquivos/aprovacao-batman/b-leite-203216.mp4","poster":"arquivos/aprovacao-batman/b-leite-203216.webp","arquivoLocal":true,"data":"2026-12-18"},{"id":"chico-2000","titulo":"Vídeo para aprovação · Chico","criacao":"Chico","url":"arquivos/aprovacao-batman/chico-2000.mp4","poster":"arquivos/aprovacao-batman/chico-2000.webp","arquivoLocal":true,"data":"2026-12-18"},{"id":"grazzi-201231","titulo":"Vídeo 1 para aprovação · Grazzi","criacao":"Grazzi","url":"arquivos/aprovacao-batman/grazzi-201231.mp4","poster":"arquivos/aprovacao-batman/grazzi-201231.webp","arquivoLocal":true,"data":"2026-12-18"},{"id":"grazzi-201233","titulo":"Vídeo 2 para aprovação · Grazzi","criacao":"Grazzi","url":"arquivos/aprovacao-batman/grazzi-201233.mp4","poster":"arquivos/aprovacao-batman/grazzi-201233.webp","arquivoLocal":true,"data":"2026-12-18"},{"id":"1infiwjx3ApNP_0xWXLTpLF6b0K-dqgy0","titulo":"Bichos_mkp_01.mp4","url":"https://drive.google.com/file/d/1infiwjx3ApNP_0xWXLTpLF6b0K-dqgy0/view?usp=drivesdk","criacao":"Duda","data":"2026-12-18"},{"id":"1cxb5nNIAbSbws_0MXlgtF0-ibB-FRH4B","titulo":"Bichos_plan_01.mp4","url":"https://drive.google.com/file/d/1cxb5nNIAbSbws_0MXlgtF0-ibB-FRH4B/view?usp=drivesdk","criacao":"Duda","data":"2026-12-18"},{"id":"1zxw47cJx2Gkl4v2rtqly5lyHDN6V8ol7","titulo":"Pattern_Bandeiras_mkp_01.mp4","url":"https://drive.google.com/file/d/1zxw47cJx2Gkl4v2rtqly5lyHDN6V8ol7/view?usp=drivesdk","criacao":"Duda","data":"2026-12-18"},{"id":"1A9XTfYDGf1Y9khEgip37CjNOb8PzXep6","titulo":"Pattern_bandeiras_plan_01.mp4","url":"https://drive.google.com/file/d/1A9XTfYDGf1Y9khEgip37CjNOb8PzXep6/view?usp=drivesdk","criacao":"Duda","data":"2026-12-18"}]};
-const painelBatmanFichaArtista=(id,nome)=>id?
- `<a href="#artista-ficha-${btEsc(id)}">${btEsc(nome)}</a>`:btEsc(nome);
-
-const painelBatmanDetalhes=(titulo,linhas,classe='')=>
- `<details class="fd-batman-grupo ${classe}">
-  <summary>${titulo} <span>${linhas.length}</span></summary>
-  ${linhas.length?`<ul>${linhas.join('')}</ul>`:'<p>Nenhum registro nesta lista.</p>'}
- </details>`;
-
-const painelBatmanArtistasHTML=()=>{
- const artistas=new Map(ARTISTAS_CATALOGO.map(r=>[r.id,r]));
- const controle=contatosConsolidados();
- const chaveFicha=({id,nome})=>id||contatoNome(nome);
- const temOriginais=files=>['received','green'].includes(files?.state);
- const temMaterialParcial=files=>/em alta disponíveis|trailer em full hd disponível/i.test(files?.label||'');
- const pendencias=new Map(Object.entries(PENDENCIAS_CAMILA).flatMap(([contato,registros])=>
-  registros.filter(r=>!r.obra).map(r=>[chaveFicha(r),{...r,contato}])));
- const linhasPendencias=responsavel=>PENDENCIAS_CAMILA[responsavel].map(({id,nome,pendencia})=>
-  `<li><strong>${painelBatmanFichaArtista(artistas.has(id)?id:null,nome)}</strong><small>${btEsc(pendencia)}</small></li>`);
- const linhaCatalogo=(artista,grupo)=>{
-  const {id,name,files,contractPendingSignature}=artista;
-  const nome=painelBatmanFichaArtista(id,name);
-  if(grupo==='verde'){
-   const pasta=files?.url
-    ?`<a class="artista-arquivos received" href="${btEsc(files.url)}" target="_blank" rel="noopener">Abrir pasta do artista no Drive ↗</a>`:'';
-   const situacao=contractPendingSignature?'<small>Aguardando assinatura do contrato</small>':'';
-   return `<li><strong>${nome}</strong>${situacao}${pasta}</li>`;
-  }
-  const registro=pendencias.get(chaveFicha({id,nome:name}));
-  const primeiro=primeirosContatosPorArtista.get(id)?.responsavel||registro?.contato;
-  const responsavel=primeiro?'Primeiro contato · '+primeiro:artista.via?'Encaminhamento · '+artista.via:'';
-  const qualidade=temMaterialParcial(files)||/baixa resolução/i.test(files?.label||'')?files.label:'';
-  const situacao=registro?.pendencia||qualidade;
-  return `<li><strong>${nome}</strong>${responsavel?`<small>${btEsc(responsavel)}</small>`:''}${situacao?`<small>${btEsc(situacao)}</small>`:''}</li>`;
- };
- const grupos=agruparArtistasDrive();
- const linhaContato=r=>{
-  const artista=artistas.get(r.id);
-  const nome=painelBatmanFichaArtista(artista?.id,r.nome);
-  const galeria=r.galeria||artista?.galleryRelationship?.name;
-  return `<li><strong>${nome}</strong>${galeria?`<small>${btEsc(galeria)}</small>`:''}<small>${btEsc(r.etapa)}</small></li>`;
- };
- const contatosTati=controle.filter(r=>r.responsavel==='Tati'&&r.data);
- const tatiSemArquivos=contatosTati.filter(r=>{
-  const arquivos=artistas.get(r.id)?.files;
-  return !r.materialRecebido&&!temOriginais(arquivos)&&!temMaterialParcial(arquivos);
- });
- const emails=contatosTati.filter(r=>r.meio==='e-mail');
- const dias=[...new Set(emails.map(r=>r.data))]
-  .sort((a,b)=>b.split('/').reverse().join('').localeCompare(a.split('/').reverse().join('')))
-  .slice(0,2);
- const linhasEmail=dias.map(data=>painelBatmanDetalhes(btEsc(data),
-  emails.filter(r=>r.data===data).map(linhaContato),'fd-batman-email')).join('');
- const {dataAtualizacao,dataControle}=CONTATOS_CAMILA_16;
- return `<section class="fd-batman-section" aria-labelledby="fd-batman-artistas">
-  <h2 id="fd-batman-artistas">Acompanhamento dos artistas</h2>
-  <p><a class="fd-batman-planilha" href="https://docs.google.com/spreadsheets/d/11z5lcWMNOqS--is3eMDK5Y_B5fKBudJ-nvvoXlVbR00/edit?usp=sharing" target="_blank" rel="noopener">Abrir planilha da Camila ↗</a></p>
-  <p>Última atualização do controle em ${btEsc(dataAtualizacao||dataControle)} · Camila consolida os retornos pela manhã.</p>
-  <nav class="artistas-status-nav" aria-label="Totais do catálogo por situação">
-   ${grupos.map(grupo=>`<button type="button" id="batman-contador-${grupo.id}" data-cor-pasta="${grupo.id}" data-batman-grupo
-    aria-controls="batman-lista-${grupo.id}" aria-expanded="false">${resumoGrupoArtistasHTML(grupo)}</button>`).join('')}
-  </nav>
-  ${grupos.map(({id,membros})=>`<section class="fd-batman-grupo fd-batman-lista-catalogo" id="batman-lista-${id}" aria-labelledby="batman-contador-${id}" hidden>
-   ${membros.length?`<ul>${membros.map(artista=>linhaCatalogo(artista,id)).join('')}</ul>`:'<p>Nenhum registro nesta lista.</p>'}
-  </section>`).join('')}
-  ${painelBatmanDetalhes('Pendências do Bebeto',linhasPendencias('Bebeto'),'fd-batman-pendencias')}
-  ${painelBatmanDetalhes('Contatos e pendências do Batman',linhasPendencias('Batman'),'fd-batman-contatos')}
-  ${painelBatmanDetalhes('Contatos da Tati sem arquivos recebidos',tatiSemArquivos.map(linhaContato),'fd-batman-pendencias fd-batman-tati')}
-  <div class="fd-batman-emails"><h3>E-mails enviados pela Tati</h3>
-   <p>Envios dos dois dias mais recentes no controle, com a situação de cada contato.</p>
-   ${linhasEmail||'<p>Nenhum e-mail registrado no controle.</p>'}
-  </div>
-  <p><a href="#primeiro-contato-feito">Ver o controle completo de contatos</a></p>
- </section>`;
-};
-
-document.addEventListener('click',evento=>{
- const botao=evento.target.closest('[data-batman-grupo]');
- if(!botao)return;
- const lista=document.getElementById(botao.getAttribute('aria-controls'));
- lista.hidden=!lista.hidden;
- botao.setAttribute('aria-expanded',String(!lista.hidden));
-});
-
+const MATERIAIS_BATMAN={"revisoesVisiveis":false,"pasta":"https://drive.google.com/drive/folders/1rYmsioojFSlSEUyNFS4CuQXr9QzBvl3L?usp=sharing","videos":[{"id":"b-leite-202225","titulo":"Vídeo 1 para aprovação · B Leite","criacao":"B Leite","url":"arquivos/aprovacao-batman/b-leite-202225.mp4","previa":"arquivos/aprovacao-batman/b-leite-202225-previa.mp4","poster":"arquivos/aprovacao-batman/b-leite-202225.webp","arquivoLocal":true,"data":"2026-12-18"},{"id":"b-leite-202318","titulo":"Vídeo 2 para aprovação · B Leite","criacao":"B Leite","url":"arquivos/aprovacao-batman/b-leite-202318.mp4","previa":"arquivos/aprovacao-batman/b-leite-202318-previa.mp4","poster":"arquivos/aprovacao-batman/b-leite-202318.webp","arquivoLocal":true,"data":"2026-12-18"},{"id":"b-leite-202328","titulo":"Vídeo 3 para aprovação · B Leite","criacao":"B Leite","url":"arquivos/aprovacao-batman/b-leite-202328.mp4","poster":"arquivos/aprovacao-batman/b-leite-202328.webp","arquivoLocal":true,"data":"2026-12-18"},{"id":"b-leite-202928","titulo":"Vídeo 4 para aprovação · B Leite","criacao":"B Leite","url":"arquivos/aprovacao-batman/b-leite-202928.mp4","poster":"arquivos/aprovacao-batman/b-leite-202928.webp","arquivoLocal":true,"data":"2026-12-18"},{"id":"b-leite-202934","titulo":"Vídeo 5 para aprovação · B Leite","criacao":"B Leite","url":"arquivos/aprovacao-batman/b-leite-202934.mp4","poster":"arquivos/aprovacao-batman/b-leite-202934.webp","arquivoLocal":true,"data":"2026-12-18"},{"id":"b-leite-203216","titulo":"Vídeo 6 para aprovação · B Leite","criacao":"B Leite","url":"arquivos/aprovacao-batman/b-leite-203216.mp4","poster":"arquivos/aprovacao-batman/b-leite-203216.webp","arquivoLocal":true,"data":"2026-12-18"},{"id":"chico-2000","titulo":"Vídeo para aprovação · Chico","criacao":"Chico","url":"arquivos/aprovacao-batman/chico-2000.mp4","poster":"arquivos/aprovacao-batman/chico-2000.webp","arquivoLocal":true,"data":"2026-12-18"},{"id":"grazzi-201231","titulo":"Vídeo 1 para aprovação · Grazzi","criacao":"Grazzi","url":"arquivos/aprovacao-batman/grazzi-201231.mp4","poster":"arquivos/aprovacao-batman/grazzi-201231.webp","arquivoLocal":true,"data":"2026-12-18"},{"id":"grazzi-201233","titulo":"Vídeo 2 para aprovação · Grazzi","criacao":"Grazzi","url":"arquivos/aprovacao-batman/grazzi-201233.mp4","poster":"arquivos/aprovacao-batman/grazzi-201233.webp","arquivoLocal":true,"data":"2026-12-18"},{"id":"1infiwjx3ApNP_0xWXLTpLF6b0K-dqgy0","titulo":"Bichos_mkp_01.mp4","url":"https://drive.google.com/file/d/1infiwjx3ApNP_0xWXLTpLF6b0K-dqgy0/view?usp=drivesdk","criacao":"Duda","data":"2026-12-18"},{"id":"1cxb5nNIAbSbws_0MXlgtF0-ibB-FRH4B","titulo":"Bichos_plan_01.mp4","url":"https://drive.google.com/file/d/1cxb5nNIAbSbws_0MXlgtF0-ibB-FRH4B/view?usp=drivesdk","criacao":"Duda","data":"2026-12-18"},{"id":"1zxw47cJx2Gkl4v2rtqly5lyHDN6V8ol7","titulo":"Pattern_Bandeiras_mkp_01.mp4","url":"https://drive.google.com/file/d/1zxw47cJx2Gkl4v2rtqly5lyHDN6V8ol7/view?usp=drivesdk","criacao":"Duda","data":"2026-12-18"},{"id":"1A9XTfYDGf1Y9khEgip37CjNOb8PzXep6","titulo":"Pattern_bandeiras_plan_01.mp4","url":"https://drive.google.com/file/d/1A9XTfYDGf1Y9khEgip37CjNOb8PzXep6/view?usp=drivesdk","criacao":"Duda","data":"2026-12-18"},{"id":"1F5AuO1MlSE1Rm8n38-3BA1eyM0p824uc","titulo":"IDV_LEPANTOJA_PREVIEW_1.mp4","criacao":"Letícia Pantoja","data":"2026-12-18","url":"https://drive.google.com/file/d/1F5AuO1MlSE1Rm8n38-3BA1eyM0p824uc/view","aprovado":true},{"id":"1GBysxXG1g9QzZeBZvORuslNmzoSJWO0s","titulo":"IDV_LEPANTOJA_PREVIEW_2.mp4","criacao":"Letícia Pantoja","data":"2026-12-18","url":"https://drive.google.com/file/d/1GBysxXG1g9QzZeBZvORuslNmzoSJWO0s/view","aprovado":true},{"id":"1QH6ZTnbmrVDP3I5UhHOs2agQk_lGNqQM","titulo":"IDV_LEPANTOJA_PREVIEW_3.mp4","criacao":"Letícia Pantoja","data":"2026-12-18","url":"https://drive.google.com/file/d/1QH6ZTnbmrVDP3I5UhHOs2agQk_lGNqQM/view","aprovado":true},{"id":"1Rv6--3rkNzeSKAGHoj--93Jsez6sXx3y","titulo":"IDV_LEPANTOJA_PREVIEW_4.mp4","criacao":"Letícia Pantoja","data":"2026-12-19","url":"https://drive.google.com/file/d/1Rv6--3rkNzeSKAGHoj--93Jsez6sXx3y/view","aprovado":true}],"entregasDxv3":{"leticia-pantoja":"https://drive.google.com/drive/folders/1ZkMkp04PrFnezgNzVI-iKal920Q0fqA7"}};
 const painelBatmanEquipeHTML=()=>{
  const showsDaEquipe=new Set([21,24,25,26]);
  const linha=(cena,rotulo)=>{
@@ -1240,12 +1077,13 @@ const estadoRevisaoBatman=id=>{
  }
 };
 
-const videoBatmanHTML=video=>{
+const videoBatmanHTML=(video,{aprovado=false}={})=>{
  const id=btEsc(video.id),titulo=btEsc(video.titulo),url=btEsc(video.url);
  const credito=video.criacao?'Criação · '+btEsc(video.criacao):'';
  const data=video.data?`<time datetime="${btEsc(video.data)}">${btEsc(video.data.split('-').reverse().join('/'))}</time>`:'';
  return `<article class="fd-batman-revisao">
   <h3>${titulo}</h3>
+  ${aprovado?'<p class="fd-preview-aprovado">Aprovado</p>':''}
   ${credito||data?`<p class="fd-batman-credito">${[credito,data].filter(Boolean).join(' · ')}</p>`:''}
   ${video.arquivoLocal?'<p class="fd-batman-credito">Arquivo enviado pelo WhatsApp</p>':''}
   ${video.arquivoLocal
@@ -1254,7 +1092,7 @@ const videoBatmanHTML=video=>{
     ${fdImagemPreviaHTML(fdPreviaDrive(video.id),video.titulo)}<span class="fd-video-sinal" aria-hidden="true">▶</span>
    </a>`}
   <p><a href="${url}" target="_blank" rel="noopener">${video.arquivoLocal?'Abrir vídeo original':'Abrir vídeo no Drive'} ↗</a></p>
-  ${MATERIAIS_BATMAN.revisoesVisiveis?formRevisaoBatmanHTML(video.id):''}
+  ${!aprovado&&MATERIAIS_BATMAN.revisoesVisiveis?formRevisaoBatmanHTML(video.id):''}
  </article>`;
 };
 
@@ -1277,7 +1115,7 @@ const carregarVideosBatmanDrive=async grade=>{
    existentes.add(id);
   }
   videos.push(...novos);
-  grade.insertAdjacentHTML('beforeend',novos.map(videoBatmanHTML).join(''));
+  grade.insertAdjacentHTML('beforeend',novos.map(video=>videoBatmanHTML(video)).join(''));
  }catch{
   // Os materiais já publicados continuam disponíveis quando o índice está fora do ar.
  }
@@ -1287,7 +1125,7 @@ const painelBatmanAprovacoesHTML=()=>`<section class="fd-batman-section" aria-la
  <h2 id="fd-batman-aprovacoes">Materiais para aprovação</h2>
  <p><a class="fd-batman-planilha" href="${btEsc(MATERIAIS_BATMAN.pasta)}" target="_blank" rel="noopener">Abrir pasta no Drive ↗</a></p>
  ${MATERIAIS_BATMAN.revisoesVisiveis?`<p>As avaliações são salvas neste navegador. Use “Copiar avaliações” para compartilhar o retorno com a equipe.</p>`:''}
- <div class="fd-batman-videos">${MATERIAIS_BATMAN.videos.map(videoBatmanHTML).join('')}</div>
+ <div class="fd-batman-videos">${MATERIAIS_BATMAN.videos.map(video=>videoBatmanHTML(video)).join('')}</div>
  ${MATERIAIS_BATMAN.revisoesVisiveis?`
   <button type="button" class="fd-batman-planilha" data-copiar-revisoes-batman>Copiar avaliações</button>
   <p role="status" data-retorno-revisoes-batman></p>
@@ -1347,7 +1185,7 @@ document.addEventListener('click',async evento=>{
  }
 });
 
-const renderFichaBatman=()=>painelBatmanAprovacoesHTML()+painelBatmanArtistasHTML()+painelBatmanEquipeHTML();
+const renderFichaBatman=()=>painelBatmanAprovacoesHTML()+painelBatmanEquipeHTML();
 
 const card=p=>`<article class="pp team-card"><div class="hd">${avatarEquipeHTML(p)}<div class="team-identidade"><b>${p.n}</b><div class="rl">${p.rl||R[p.r][0]}</div></div></div><div class="team-detalhes">${p.sw?`<div class="sws">${p.sw.map(badge).join('')}</div>`:''}${p.sk?`<div class="sw">${p.sk.map(x=>`<span>${x}</span>`).join('')}</div>`:''}${p.st?`<div class="st">${p.st}</div>`:''}${p.nt?`<div class="nt">${p.nt}</div>`:''}${p.link?`<a href="${p.link}" target="_blank" rel="noopener">${p.linkLabel} ↗</a>`:''}${pessoasEquipe.has(slugEquipe(p.n))?`<a class="fd-ficha-equipe-link" href="#equipe-${slugEquipe(p.n)}" aria-label="Ver atribuições de ${btEsc(p.n)}">Ver atribuições ↗</a>`:''}</div>${pessoasEquipe.has(slugEquipe(p.n))?`<button type="button" class="fd-selecionar-equipe" aria-label="Selecionar cartão de ${btEsc(p.n)}" aria-pressed="false"></button>`:''}</article>`;
 $('eqb').innerHTML=ED.concat(EB).map(card).join('');

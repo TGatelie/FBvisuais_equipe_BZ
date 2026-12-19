@@ -827,6 +827,7 @@ html {
 .fd-cab-equipe .lbl { color: var(--amarelo); }
 .fd-cab-equipe p { margin: 4px 0 0; }
 .frame .fd-cab-equipe h1 { font-size: clamp(32px, 7vw, 88px); line-height: .95; margin: 12px 0; overflow-wrap: anywhere; }
+.frame[data-equipe="leticia-pantoja"] .fd-cab-equipe h1 { margin-top: clamp(22px, 3vw, 36px); }
 .fd-acoes-equipe { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 24px 0; }
 .fd-acoes-equipe button { padding: 10px 14px; }
 .fd-ficha-equipe section { margin: 32px 0; }
