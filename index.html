@@ -610,15 +610,15 @@ html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
 <link rel="stylesheet" href="key-visual.css?v=4c9d07d0f7"/>
 <style>
 .fd-batman-section h3 { margin: 0 0 8px; }
-#strip button:is(.rt-p1,.rt-p2):hover {
+#strip > button:hover {
   background-color: var(--branco);
 }
-#strip button:is(.rt-p1,.rt-p2):hover .rt-topo {
+#strip > button:hover .rt-topo {
   color: var(--roteiro-tinta);
 }
 @media (max-width: 600px) {
-  #strip button:has(.fd-rt-cartaz) { display: flex; }
-  #strip button .fd-rt-cartaz { height: 180px; }
+  #strip > button { display: flex; }
+  #strip > button > .fd-rt-imagem { height: 180px; }
   #strip .fd-rt-cartaz:not(.fd-rt-cartaz-inteiro) { background: var(--amarelo); }
   #strip .fd-rt-cartaz:not(.fd-rt-cartaz-inteiro) img {
     object-fit: contain;
@@ -628,11 +628,22 @@ html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
 #strip button .fd-rt-capa-interludio {
   padding: clamp(6px, 4%, 18px);
 }
+#strip .fd-rt-capa-interludio::before,
+.strip button .fd-rt-cartaz-verde::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("marca/grit01.webp") center / cover;
+  mix-blend-mode: normal;
+  opacity: .19;
+  pointer-events: none;
+}
 #strip .fd-rt-capa-interludio > span {
   font: 800 clamp(40px, 27cqi, 104px)/1.05 var(--font-burn);
   letter-spacing: .01em;
 }
-#strip .rt-interludio:has(.fd-rt-capa-interludio) > .rt-titulo {
+#strip > button > .rt-titulo {
   font: 700 clamp(20px, 1.65vw, 28px)/1.2 var(--font-barlow);
   letter-spacing: 0;
   text-transform: none;
@@ -641,14 +652,6 @@ html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
   position: relative;
   isolation: isolate;
   background: #049253;
-}
-.strip button .fd-rt-cartaz-verde::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: url("marca/grit01.webp") center / cover;
-  opacity: .19;
 }
 .strip button .fd-rt-cartaz-verde.fd-rt-cartaz-inteiro img {
   padding-inline: 4%;
