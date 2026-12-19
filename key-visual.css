@@ -763,6 +763,13 @@ html {
 }
 .strip .rt-titulo { letter-spacing: 0; word-spacing: 0; line-height: .93; }
 .strip .rt-titulo, .hd1 .ti h1, .fd-entrega-equipe h3 { white-space: pre-line; }
+.strip button[data-roteiro]:is(:hover, :focus-visible, :active, [aria-pressed="true"]) {
+  background: var(--roteiro-cor);
+  border-bottom: 4px solid var(--roteiro-cor);
+}
+.strip button[data-roteiro]:is(:hover, :focus-visible, :active, [aria-pressed="true"]) :is(.rt-topo, .rt-titulo, .rt-hora) {
+  color: var(--roteiro-tinta);
+}
 .strip button[aria-pressed="true"] { outline: 4px solid var(--azul); outline-offset: 4px; }
 .rt-legenda i { mask: var(--fd-brilho) center / contain no-repeat; }
 .fd-page-actions :is(button, a) > svg { display: none; }
