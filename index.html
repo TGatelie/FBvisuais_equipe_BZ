@@ -628,7 +628,12 @@ html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
 #strip button .fd-rt-capa-interludio {
   padding: clamp(6px, 4%, 18px);
 }
+#strip .rt-presidente > .fd-rt-vazio {
+  position: relative;
+  isolation: isolate;
+}
 #strip .fd-rt-capa-interludio::before,
+#strip .rt-presidente > .fd-rt-vazio::before,
 .strip button .fd-rt-cartaz-verde::before {
   content: "";
   position: absolute;
