@@ -614,10 +614,8 @@ html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
   padding: clamp(6px, 4%, 18px);
 }
 #strip .fd-rt-capa-interludio > span {
-  max-inline-size: 100%;
-  font: 700 clamp(13px, 10.75cqi, 32px)/1.18 var(--font-barlow);
+  font: 800 clamp(40px, 27cqi, 104px)/1.05 var(--font-burn);
   letter-spacing: .01em;
-  text-transform: none;
 }
 #strip .rt-interludio:has(.fd-rt-capa-interludio) > .rt-titulo {
   font: 700 clamp(20px, 1.65vw, 28px)/1.2 var(--font-barlow);
@@ -1367,10 +1365,10 @@ st.innerHTML=roteiroPrincipal.map(r=>{
    <span class="fd-rt-capa-titulo">Show</span>
    <span class="fd-rt-capa-nomes">${cena.ar.map(nome=>`<span>${btEsc(nome)}</span>`).join('')}</span>
   </span>`:
-  capaInterludio?`<span class="fd-rt-imagem fd-rt-capa-interludio" aria-hidden="true"><span>${tituloInterludioHTML(r.titulo)}</span></span>`:
+  capaInterludio?`<span class="fd-rt-imagem fd-rt-capa-interludio" aria-hidden="true"><span>${btEsc(r.codigo)}</span></span>`:
   imagem?`<span class="fd-rt-imagem${cartaz?' fd-rt-cartaz':''}${cena?.capaShow?.inteiroNoRoteiro?' fd-rt-cartaz-inteiro':''}${cena?.capaShow?.fundoVerde?' fd-rt-cartaz-verde':''}"><img src="${btEsc(imagem)}" alt="" loading="lazy"></span>`:
   `<span class="fd-rt-imagem fd-rt-vazio" aria-hidden="true">${r.key==='presidente'?'PR':cena?nn(cena):'·'}</span>`;
- return `<button type="button" data-roteiro="${r.key}" aria-pressed="false" aria-label="${r.tipo} · ${r.titulo} · ${r.hora}" class="rt-${r.classe}">${frente}<span class="rt-topo"><span class="rt-tipo">${r.tipo}</span></span><span class="rt-titulo">${tituloInterludioHTML(r.titulo)}</span><span class="rt-hora">${r.hora}</span></button>`;
+ return `<button type="button" data-roteiro="${r.key}" aria-pressed="false" aria-label="${r.tipo} · ${r.titulo} · ${r.hora}" class="rt-${r.classe}">${frente}<span class="rt-topo"><span class="rt-tipo">${capaInterludio?'Interlúdio':r.tipo}</span></span><span class="rt-titulo">${tituloInterludioHTML(r.titulo)}</span><span class="rt-hora">${r.hora}</span></button>`;
 }).join('');
 const MILA_PRESIDENTE={"tituloOriginal":"DISCURSO LULA","horario":"18h25","duracao":"35 min","palco":"Palco 1","texto":"","fonte":"referencias/Roteiro_Mila_Embratur.pdf","pagina":1};
 const DISTRIBUICAO_PROPOSTA={"1":{"titulo":"Reels da Silva","nomes":"Pedro · colaboração de Bebeto"},"2":{"titulo":"RESISTÊNCIA / REEXISTÊNCIA","nomes":"Chico e Bebeto","conteudo":"Bebeto lidera a narrativa e o roteiro. Chico cuida da animação e Nado, da trilha."},"3":{"titulo":"Pérola Negra","nomes":"Letícia Pantoja e Sarah Ahab"},"4":{"titulo":"Feminino Plural","nomes":"VJ Grazzi e Sarah Ahab","conteudo":"Animações tipográficas: Sarah Ahab."},"5":{"titulo":"Lula e Legado","nomes":"Duda e Pedro"},"6":{"titulo":"Cultura é","nomes":"Rodrigo da Conceição","conteudo":"Criação do conteúdo visual."},"7":null,"8":{"titulo":"Onde o sol inventa o mundo","nomes":"B Leite"},"9":{"titulo":"Frases de Despedida","nomes":"Rodrigo da Conceição"},"10":{"titulo":"BRASIL COM S — Manifesto","nomes":"Duda e João","situacao":null},"21":{"titulo":"Igor Kannário","nomes":"João","conteudo":"Criação do conteúdo com as fotografias do projeto Olha Pra Mim, de Thiago Santos, para o show de Igor Kannário."},"22":null,"23":{"titulo":"Primavera nas Ruas","nomes":"Grupo do show Primavera nas Ruas","conteudo":"Criação do conteúdo visual pelo grupo do show."},"24":null,"25":{"titulo":"Ainda é tempo de ser feliz","nomes":"Caio Fazolin e Sarah Ahab","conteudo":"KV reativo"},"26":{"titulo":"O Amanhã é Nosso","nomes":"Caio Fazolin e Sarah Ahab","conteudo":"KV reativo"},"27":{"titulo":"RW convida MM","nomes":"A definir"},"28":{"titulo":"Coração Tambor","nomes":"A definir"},"presidente":{"titulo":"Discurso do presidente Lula","nomes":"Caio Fazolin","conteudo":"KV bandeira"}};
