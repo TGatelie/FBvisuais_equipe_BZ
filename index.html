@@ -1489,11 +1489,15 @@ const controleContatosHTML=()=>{
 
 const ARTISTAS_GRUPOS=[
  ['verde','Verdes no Drive'],
+ ['alta-pendente','Em alta · regularização pendente'],
  ['amarelo',ARTISTAS_AGUARDANDO_ALTA],
  ['fora','Aguardando retorno'],
 ];
 const gruposPastaDrive={verde:'verde',amarelo:'amarelo',vermelho:'amarelo',cinza:'amarelo'};
-const artistaGrupoDrive=r=>gruposPastaDrive[r.corPastaDrive]||'fora';
+const artistaGrupoDrive=r=>{
+ const grupo=gruposPastaDrive[r.corPastaDrive]||'fora';
+ return grupo==='amarelo'&&r.files?.state==='received'&&!r.useAuthorized?'alta-pendente':grupo;
+};
 const artistaGrupo=r=>camilaEmContato(r.name)||r.formal?'formalizacao':r.accepted?'aguardando-camila':'pendentes';
 const contatoArtistaHTML=nome=>{
  const r=ARTISTAS_CATALOGO.find(a=>contatoNome(a.name)===contatoNome(nome));
@@ -1736,9 +1740,11 @@ const artistaFicha=r=>{
  const status=artistaLiberadoParaUso(r)?'Liberado para uso':r.accepted&&r.contractPendingSignature?'Aceite registrado':primeirosContatosPorArtista.has(r.id)?situacaoPrimeiroContato(primeirosContatosPorArtista.get(r.id),contatosCamilaPorArtista.get(r.id)):g==='pendentes'&&contatosCamilaPorArtista.get(r.id)?.emailEnviado&&r.contactStage!=='retorno_recebido'?'E-mail enviado · aceite a confirmar':g==='formalizacao'?'✓ Camila já está em processo de formalização':g==='aguardando-camila'?'Aceite registrado · aguarda contato da Camila':r.contactStage==='retorno_recebido'?'Retorno recebido · aguarda proposta':r.awaitingReply?'Contato iniciado · aguardando retorno':'Contato / aceite pendente';
  const fonte=r.via?`<span><b>Encaminhamento:</b> ${esc(r.via)}</span>`:'';
  const responsible=g==='pendentes'?`<span><b>Contato:</b> ${esc(r.contact||'A definir')}</span>`:`<span><b>Regularização:</b> Camila</span>`;
- const arquivos=artistaGrupoDrive(r)==='amarelo'?
-  {state:'yellow',label:ARTISTAS_AGUARDANDO_ALTA}:r.files;
- const files=arquivosArtistaHTML(arquivos?.state==='received'?arquivos:arquivos&&{...arquivos,url:null});
+ const grupoDrive=artistaGrupoDrive(r);
+ const arquivos=grupoDrive==='amarelo'?{state:'yellow',label:ARTISTAS_AGUARDANDO_ALTA}:r.files;
+ const files=arquivosArtistaHTML(arquivos?.state==='received'?
+  {...arquivos,state:grupoDrive==='alta-pendente'?'alta-pendente':'received'}:
+  arquivos&&{...arquivos,url:null});
  const envioAlta=r.uploadUrl?`<aside class="artista-contato-direto artista-envio-alta" aria-label="Link para Camila enviar ao artista"><strong>Camila · link para envio das fotos em alta</strong><div><a href="${esc(r.uploadUrl)}" target="_blank" rel="noopener">${esc(r.uploadUrl)}</a><button type="button" data-copiar-contato="${esc(r.uploadUrl)}" data-contato-tipo="url">Copiar link</button></div><small>Copiar e enviar a ${esc(r.name)} para subir os arquivos originais em alta.</small><span class="copiar-email-retorno" aria-live="polite"></span></aside>`:'';
  const notaProducao=r.productionNote?`<p class="small">${esc(r.productionNote)}</p>`:'';
  const perguntaCamila=r.questionForCamila?`<aside class="camila-duvida" data-artist-id="${esc(r.id)}" data-question-id="${esc(r.questionForCamila.id)}" aria-label="Dúvida para Camila sobre ${esc(r.name)}"><header><span class="camila-duvida-sinal" aria-hidden="true">?</span><h5>Camila · dúvida sobre o envio</h5></header><label for="camila-resposta-${esc(r.id)}-${esc(r.questionForCamila.id)}">${esc(r.questionForCamila.question)}</label><textarea id="camila-resposta-${esc(r.id)}-${esc(r.questionForCamila.id)}" rows="3" placeholder="Registre o que foi combinado com o artista e a previsão de envio, se houver." aria-describedby="camila-nota-${esc(r.id)}-${esc(r.questionForCamila.id)}"></textarea><div class="camila-duvida-acoes"><button type="button" data-camila-acao="salvar">Salvar resposta</button><button type="button" data-camila-acao="copiar" disabled>Copiar resposta</button><span class="camila-duvida-status" role="status" aria-live="polite">Sem resposta registrada.</span></div><small id="camila-nota-${esc(r.id)}-${esc(r.questionForCamila.id)}">A resposta fica salva neste navegador. Use “Copiar resposta” para compartilhar com a equipe.</small></aside>`:'';
