@@ -821,8 +821,6 @@ html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
 <div class="ppl2" id="eq-fotografas"></div>
 <h4>Assistentes de fotografia · 2 vagas</h4>
 <div class="ppl2" id="eq-assistentes"></div>
-<h4>Artistas visuais · 2 vagas</h4>
-<div class="ppl2" id="eqp"></div>
 </section>
 </div>
 </section>
@@ -920,12 +918,11 @@ const badge=k=>{const w=SW[k];return `<span class="swb"><i style="background:${w
 const EC=[{"n":"Juliana Borges","r":"rot","rl":"Consultora curatorial","nt":"Interlúdio 03 · Pérola Negra","foto":"equipe_juliana_borges.png","fotoRecorte":{"x":52,"y":86,"d":304,"w":396,"h":446}}];
 const EF=[{"n":"Bela","r":"pro","rl":"Fotógrafa","nt":"Brasília"},{"n":"Taís","r":"pro","rl":"Fotógrafa","nt":"Brasília"}];
 const EA=[{"n":"Assistente de fotografia 1","r":"pro","rl":"A definir","placeholder":"?"},{"n":"Assistente de fotografia 2","r":"pro","rl":"A definir","placeholder":"?"}];
-const EV=[{"n":"Álvaro Franca","r":"vis","rl":"Artista visual · nome 1","nt":"Indicação do Batman","st":"Ainda não fizemos contato","link":"https://www.instagram.com/alvaroefe/","linkLabel":"Instagram"},{"n":"Artista visual · nome 2","r":"vis","rl":"A definir","placeholder":"?"}];
 const avatarHTML=p=>{if(!p.foto)return `<span class="team-avatar team-avatar-vazia" aria-hidden="true">${p.placeholder||p.n.split(/\s+/).slice(0,2).map(n=>n[0]).join('')}</span>`;const c=p.fotoRecorte;return `<span class="team-avatar"><img src="img/${p.foto}" alt="${p.n}" loading="lazy" style="width:${c.w/c.d*100}%;height:${c.h/c.d*100}%;left:${-c.x/c.d*100}%;top:${-c.y/c.d*100}%"></span>`};
 const btEsc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const URL_CADERNO_PIXEL_MAP="https://zionproduz.github.io/fb2027-pixel-map-site/";
 const slugEquipe=nome=>nome.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const pessoasEquipe=new Map([...ED,...EB,...ER,...EC,...EF,...EV.filter(p=>!p.placeholder)].map(p=>[slugEquipe(p.n),p]));
+const pessoasEquipe=new Map([...ED,...EB,...ER,...EC,...EF].map(p=>[slugEquipe(p.n),p]));
 const apelidosEquipe={
  'caio-fazolin':'caio','vj-grazzi':'grazzi','tati':'tatiane',
  'chico':'chico-abreu','batman':'batman-zavareze','rodrigo':'rodrigo-da-conceicao',
@@ -1012,7 +1009,7 @@ const fichaEquipeHTML=(id,p)=>{
   ${proposta?'<span class="tag y">A confirmar</span>':''}
   ${trilhaEntregue?`<a class="tag y" href="${btEsc(trilhaEntregue.url)}" target="_blank" rel="noopener">Trilha entregue · ${btEsc(trilhaEntregue.versao)} ↗</a>`:''}</li>`).join('')}</ul></li>`;
  }).join('');
- const emConfirmacao=EF.includes(p)||EV.includes(p)||p.n==='Bodão';
+ const emConfirmacao=EF.includes(p)||p.n==='Bodão';
  return `<div class="bar"><a href="#equipe">← Voltar para a equipe</a></div>
  <article class="frame fd-ficha-equipe" aria-labelledby="fd-nome-equipe">
   <header class="fd-cab-equipe">${avatarHTML(p)}<div><p class="lbl">Ficha individual</p>
@@ -1295,7 +1292,6 @@ $('eqr').innerHTML=ER.map(card).join('');
 $('eq-consultoria').innerHTML=EC.map(card).join('');
 $('eq-fotografas').innerHTML=EF.map(card).join('');
 $('eq-assistentes').innerHTML=EA.map(card).join('');
-$('eqp').innerHTML=EV.map(card).join('');
 
 const TS=[["Thiago Santos · Equipe g20","https://drive.google.com/drive/folders/1XuAUpEFkxtFcHCw_ofn2tALSPStI8dss?usp=sharing"],["Thiago Santos · Recortadas","https://drive.google.com/drive/folders/1qmrJoa1f6TZtQkRWP1ODmXMXauOqKhcx?usp=sharing"],["Thiago Santos · Diversas","https://drive.google.com/drive/folders/1Ton43i9AxSa9al-M2q3FwZibwxoJ1Oni?usp=sharing"]];
 const BEA="https://drive.google.com/drive/folders/1gFUH_yXK-2aXjaTN2Tj-cCp_OOJB17UV";
