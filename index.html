@@ -1364,7 +1364,7 @@ st.innerHTML=roteiroPrincipal.map(r=>{
  const imagem=cartaz||(cena?.img?'img/'+cena.img+'.jpg':'');
  const frente=cena?.sh&&!cartaz?
   `<span class="fd-rt-imagem fd-rt-capa-elenco" data-cor-capa="${corCapaShow(cena)}" aria-hidden="true">
-   <span class="fd-rt-capa-titulo">${tituloInterludioHTML(r.titulo)}</span>
+   <span class="fd-rt-capa-titulo">Show</span>
    <span class="fd-rt-capa-nomes">${cena.ar.map(nome=>`<span>${btEsc(nome)}</span>`).join('')}</span>
   </span>`:
   capaInterludio?`<span class="fd-rt-imagem fd-rt-capa-interludio" aria-hidden="true"><span>${tituloInterludioHTML(r.titulo)}</span></span>`:
