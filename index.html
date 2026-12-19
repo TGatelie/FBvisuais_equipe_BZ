@@ -688,6 +688,18 @@ html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
   text-transform: uppercase;
 }
 
+.fd-sarah-observacoes {
+  border-left: 4px solid var(--azul);
+  padding: 10px 16px;
+}
+.fd-sarah-observacoes ul {
+  margin: 0;
+  padding-inline-start: 20px;
+}
+.fd-sarah-observacoes li + li { margin-top: 8px; }
+.fd-previa-panoramica { grid-column: 1 / -1; }
+.fd-previa-panoramica .fd-batman-video-player { aspect-ratio: 31 / 4; }
+
 </style>
 </head>
 <body>
@@ -955,6 +967,24 @@ const escopoEquipe=id=>Array.from(document.querySelectorAll('#escopo .who')).fla
  }];
 });
 
+const previasSarahHTML=()=>`<section aria-labelledby="fd-previas-sarah">
+ <h2 id="fd-previas-sarah">Prévias de Sarah Ahab</h2>
+ <div class="fd-sarah-observacoes">
+  <h3>Observações do Batman</h3>
+  <ul>
+   <li>Você colocou a tela 3 como centro de irradiação para os dois lados. Esse ponto de vista vale para quem estiver na altura da house mix.</li>
+   <li>À esquerda ou à direita, a composição será linda e gráfica. Pense também em colocar esse centro dentro de cada palco, para criar repetições para um lado ou para o outro.</li>
+  </ul>
+ </div>
+ <div class="fd-batman-videos">
+  ${['172446','172459','172601','172720','172747'].map((horario,i)=>{
+   const arquivo='arquivos/sarah-ahab/previa-'+horario;
+   const video={id:'sarah-'+horario,titulo:'Prévia '+(i+1),data:'2026-12-19',arquivoLocal:true,url:arquivo+'.mp4',poster:arquivo+'.webp'};
+   return `<div${i<3?' class="fd-previa-panoramica"':''}>${videoBatmanHTML(video,{linkDePrevia:true})}</div>`;
+  }).join('')}
+ </div>
+</section>`;
+
 const fichaEquipeHTML=(id,p)=>{
  const linhas=entregasEquipe(id),funcao=p.rl||R[p.r][0];
  const escopo=escopoEquipe(id);
@@ -991,6 +1021,7 @@ const fichaEquipeHTML=(id,p)=>{
   ${emConfirmacao?'<p class="tag y">Participação a confirmar</p>':''}
   ${id==='batman-zavareze'?renderFichaBatman():
    `<section><h2>O que fazer no roteiro</h2>${linhas.length?`<ol class="fd-entregas-equipe">${grupos}</ol>`:'<p>A produção ainda não registrou entregas por bloco para esta pessoa.</p>'}</section>`}
+  ${id==='sarah-ahab'?previasSarahHTML():''}
   ${escopo.length||previews.length?`<section><h2>Outras entregas de criação visual</h2>
   ${previews.length?`<div class="fd-previews-equipe">
    <h3>Previews</h3>
@@ -1077,10 +1108,11 @@ const estadoRevisaoBatman=id=>{
  }
 };
 
-const videoBatmanHTML=(video,{aprovado=false}={})=>{
+const videoBatmanHTML=(video,{aprovado=false,linkDePrevia=false}={})=>{
  const id=btEsc(video.id),titulo=btEsc(video.titulo),url=btEsc(video.url);
  const credito=video.criacao?'Criação · '+btEsc(video.criacao):'';
  const data=video.data?`<time datetime="${btEsc(video.data)}">${btEsc(video.data.split('-').reverse().join('/'))}</time>`:'';
+ const rotuloLink=linkDePrevia?'Abrir prévia':video.arquivoLocal?'Abrir vídeo original':'Abrir vídeo no Drive';
  return `<article class="fd-batman-revisao">
   <h3>${titulo}</h3>
   ${aprovado?'<p class="fd-preview-aprovado">Aprovado</p>':''}
@@ -1091,8 +1123,8 @@ const videoBatmanHTML=(video,{aprovado=false}={})=>{
    :`<a class="fd-batman-video" href="${url}" data-drive-preview="${id}" title="${titulo}" aria-label="Assistir a ${titulo}">
     ${fdImagemPreviaHTML(fdPreviaDrive(video.id),video.titulo)}<span class="fd-video-sinal" aria-hidden="true">▶</span>
    </a>`}
-  <p><a href="${url}" target="_blank" rel="noopener">${video.arquivoLocal?'Abrir vídeo original':'Abrir vídeo no Drive'} ↗</a></p>
-  ${!aprovado&&MATERIAIS_BATMAN.revisoesVisiveis?formRevisaoBatmanHTML(video.id):''}
+  <p><a href="${url}" target="_blank" rel="noopener">${rotuloLink} ↗</a></p>
+  ${!aprovado&&!linkDePrevia&&MATERIAIS_BATMAN.revisoesVisiveis?formRevisaoBatmanHTML(video.id):''}
  </article>`;
 };
 
@@ -1185,7 +1217,7 @@ document.addEventListener('click',async evento=>{
  }
 });
 
-const renderFichaBatman=()=>painelBatmanAprovacoesHTML()+painelBatmanEquipeHTML();
+const renderFichaBatman=()=>painelBatmanAprovacoesHTML()+previasSarahHTML()+painelBatmanEquipeHTML();
 
 const card=p=>`<article class="pp team-card"><div class="hd">${avatarEquipeHTML(p)}<div class="team-identidade"><b>${p.n}</b><div class="rl">${p.rl||R[p.r][0]}</div></div></div><div class="team-detalhes">${p.sw?`<div class="sws">${p.sw.map(badge).join('')}</div>`:''}${p.sk?`<div class="sw">${p.sk.map(x=>`<span>${x}</span>`).join('')}</div>`:''}${p.st?`<div class="st">${p.st}</div>`:''}${p.nt?`<div class="nt">${p.nt}</div>`:''}${p.link?`<a href="${p.link}" target="_blank" rel="noopener">${p.linkLabel} ↗</a>`:''}${pessoasEquipe.has(slugEquipe(p.n))?`<a class="fd-ficha-equipe-link" href="#equipe-${slugEquipe(p.n)}" aria-label="Ver atribuições de ${btEsc(p.n)}">Ver atribuições ↗</a>`:''}</div>${pessoasEquipe.has(slugEquipe(p.n))?`<button type="button" class="fd-selecionar-equipe" aria-label="Selecionar cartão de ${btEsc(p.n)}" aria-pressed="false"></button>`:''}</article>`;
 $('eqb').innerHTML=ED.concat(EB).map(card).join('');
