@@ -610,6 +610,21 @@ html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
 <link rel="stylesheet" href="key-visual.css?v=4c9d07d0f7"/>
 <style>
 .fd-batman-section h3 { margin: 0 0 8px; }
+#strip button:is(.rt-p1,.rt-p2):hover {
+  background-color: var(--branco);
+}
+#strip button:is(.rt-p1,.rt-p2):hover .rt-topo {
+  color: var(--roteiro-tinta);
+}
+@media (max-width: 600px) {
+  #strip button:has(.fd-rt-cartaz) { display: flex; }
+  #strip button .fd-rt-cartaz { height: 180px; }
+  #strip .fd-rt-cartaz:not(.fd-rt-cartaz-inteiro) { background: var(--amarelo); }
+  #strip .fd-rt-cartaz:not(.fd-rt-cartaz-inteiro) img {
+    object-fit: contain;
+    object-position: center;
+  }
+}
 #strip button .fd-rt-capa-interludio {
   padding: clamp(6px, 4%, 18px);
 }
