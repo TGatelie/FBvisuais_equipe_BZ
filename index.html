@@ -2054,7 +2054,7 @@ const retratosSelecionadosHTML=i=>!i.retratosSelecionados?.length?'':`<section c
  <a href="${btEsc(m.src)}" aria-label="Ampliar imagem de ${btEsc(m.titulo)}">${fdImagemPreviaHTML(m.thumb,m.titulo)}<span class="fd-abrir-obra" aria-hidden="true">↗</span></a>
  <span class="fd-i01-legenda"><b>${btEsc(m.titulo)}</b><small>${btEsc(m.credito)}</small>${m.referencia?`<a href="${btEsc(m.referencia.url)}" target="_blank" rel="noopener">${btEsc(m.referencia.titulo)} ↗</a>`:''}</span>
  <figcaption><h5>${btEsc(m.titulo)}</h5><p>${btEsc(m.credito)}</p><p>${btEsc(m.observacao)}</p>
- <p><a href="${btEsc(m.fonte)}" target="_blank" rel="noopener">Fonte e crédito ↗</a>${m.licencaUrl&&m.licenca?` · <a href="${btEsc(m.licencaUrl)}" target="_blank" rel="noopener">${btEsc(m.licenca)}</a>`:}</p></figcaption>
+ <p><a href="${btEsc(m.fonte)}" target="_blank" rel="noopener">Fonte e crédito ↗</a>${m.licencaUrl&&m.licenca?` · <a href="${btEsc(m.licencaUrl)}" target="_blank" rel="noopener">${btEsc(m.licenca)}</a>`:''}</p></figcaption>
  </figure>`).join('')}</div></section>`;
 const artesVisuaisSelecionadasHTML=i=>(i.artesVisuaisSelecionadas||[]).map(selecao=>{
  const r=ARTISTAS_CATALOGO.find(a=>a.id===selecao.artista);if(!r)return '';
