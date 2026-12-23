@@ -738,10 +738,36 @@ html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
 .fd-previa-panoramica .fd-batman-video-player { aspect-ratio: 31 / 4; }
 
 </style>
+<style id="fd-logistica-estilos">
+.fd-logistica{scroll-margin-top:100px}
+.fd-logistica .fd-logistica-resumo{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;padding:20px 0 28px;border-bottom:1px solid var(--marinho);color:var(--marinho)}
+.fd-logistica-resumo p{margin:0;font-size:19px}.fd-logistica-resumo>span{font-size:13px;letter-spacing:.07em}.fd-logistica-resumo>span b{margin:0 12px;color:var(--azul)}
+.fd-logistica .fd-logistica-total{margin-left:auto;padding:9px 13px;background:var(--verde);border:1px solid var(--marinho);font-size:12px;letter-spacing:.05em;white-space:nowrap}
+.fd-logistica .fd-logistica-grid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:34px;margin-top:28px;align-items:start}
+.fd-logistica .fd-logistica-chegadas,.fd-logistica .fd-logistica-pessoas,.fd-logistica-camila ol{list-style:none;padding:0;margin:0}
+.fd-logistica .fd-logistica-dia{display:grid;grid-template-columns:140px minmax(0,1fr);gap:22px;padding:24px 0;border-top:1px solid var(--marinho)}
+.fd-logistica .fd-logistica-dia:first-child{border-top:0;padding-top:0}
+.fd-logistica-dia>header time{display:block;color:var(--azul);font-family:var(--font-chunk);font-size:49px;line-height:1.05;letter-spacing:-.03em}
+.fd-logistica-dia>header>span{display:flex;flex-wrap:wrap;gap:5px 10px;margin-top:9px;font-size:12px;color:var(--marinho)}.fd-logistica-dia>header b{font-weight:400}
+.fd-logistica .fd-logistica-pessoas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;align-content:start}
+.fd-logistica-pessoas li{min-width:0}.fd-logistica-pessoas a{display:flex;align-items:center;gap:9px;min-height:56px;padding:8px 10px;color:var(--marinho);border:1px solid var(--marinho);text-decoration:none;background:var(--branco);font-weight:600;font-size:15px;line-height:1.2}
+.fd-logistica-pessoas a:hover,.fd-logistica-pessoas a:focus-visible{background:var(--amarelo);outline:2px solid var(--azul);outline-offset:2px}
+.fd-logistica .team-avatar{position:relative;display:block;flex:0 0 34px;width:34px;height:34px;border-radius:50%;overflow:hidden;border:1px solid var(--marinho);margin:0;background:var(--amarelo)}
+.fd-logistica .team-avatar img{position:absolute;object-fit:cover}.fd-logistica .team-avatar-vazia{display:flex;align-items:center;justify-content:center;font-size:12px}
+.fd-logistica-inicial{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--marinho)}
+.fd-logistica-link{margin-left:auto;color:var(--azul);font-size:13px}
+.fd-logistica .fd-logistica-camila{padding:26px;background:var(--amarelo);border:1px solid var(--marinho);box-shadow:6px 6px 0 var(--azul);color:var(--marinho)}
+.fd-logistica-camila .lbl{margin:0 0 18px;color:var(--marinho);font-size:11px;letter-spacing:.09em}.fd-logistica-camila h3{margin:0 0 22px!important;font-size:33px!important;line-height:1.12!important;color:var(--marinho)!important}
+.fd-logistica-camila li{padding:17px 0;border-top:1px solid var(--marinho)}.fd-logistica-camila li>div{display:flex;justify-content:space-between;align-items:center;gap:16px}.fd-logistica-camila li>div>span{font-size:11px;text-transform:uppercase;letter-spacing:.09em}.fd-logistica-camila time{font-size:23px;font-weight:700;line-height:1.2}
+.fd-logistica-camila li p{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:10px 0 0;font-size:17px}.fd-logistica-camila li p>span{color:var(--azul)}
+.fd-logistica .fd-logistica-retorno{padding-top:15px;margin:0;border-top:1px solid var(--marinho);font-size:13px;line-height:1.5}
+@media(max-width:1100px){.fd-logistica .fd-logistica-grid{grid-template-columns:minmax(0,1fr) 285px;gap:24px}.fd-logistica .fd-logistica-pessoas{grid-template-columns:repeat(2,minmax(0,1fr))}.fd-logistica .fd-logistica-dia{grid-template-columns:110px minmax(0,1fr);gap:16px}.fd-logistica-dia>header time{font-size:43px}}
+@media(max-width:760px){.fd-logistica .fd-logistica-grid{grid-template-columns:1fr;gap:22px}.fd-logistica .fd-logistica-resumo{gap:13px 18px}.fd-logistica-resumo p{width:100%;font-size:17px}.fd-logistica .fd-logistica-total{font-size:10px;padding:8px}.fd-logistica-resumo>span{font-size:11px}.fd-logistica-resumo>span b{margin:0 6px}.fd-logistica .fd-logistica-dia{grid-template-columns:1fr;gap:14px}.fd-logistica-dia>header{display:flex;gap:20px;align-items:center}.fd-logistica-dia>header time{font-size:43px}.fd-logistica-dia>header>span{margin-top:0;display:grid;gap:4px}.fd-logistica .fd-logistica-camila{padding:24px;margin-right:6px}.fd-logistica-pessoas a{font-size:14px;padding:8px;gap:7px}.fd-logistica .team-avatar{flex-basis:30px;width:30px;height:30px}}
+</style>
 </head>
 <body>
 <div class="fd-topbar"><div class="wrap"><span>Festival do Brasil · Criação audiovisual</span><a href="https://zionproduz.github.io/fb2027-pixel-map-site/" target="_blank" rel="noopener">Pixel map e conteúdo ↗</a></div></div>
-<nav id="menu-principal" aria-label="Seções"><a href="#idv" data-nav-principal>IDV</a><a href="#escopo" data-nav-principal>Escopo de trabalho</a><a href="#equipe" data-nav-principal>Equipe</a><a href="#interludios" data-nav-principal>Roteiro</a><a href="#drive-visuais" data-nav-principal>Drive</a><a href="#artistas" data-nav-principal>Artistas e obras</a><a href="#pesquisa">Imagens de arquivos</a><a href="#campanha">Conteúdo da campanha</a><a href="#palco">Palco</a><a href="#como-renderizar" data-nav-principal>Renders</a><a href="#telas">Pixel map</a></nav>
+<nav id="menu-principal" aria-label="Seções"><a href="#idv" data-nav-principal>IDV</a><a href="#escopo" data-nav-principal>Escopo de trabalho</a><a href="#equipe" data-nav-principal>Equipe</a><a href="#logistica" data-nav-principal>Logística</a><a href="#interludios" data-nav-principal>Roteiro</a><a href="#drive-visuais" data-nav-principal>Drive</a><a href="#artistas" data-nav-principal>Artistas e obras</a><a href="#pesquisa">Imagens de arquivos</a><a href="#campanha">Conteúdo da campanha</a><a href="#palco">Palco</a><a href="#como-renderizar" data-nav-principal>Renders</a><a href="#telas">Pixel map</a></nav>
 <header class="cover fd-cartaz">
 <div class="wrap">
 <div class="top"><div class="fd-logo-kv"><img alt="Festival do Brasil" class="logo" src="marca/fb-logo-horizontal-white.svg"/></div><div class="fd-capa-data"><time class="fd-data" datetime="2027-01-05" aria-label="05 JAN 2027"><span>05</span> <span>JAN</span> <span>2027</span></time><span>Brasília</span></div></div>
@@ -842,6 +868,12 @@ html{overflow-x:clip;scroll-padding-top:var(--nav-offset,60px)}
 <h4>Assistentes de fotografia · 2 vagas</h4>
 <div class="ppl2" id="eq-assistentes"></div>
 </section>
+</div>
+</section>
+<section class="band fd-logistica" id="logistica" aria-labelledby="logistica-titulo">
+<div class="wrap">
+<header class="fd-cartaz fd-secao-titulo" data-kv="azul"><h2 id="logistica-titulo">Logística do time</h2><span class="fd-cartaz-arte" aria-hidden="true"><i class="fd-cartaz-recorte"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-brilho"></i><i class="fd-cartaz-ornamento"></i><i class="fd-cartaz-padrao"></i><i class="fd-cartaz-textura"></i></span></header>
+<div id="logistica-conteudo"></div>
 </div>
 </section>
 <section class="band alt" id="interludios" style="padding-top:28px" tabindex="-1">
@@ -1016,6 +1048,26 @@ const apelidosEquipe={
  'sarah':'sarah-ahab','leticia':'leticia-pantoja'
 };
 const idEquipe=nome=>{const slug=slugEquipe(nome);return Object.hasOwn(apelidosEquipe,slug)?apelidosEquipe[slug]:slug;};
+const LOGISTICA_EQUIPE={"destino":"Bras\u00edlia","chegadas":[{"data":"2026-12-26","nomes":[["Caio","caio"],["Tati","tatiane"],["Chico","chico-abreu"],["Camila","camila"],["Let\u00edcia","leticia-pantoja"],["Sarah","sarah-ahab"],["Bebeto","bebeto"]]},{"data":"2026-12-28","nomes":[["Batman","batman-zavareze"],["Jo\u00e3o","joao"]]},{"data":"2027-01-02","nomes":[["Bod\u00e3o","bodao"],["Nado","nado"]]}],"camila":[{"data":"2026-12-31","rotulo":"Ida","origem":"Bras\u00edlia","destino":"Bel\u00e9m"},{"data":"2027-01-01","rotulo":"Retorno","origem":"Bel\u00e9m","destino":"Bras\u00edlia"}]};
+const logisticaData=data=>data.slice(8,10)+'/'+data.slice(5,7);
+const logisticaPessoaHTML=([nome,id])=>{
+ const pessoa=pessoasEquipe.get(id);
+ return `<li><a href="#equipe-${btEsc(id)}">${pessoa?avatarHTML(pessoa):''}<span>${btEsc(nome)}</span><span class="fd-logistica-link" aria-hidden="true">↗</span></a></li>`;
+};
+document.getElementById('logistica-conteudo').innerHTML=`
+ <div class="fd-logistica-resumo"><p>Chegadas do time a <strong>${btEsc(LOGISTICA_EQUIPE.destino)}</strong></p><span>26 DEZ 2026 <b aria-hidden="true">→</b> 02 JAN 2027</span><b class="fd-logistica-total">${LOGISTICA_EQUIPE.chegadas.reduce((total,g)=>total+g.nomes.length,0)} PESSOAS</b></div>
+ <div class="fd-logistica-grid">
+  <ol class="fd-logistica-chegadas" aria-label="Cronograma de chegadas">
+   ${LOGISTICA_EQUIPE.chegadas.map(g=>`<li class="fd-logistica-dia"><header><time datetime="${g.data}">${logisticaData(g.data)}</time><span>${g.data.slice(0,4)} <b>${g.nomes.length} pessoas</b></span></header><ul class="fd-logistica-pessoas">${g.nomes.map(logisticaPessoaHTML).join('')}</ul></li>`).join('')}
+  </ol>
+  <aside class="fd-logistica-camila" aria-labelledby="logistica-camila-titulo"><p class="lbl">Deslocamento da Camila</p><h3 id="logistica-camila-titulo">Virada do ano<br>em Belém</h3><ol>${LOGISTICA_EQUIPE.camila.map(t=>`<li><div><span>${btEsc(t.rotulo)}</span><time datetime="${t.data}">${logisticaData(t.data)}</time></div><p>${btEsc(t.origem)}<span aria-hidden="true">→</span>${btEsc(t.destino)}</p></li>`).join('')}</ol><p class="fd-logistica-retorno">Camila retorna a Brasília em <strong>01/01/2027</strong>.</p></aside>
+ </div>`;
+
+document.querySelectorAll('#logistica .team-avatar img').forEach(img=>{
+ const avatar=img.parentElement,nome=avatar.closest('a').querySelector('span:not(.team-avatar):not(.fd-logistica-link)')?.textContent||'';
+ const inicial=document.createElement('span');inicial.className='fd-logistica-inicial';inicial.textContent=nome.trim().slice(0,1);inicial.setAttribute('aria-hidden','true');avatar.prepend(inicial);img.alt='';
+ img.addEventListener('error',()=>img.remove(),{once:true});if(img.complete&&!img.naturalWidth)img.remove();
+});
 const nomesEquipe=texto=>texto.split(/\s*(?:,|·\s*(?:colaboração de\s+)?|\s+e\s+)\s*/i).map(n=>n.trim());
 const avatarEquipeHTML=p=>{
  const id=slugEquipe(p.n),avatar=avatarHTML(p);
