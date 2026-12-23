@@ -1162,6 +1162,11 @@ const fichaEquipeHTML=(id,p)=>{
  const linhas=entregasEquipe(id),funcao=p.rl||R[p.r][0];
  const escopo=escopoEquipe(id);
  const tarefasAcervo=ARTISTAS_CATALOGO.filter(r=>r.productionTask&&idEquipe(r.productionTask.responsavel)===id);
+ const previasTatiane=new Set(['idv-tg-palco-01','athos-tg-palco-02','idv-tg-palco-03',
+  'idv-tg-palco-06','athos-tg-palco-08','niemeyer-tg-palco-09','idv-tg-palco-11',
+  'idv-tg-palco-12','niemeyer-tg-palco-13','athos-tg-palco-14']);
+ const previasCriacao=MATERIAIS_BATMAN.videos.filter(video=>video.fichaEquipe===id&&
+  (id!=='tatiane'||previasTatiane.has(video.id)));
  const dxv3=MATERIAIS_BATMAN.entregasDxv3?.[id];
  const previews=dxv3?MATERIAIS_BATMAN.videos.filter(video=>video.aprovado&&idEquipe(video.criacao)===id):[];
  const prazo=document.querySelector('#escopo .rule')?.textContent.match(/\baté\s+(\d{1,2}\/\d{1,2})/i)?.[1];
@@ -1202,8 +1207,8 @@ const fichaEquipeHTML=(id,p)=>{
   <p><a class="br-link" href="${btEsc(orientacoes.pasta)}" target="_blank" rel="noopener">Pasta do Drive para salvar os materiais ↗</a></p>
   <ul>${orientacoes.itens.map(([material,nota,link])=>`<li><strong>${btEsc(material)}</strong> · ${btEsc(nota)}${link?` <a href="${btEsc(link)}">Ver prévia na ficha do show ↗</a>`:''}</li>`).join('')}</ul></section>`:''}
   ${id==='sarah-ahab'?previasSarahHTML():''}
-  ${secaoPreviasHTML(MATERIAIS_BATMAN.videos.filter(video=>video.fichaEquipe===id),'fd-previas-ficha','Prévias de criação visual')}
-  ${escopo.length||previews.length||tarefasAcervo.length?`<section><h2>Outras entregas de criação visual</h2>
+  ${secaoPreviasHTML(previasCriacao,'fd-previas-ficha','Prévias de criação visual')}
+  ${id!=='tatiane'&&(escopo.length||previews.length||tarefasAcervo.length)?`<section><h2>Outras entregas de criação visual</h2>
   ${tarefasAcervo.length?`<ul class="fd-entregas-equipe">${tarefasAcervo.map(({id,productionTask:tarefa})=>`<li class="fd-entrega-equipe"><div><h3><a href="#artista-ficha-${btEsc(id)}">${btEsc(tarefa.titulo)}</a></h3></div><div><a href="${btEsc(tarefa.pasta)}" target="_blank" rel="noopener">Abrir fotos no Drive ↗</a></div></li>`).join('')}</ul>`:''}
   ${previews.length?`<div class="fd-previews-equipe">
    <h3>Previews</h3>
@@ -1215,12 +1220,12 @@ const fichaEquipeHTML=(id,p)=>{
   ${t.com.length?`<small>Com ${btEsc(t.com.join(', '))}</small>`:''}</div>
   <div>${t.descricao?`<p>${btEsc(t.descricao)}</p>`:''}${t.detalhe?`<span class="tag y">${btEsc(t.detalhe)}</span>`:''}</div></li>`).join('')}</ul>`:''}</section>`:''}
   ${p.sk?.length?`<section><h2>Atribuições gerais</h2><ul>${p.sk.map(texto=>`<li>${btEsc(texto)}</li>`).join('')}</ul></section>`:''}
-  <section><h2>Materiais de trabalho</h2><ul class="fd-recursos-equipe">
+  ${id!=='tatiane'?`<section><h2>Materiais de trabalho</h2><ul class="fd-recursos-equipe">
   ${recursos.map(([rotulo,href])=>{
    if(!href)return `<li class="fd-recurso-pendente">${rotulo}<small>Links a receber</small></li>`;
    const externo=href.startsWith('https://')?' target="_blank" rel="noopener"':'';
    return `<li><a href="${btEsc(href)}"${externo}>${btEsc(rotulo)}</a></li>`;
-  }).join('')}</ul></section>
+  }).join('')}</ul></section>`:''}
  </article>`;
 };
 
