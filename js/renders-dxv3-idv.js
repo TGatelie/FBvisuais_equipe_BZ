@@ -4,6 +4,8 @@
  const dataElement=document.getElementById('renders-dxv3-idv-data');
  if(!root||!dataElement)return;
  const data=JSON.parse(dataElement.textContent),files=data.files;
+ const escopoPalco=document.querySelector('[data-escopo-idv="renders-palco"]>b');
+ if(escopoPalco)escopoPalco.textContent=files.filter(f=>f.surface==='Palco'&&f.status!=='incomplete').length;
  const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const norm=value=>String(value).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
  const authorNames={BE:'BE',GRAZZI:'Grazzi',CHICO:'Chico',DUD:'Duda',LEPANTOJA:'Letícia Pantoja'};
