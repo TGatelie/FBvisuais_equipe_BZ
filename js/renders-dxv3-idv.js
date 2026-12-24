@@ -18,7 +18,13 @@
  const visible=root.querySelector('[data-render-visible]');
  const available=new Set(files.filter(f=>f.status==='ready').map(f=>f.id));
  const incomplete=files.filter(f=>f.status==='incomplete').length;
- const updateSummary=()=>{const waiting=files.length-available.size-incomplete;summary.textContent=available.size+' prévias · '+files.length+' arquivos distintos'+(waiting?' · '+waiting+' prévias pendentes':'')+(incomplete?' · '+incomplete+' arquivo incompleto':'');};
+ const updateSummary=()=>{
+  const waiting=files.length-available.size-incomplete;
+  const groups=[['ARQUIVOS ÚNICOS',files.length],...surfaces.map(name=>[name.toUpperCase(),files.filter(f=>f.surface===name).length]),['LOGOS GERAIS',files.filter(f=>f.surface==='Logos').length]];
+  summary.innerHTML='<div class="fd-render-totals">'+groups.map(([label,count])=>'<div><strong>'+count+'</strong><span>'+label+'</span></div>').join('')+'</div><div class="fd-render-preview-status"><span><b>Prévias disponíveis:</b> '+available.size+'</span><span><b>Sem prévia:</b> '+waiting+'</span><span><b>Arquivo incompleto:</b> '+incomplete+'</span></div>';
+  const repeated=root.querySelector('.fd-renders-repeated'),duplicates=data.duplicates?.length??Math.max(0,data.listedFiles-files.length);
+  if(repeated)repeated.textContent=(data.listedFiles||files.length)+' arquivos na pasta · '+duplicates+' cópias idênticas fora da contagem. As versões de um conteúdo para superfícies diferentes contam como arquivos separados.';
+ };
  author.innerHTML='<option value="">Todas as autorias</option>'+Object.keys(authorNames).filter(code=>files.some(f=>f.author===code)).map(code=>'<option value="'+code+'">'+esc(authorNames[code])+'</option>').join('');
  const card=f=>{
   const remote=f.status==='preview-pending';
