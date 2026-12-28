@@ -1016,3 +1016,66 @@ html {
 .fd-frases-mulheres .br-citacao > cite,
 .fd-frases-mulheres .br-citacao-fonte { font-size: 12px; }
 .fd-frases-mulheres .br-citacao-fonte { margin-top: 4px; }
+
+/* Cartaz O Amanhã é Nosso: arte integral à esquerda e elementos originais. */
+.frame .hd1.fd-show-cartaz-amanha {
+  grid-template-columns: minmax(0, 410px) minmax(0, 1fr);
+  background: #001fff;
+  color: #fff;
+  padding-bottom: clamp(42px, 5vw, 72px);
+}
+.fd-show-cartaz-amanha::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: url('img/o-amanha-e-nosso-estrela.png'), url('img/o-amanha-e-nosso-rodape.png');
+  background-size: clamp(44px, 7vw, 96px) auto, auto 12px;
+  background-position: right 5% top 6%, center bottom;
+  background-repeat: no-repeat, repeat-x;
+}
+.fd-show-cartaz-amanha .fd-show-cartaz-arte { justify-self: start; border: 0; }
+.fd-show-cartaz-amanha .fd-show-cartaz-info { border-top-color: #ffdc00; }
+.fd-show-cartaz-amanha .fd-show-cartaz-palco { color: #ffdc00; }
+.fd-show-cartaz-amanha .fd-show-cartaz-direcao { margin-top: 22px; }
+.fd-show-cartaz-amanha .fd-show-cartaz-info .fd-show-cartaz-credito { margin-top: 16px; }
+.frame .fd-show-cartaz-amanha a.fd-show-cartaz-drive {
+  border-color: #ffdc00;
+  background: #ffdc00;
+  color: #001fff;
+}
+.frame .fd-show-cartaz-amanha a.fd-show-cartaz-drive:is(:hover, :focus-visible) {
+  background: #fff;
+  color: #001fff;
+  border-color: #fff;
+}
+.strip button .fd-rt-cartaz-amanha {
+  justify-content: flex-start;
+  position: relative;
+  overflow: hidden;
+  background: #001fff;
+}
+.strip button .fd-rt-cartaz-amanha img {
+  width: auto;
+  max-width: 46%;
+  height: 100%;
+  margin: 0;
+  object-fit: contain;
+  object-position: left center;
+}
+.strip button .fd-rt-cartaz-amanha::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: url('img/o-amanha-e-nosso-estrela.png'), url('img/o-amanha-e-nosso-rodape.png');
+  background-size: auto 38%, auto 5px;
+  background-position: 77% 44%, center bottom;
+  background-repeat: no-repeat, repeat-x;
+}
+@media (max-width: 650px) {
+  .frame .hd1.fd-show-cartaz-amanha { grid-template-columns: minmax(0, 1fr); }
+  .fd-show-cartaz-amanha .fd-show-cartaz-arte { justify-self: center; }
+  .fd-show-cartaz-amanha::after { background-size: 44px auto, auto 10px; background-position: right 12px top 12px, center bottom; }
+}
