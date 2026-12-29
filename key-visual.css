@@ -1079,3 +1079,40 @@ html {
   .fd-show-cartaz-amanha .fd-show-cartaz-arte { justify-self: center; }
   .fd-show-cartaz-amanha::after { background-size: 44px auto, auto 10px; background-position: right 12px top 12px, center bottom; }
 }
+
+/* Nosso Tempo: cartaz integral à esquerda e composição na paleta da arte. */
+.frame .hd1.fd-show-cartaz-nosso {
+  grid-template-columns: minmax(0, 410px) minmax(0, 1fr);
+  background: radial-gradient(ellipse at 100% 0%, #eba6c7 0%, transparent 50%),
+              radial-gradient(ellipse at 80% 100%, #d9e69d 0%, transparent 45%), #8ad0d6;
+  color: #000;
+}
+.fd-show-cartaz-nosso .fd-show-cartaz-arte { justify-self: start; border: 0; }
+.fd-show-cartaz-nosso .fd-show-cartaz-info { border-top-color: #000; }
+.fd-show-cartaz-nosso .fd-show-cartaz-direcao { margin-top: 22px; }
+.frame .fd-show-cartaz-nosso a.fd-show-cartaz-drive {
+  border-color: #000;
+  background: #000;
+  color: #fff;
+}
+.frame .fd-show-cartaz-nosso a.fd-show-cartaz-drive:is(:hover, :focus-visible) {
+  background: #f5c5df;
+  color: #000;
+}
+.strip button .fd-rt-cartaz-nosso {
+  justify-content: flex-start;
+  background: radial-gradient(ellipse at 100% 0%, #eba6c7 0%, transparent 60%),
+              radial-gradient(ellipse at 90% 100%, #d9e69d 0%, transparent 50%), #8ad0d6;
+}
+.strip button .fd-rt-cartaz-nosso img {
+  width: auto;
+  max-width: 46%;
+  height: 100%;
+  margin: 0;
+  object-fit: contain;
+  object-position: left center;
+}
+@media (max-width: 650px) {
+  .frame .hd1.fd-show-cartaz-nosso { grid-template-columns: minmax(0, 1fr); }
+  .fd-show-cartaz-nosso .fd-show-cartaz-arte { justify-self: center; }
+}
