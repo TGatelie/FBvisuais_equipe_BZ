@@ -2732,7 +2732,7 @@ const fdAplicarOrientacoesBatman=(template,i)=>{
  };
  const correspondencias=grupo=>{
   const selecoes=grupo.artista?[...raiz.querySelectorAll('.fd-artista-selecao[data-artista="'+grupo.artista+'"]')]:[];
-  if(selecoes.length)return selecoes.map(card=>({card,titulo:card.querySelector('h3')}));
+  if(selecoes.length)return selecoes.map(card=>({card,titulo:card.querySelector('h3,h4,h5')||card.querySelector('header')||card}));
   const registro=grupo.artista?raiz.querySelector('[data-regularizacao-artista="'+grupo.artista+'"]'):null;
   if(registro){const card=registro.closest('.fd-artista-selecao,.br-card,figure')||registro.parentElement;return [{card,titulo:card.querySelector('h3,h4,h5')||registro.previousElementSibling||registro}];}
   const nomes=[grupo.nome,...(aliases[grupo.artista]||[])].map(normalizar);
@@ -2778,7 +2778,7 @@ const fdAplicarOrientacoesBatman=(template,i)=>{
   }
   if(referencias.childElementCount){
    const cabecalho=encontrados[0].titulo;
-   if(cabecalho.parentElement===card)cabecalho.after(referencias);
+   if(cabecalho?.parentElement===card)cabecalho.after(referencias);
    else card.append(referencias);
   }
  }
