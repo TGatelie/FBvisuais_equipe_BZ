@@ -946,6 +946,7 @@ section[aria-labelledby="fd-previas-show"] .fd-batman-videos { grid-template-col
 <style id="fd-escaleta-estilo">#escaleta-completa{margin-top:24px}#escaleta-completa summary{padding:14px 0;font-weight:700}#escaleta-completa .tl li{opacity:1}#escaleta-completa .tl .ev>b{display:block;margin:5px 0}#escaleta-completa .tl time{font-size:13px;overflow-wrap:anywhere}#escaleta-completa .tl .ev p.lbl{margin:0 0 6px}#escaleta-completa .tl li.it time{color:var(--ink)}</style>
 <style id="fd-audios-finais-estilo">.fd-audios-finais{margin:24px 0}.fd-audios-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}.fd-audios-grid article,.fd-audio-final{padding:18px;border:1px solid currentColor}.fd-audios-grid h4{margin:0 0 12px}.fd-audio-arquivo{overflow-wrap:anywhere;word-break:break-word}.fd-audio-final{margin:16px 0}.fd-trilha-historico{margin:20px 0}.fd-trilha-historico>summary{cursor:pointer;font-weight:700;padding:12px 0}</style>
 <style id="fd-preview-atualizada-css">.fd-preview-atualizada{margin:20px 0}.fd-preview-atualizada iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#000}.fd-preview-arquivo{overflow-wrap:anywhere;word-break:break-word}.fd-atualizacao-recente{margin:20px 0;padding:0 0 24px;border-bottom:1px solid currentColor}.fd-status-resolume{background:#00FF18;color:#000;padding:16px 20px;font-weight:800;font-size:20px;letter-spacing:.06em}.fd-status-entrega{padding-left:22px}.fd-status-entrega li{margin:8px 0}.fd-atualizacao-recente .fd-secao-arquivos-finais{margin-top:24px}</style>
+<style id="fd-notas-recolhidas-css">details.fd-nota-recolhida{margin:18px 0;border-top:1px solid currentColor;border-bottom:1px solid currentColor;min-width:0}details.fd-nota-recolhida>summary{display:flex;align-items:flex-start;gap:12px;padding:16px 4px;cursor:pointer;font-family:var(--font-body,Arial,sans-serif);font-size:16px;font-weight:700;line-height:1.4;list-style:none;overflow-wrap:anywhere}details.fd-nota-recolhida>summary::-webkit-details-marker{display:none}details.fd-nota-recolhida>summary::before{content:"▸";display:block;flex:0 0 16px;transition:transform .15s}details.fd-nota-recolhida[open]>summary::before{transform:rotate(90deg)}details.fd-nota-recolhida>summary:focus-visible{outline:2px solid var(--azul,#0024ff);outline-offset:3px}details.fd-nota-recolhida>.fd-nota-titulo-original,details.fd-nota-recolhida>*>.fd-nota-titulo-original,details.fd-nota-recolhida>*>header>.fd-nota-titulo-original{display:none}details.fd-nota-recolhida>:not(summary){margin-top:12px;max-width:100%;box-sizing:border-box}</style>
 </head>
 <body>
 <div class="fd-topbar"><div class="wrap"><span>Festival do Brasil · Criação audiovisual</span><a href="https://zionproduz.github.io/fb2027-pixel-map-site/" target="_blank" rel="noopener">Pixel map e conteúdo ↗</a></div></div>
@@ -1507,7 +1508,8 @@ const abrirFichaEquipe=hash=>{
  const id=hash.startsWith('#equipe-')?hash.slice(8):'';
  const pessoa=pessoasEquipe.get(id);
  if(!pessoa)return false;
- solo.innerHTML=fichaEquipeHTML(id,pessoa);
+ solo.innerHTML=fichaEquipeHTML(id,pessoa);
+ fdRecolherOrientacoes(solo);
  if(id==='batman-zavareze')carregarVideosBatmanDrive(solo.querySelector('.fd-batman-videos'));
  solo.hidden=false;
  document.body.classList.add('solo');
@@ -3168,6 +3170,35 @@ document.addEventListener('click',e=>{
 
 const audioFinalHTML=i=>{const a=i.audioFinal;if(!a)return "";return `<section class="fd-audio-final" aria-label="Áudio final de ${btEsc(i.t)}"><p class="lbl">Áudio final · ${btEsc(a.versao)} · WAV</p><h2>Trilha final</h2><p><a class="br-link fd-audio-arquivo" href="${btEsc(a.url)}" target="_blank" rel="noopener">${btEsc(a.nome)} ↗</a></p><p class="small"><a href="${btEsc(a.pasta)}" target="_blank" rel="noopener">Pasta deste áudio ↗</a> · <a href="${btEsc(a.pastaGeral)}" target="_blank" rel="noopener">Todos os áudios finais ↗</a></p></section>`;};
 const escaletaFichaHTML=i=>!i.escaleta?"":`<section class="fd-ficha-escaleta" aria-label="Dados da escaleta" style="margin:16px 0;padding:16px;border:1px solid currentColor"><p class="lbl">${i.sh?"Show":`Interlúdio ${nn(i)}`} · Ato ${i.escaleta.ato} · Planilha principal</p><p><b>Entrada:</b> ${btEsc(i.escaleta.horario)}${i.escaleta.horario==="em seguida"?` · janela ${btEsc(i.hp.split(" · ")[0])}`:""} · ${btEsc(i.escaleta.onde)}</p><p><b>Duração prevista na planilha:</b> ${btEsc(i.escaleta.duracao)}</p><p class="small"><b>Visuais:</b> ${btEsc(i.escaleta.visuais)} · <b>Luz:</b> ${btEsc(i.escaleta.luz)}</p><p><a class="br-link" href="${btEsc(i.escaleta.fontePrincipal)}" target="_blank" rel="noopener">Planilha principal · linha ${i.escaleta.fonteLinha} ↗</a> · <a class="br-link" href="${btEsc(i.escaleta.url)}" target="_blank" rel="noopener">Escaleta Word sincronizada ↗</a></p></section>`;
+const fdAbrirNotasAte=alvo=>{
+ for(let el=alvo;el;el=el.parentElement)if(el.matches?.("details"))el.open=true;
+};
+const fdAlvoDaNota=hash=>{
+ try{return document.getElementById(decodeURIComponent(hash.replace(/^#/,"")));}catch{return null;}
+};
+const fdRecolherOrientacoes=raiz=>{
+ const seletor=".batman-atualizacao,.batman-audio-obs,.proposta-pendente,.distribuicao-proposta,.manifesto-proposta,.pensar-pesquisa,.fd-primeira-proposta,.fd-proposta-grazzi,.fd-proposta-bebeto,.fd-observacoes-reuniao,.fd-observacoes-trilha,.fd-ajustes-producao-31,.fd-batman-indicacoes,.fd-batman-referencias,.fd-observacao-imagem,.fd-observacao-cena,.foto-obs-telas,.artista-obs-galeria,.fd-trilha-observacao,.trilha-observacao,.fd-demandas-hoje,.fd-faixa-observacoes,.fd-faixa-obs-producao,.obs.bt";
+ const titulo=el=>el.querySelector(":scope > h2,:scope > h3,:scope > header h2,:scope > header h3,:scope > summary");
+ const normalizar=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+ const orientacao=/\b(?:ajustes?|observacao|observacoes|sugestao|sugestoes|propostas?|orientacoes)\b|\bobs(?:\.|\b)|indicacoes.*batman/;
+ const porTitulo=[...raiz.querySelectorAll("section,aside")].filter(el=>{const h=titulo(el);return h&&orientacao.test(normalizar(h.textContent));});
+ const candidatos=[...new Set([...raiz.querySelectorAll(seletor),...porTitulo])].filter(el=>!el.closest(".fd-atualizacao-recente,.fd-arquivos-finais,.fd-audio-final,.fd-preview-atualizada,.fd-ficha-escaleta,details.fd-nota-recolhida"));
+ const principais=candidatos.filter(el=>!candidatos.some(pai=>pai!==el&&pai.contains(el)));
+ for(const el of principais){
+  if(el.matches("details")){el.classList.add("fd-nota-recolhida");el.open=false;continue;}
+  const h=titulo(el);
+  const rotulo=h?.textContent.trim()||el.getAttribute("aria-label")||(el.matches(".fd-batman-referencias")?"Sugestões de uso das obras · Batman":el.matches(".proposta-pendente")?"Proposta e observações":el.matches(".fd-observacao-imagem,.foto-obs-telas,.artista-obs-galeria")?"Observações sobre o uso das imagens":"Ajustes e observações");
+  const detalhes=document.createElement("details");detalhes.className="fd-nota-recolhida";
+  const resumo=document.createElement("summary");resumo.textContent=rotulo;
+  el.before(detalhes);detalhes.append(resumo,el);
+  if(h)h.classList.add("fd-nota-titulo-original");
+ }
+};
+document.addEventListener("click",evento=>{
+ const link=evento.target.closest('a[href^="#"]');if(!link)return;
+ fdAbrirNotasAte(fdAlvoDaNota(link.getAttribute("href")));
+},true);
+
 const previaAtualizadaHTML=i=>{
  const v=i.previaAtualizada;if(!v)return "";
  return `<section id="brasis-video-01-01" class="fd-preview-atualizada" aria-label="Vídeo recebido de Brasis"><header><p class="lbl">Atualização · ${btEsc(v.recebidoEm)} · ${btEsc(v.duracao)}</p><h2>${btEsc(v.titulo)}</h2></header><iframe src="https://drive.google.com/file/d/${encodeURIComponent(v.driveId)}/preview" title="Assistir ${btEsc(v.titulo)}" loading="lazy" allowfullscreen></iframe><p><a class="br-link" href="${btEsc(v.url)}" target="_blank" rel="noopener">Abrir vídeo e baixar o original no Drive ↗</a></p><p class="small fd-preview-arquivo">${btEsc(v.arquivo)}</p></section>`;
@@ -3176,7 +3207,7 @@ const atualizacaoRecenteHTML=i=>{
  const u=i.atualizacaoRecente;if(!u)return "";
  return `<section id="brasis-atualizacao-recente" class="fd-atualizacao-recente" aria-label="Informações mais recentes de Brasis"><p class="fd-status-resolume">${btEsc(u.observacao)}</p><h2>Informações mais recentes</h2><ul class="fd-status-entrega">${u.itens.map(([nome,status])=>`<li><strong>${btEsc(nome)}:</strong> ${btEsc(status)}</li>`).join("")}</ul>${previaAtualizadaHTML(i)}<div data-arquivos-finais-atuais></div></section>`;
 };
-const renderSolo=k=>{const P=I[(k+I.length-1)%I.length],N=I[(k+1)%I.length];solo.innerHTML=`<div class="fd-solo-brand"><a href="#interludios" aria-label="Festival do Brasil · voltar ao roteiro"><img src="marca/fb-logo-horizontal.svg" alt="Festival do Brasil"></a><span>Caderno de criação visual<br><time class="fd-data" datetime="2027-01-05" aria-label="05 JAN 2027"><span>05</span> <span>JAN</span> <span>2027</span></time> <span class="fd-data-local">Brasília</span></span></div><div class="bar"><a href="#interludios">← Todos os interlúdios e atrações</a><span><a href="#${chaveRoteiro(P)}">← ${P.sh?P.sn:nn(P)}</a> &nbsp; <a href="#${chaveRoteiro(N)}">${N.sh?N.sn:nn(N)} →</a></span></div><div class="frame">${frameHTML(k)}</div>`;solo.querySelector(".frame .hd1")?.insertAdjacentHTML("afterend",atualizacaoRecenteHTML(I[k])+escaletaFichaHTML(I[k])+audioFinalHTML(I[k]));const finais=solo.querySelector("#interludio-"+I[k].n+"-arquivos-finais"),destino=solo.querySelector("[data-arquivos-finais-atuais]");if(finais&&destino)destino.append(finais);window.FB_FORMALIZACAO.anotar(solo);if(typeof paintEnt=='function')paintEnt();};
+const renderSolo=k=>{const P=I[(k+I.length-1)%I.length],N=I[(k+1)%I.length];solo.innerHTML=`<div class="fd-solo-brand"><a href="#interludios" aria-label="Festival do Brasil · voltar ao roteiro"><img src="marca/fb-logo-horizontal.svg" alt="Festival do Brasil"></a><span>Caderno de criação visual<br><time class="fd-data" datetime="2027-01-05" aria-label="05 JAN 2027"><span>05</span> <span>JAN</span> <span>2027</span></time> <span class="fd-data-local">Brasília</span></span></div><div class="bar"><a href="#interludios">← Todos os interlúdios e atrações</a><span><a href="#${chaveRoteiro(P)}">← ${P.sh?P.sn:nn(P)}</a> &nbsp; <a href="#${chaveRoteiro(N)}">${N.sh?N.sn:nn(N)} →</a></span></div><div class="frame">${frameHTML(k)}</div>`;solo.querySelector(".frame .hd1")?.insertAdjacentHTML("afterend",atualizacaoRecenteHTML(I[k])+escaletaFichaHTML(I[k])+audioFinalHTML(I[k]));const finais=solo.querySelector("#interludio-"+I[k].n+"-arquivos-finais"),destino=solo.querySelector("[data-arquivos-finais-atuais]");if(finais&&destino)destino.append(finais);fdRecolherOrientacoes(solo);fdAbrirNotasAte(fdAlvoDaNota(location.hash));window.FB_FORMALIZACAO.anotar(solo);if(typeof paintEnt=='function')paintEnt();};
 const BAT_RESEARCH={};
 const batEsc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const renderBatGallery=a=>`<div class="bar"><a href="#pesquisa-artistas">← Lista do Batman</a><span>Pesquisa visual · ${a.works.length} ${a.works.length===1?'referência':'referências'}</span></div><div class="frame"><header class="bat-gallery-head"><p class="lbl">Artistas · lista do Batman</p><h1>${batEsc(a.name)}</h1><p class="bat-role">${batEsc(a.role)}</p>${conviteAceitoHTML(a.name)}<p class="bat-research-note">Referências para seleção. Consulte a ficha do artista para acompanhar a formalização e os arquivos.</p></header><div class="bat-gallery-grid lbg${a.works.length===1?' bat-gallery-single':''}">${a.works.map(w=>`<figure>${w.kind==='video'?`<video controls playsinline preload="metadata" src="${batEsc(w.local_video)}" poster="${batEsc(w.local_image)}" aria-label="${batEsc(a.name+' · '+w.title)}"></video>`:`<a href="${batEsc(w.local_image)}" title="${batEsc(a.name+' · '+w.title)}"><img src="${batEsc(w.local_image)}" alt="${batEsc(w.title)}" decoding="async"></a>`}<figcaption><h2>${batEsc(w.title)}</h2>${regularizacaoObraHTML({t:a.name,img:w.asset||w.local_image})}<p>${batEsc(w.credit)}</p>${w.source?`<a href="${batEsc(w.source)}" target="_blank" rel="noopener">${w.kind==='video'?'Abrir arquivo da pesquisa ↗':'Consultar fonte e créditos ↗'}</a>`:`<p>${batEsc(w.source_label||'Portfólio fornecido para o projeto')}</p>`}</figcaption></figure>`).join('')}</div></div>`;
@@ -3247,6 +3278,7 @@ setTimeout(paintAut,0);
  DB.collection('autorizacoes').onSnapshot(snap=>{const o={};snap.docs.forEach(x=>{if(x.exists)o[x.id]=x.data()});AUT=o;paintAut()},()=>{});paintAut();
  DB.collection('entregas').onSnapshot(snap=>{const o={};snap.docs.forEach(x=>{if(x.exists)o[x.id]=x.data()});ENT=o;if(!snap.metadata.fromCache){ENT_OK=true;clearTimeout(t);if(ENT_ERR.startsWith('Não foi possível carregar'))ENT_ERR=''}else ENT_OK=true;paintEnt()},e=>{clearTimeout(t);ENT_ERR='As entregas não estão disponíveis agora.';paintEnt()});
 })();
+fdRecolherOrientacoes(document);
 window.addEventListener('hashchange',route);show(0);route();window.FB_FORMALIZACAO.anotar(document);
 }
 </script>
